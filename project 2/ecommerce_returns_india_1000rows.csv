@@ -1,0 +1,1001 @@
+Return_ID,Order_ID,Customer_ID,Product_Category,Sub_Category,Product_Name,Order_Date,Return_Date,Quantity,Unit_Price_INR,Revenue_INR,Return_Reason,Return_Status,Refund_Amount_INR,Region,Payment_Method
+RET200001,ORD100001,CUST53649,Electronics,Headphones,Headphones,2024-03-13,2024-03-27,3,2499,7497,Missing Part,Pending,4088.61,North,UPI
+RET200002,ORD100002,CUST53071,Clothing,Jeans,Jeans,2023-11-19,2024-01-30,1,999,999,Missing Part,Pending,700.62,South,COD
+RET200003,ORD100003,CUST69310,Home & Kitchen,Cookware Set,Cookware Set Model F,2025-10-06,2025-10-20,2,1299,2598,Defective,Approved,2598.0,North,UPI
+RET200004,ORD100004,CUST62450,Electronics,Headphones,Headphones Model T,2024-07-19,2024-07-25,3,19999,59997,Wrong Item,Rejected,0.0,West,UPI
+RET200005,ORD100005,CUST68090,Home & Kitchen,Dining Set,Dining Set Model L,2025-06-05,2025-06-30,3,3499,10497,Late Delivery,Approved,10497.0,North,Credit Card
+RET200006,ORD100006,CUST53310,Beauty,Perfume,Perfume,2024-10-30,2024-11-20,2,1299,2598,Wrong Item,Approved,2598.0,Central,Wallet
+RET200007,ORD100007,CUST55608,Sports,Dumbbells,Dumbbells,2024-11-14,2024-12-19,3,1499,4497,Defective,Pending,987.61,North,Credit Card
+RET200008,ORD100008,CUST51052,Home & Kitchen,Bedsheet,Bedsheet,2024-05-26,2024-08-07,3,2499,7497,Missing Part,Approved,7497.0,North-East,COD
+RET200009,ORD100009,CUST54682,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-05-19,2025-07-27,2,9999,19998,Missing Part,Pending,8567.82,East,Credit Card
+RET200010,ORD100010,CUST54533,Sports,Running Shoes,Running Shoes,2023-12-10,2023-12-25,1,799,799,Missing Part,Pending,632.87,Central,UPI
+RET200011,ORD100011,CUST62609,Beauty,Sunscreen,Sunscreen Model Q,2024-07-06,2024-09-15,1,2499,2499,Late Delivery,Pending,286.26,North-East,Debit Card
+RET200012,ORD100012,CUST53656,Home & Kitchen,Bedsheet,Bedsheet,2023-10-26,2023-11-29,3,19999,59997,Wrong Item,Refunded,59997.0,North-East,Debit Card
+RET200013,ORD100013,CUST66636,Sports,Dumbbells,Dumbbells,2024-04-05,2024-06-14,3,19999,59997,Not as Described,Refunded,59997.0,North,UPI
+RET200014,ORD100014,CUST61895,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-05-25,2025-06-05,1,3499,3499,Size Issue,Pending,2855.27,South,Wallet
+RET200015,ORD100015,CUST65575,Sports,Dumbbells,Dumbbells,2025-07-05,2025-08-29,1,1499,1499,Changed Mind,Refunded,1499.0,North-East,Debit Card
+RET200016,ORD100016,CUST63075,Books,Textbook,Textbook,2025-04-04,2025-06-01,1,999,999,Changed Mind,Approved,410.11,Central,Credit Card
+RET200017,ORD100017,CUST50236,Electronics,Smartphone,Smartphone,2023-11-24,2024-01-06,1,3499,3499,Late Delivery,Rejected,0.0,North-East,COD
+RET200018,ORD100018,CUST57021,Sports,Dumbbells,Dumbbells Model S,2025-06-04,2025-08-04,1,3499,3499,Changed Mind,Refunded,3499.0,North,UPI
+RET200019,ORD100019,CUST64125,Home & Kitchen,Bedsheet,Bedsheet,2023-12-17,2024-03-13,3,799,2397,Wrong Item,Exchanged,0.0,North,COD
+RET200020,ORD100020,CUST61119,Electronics,Laptop,Laptop,2025-04-24,2025-06-21,1,1999,1999,Changed Mind,Approved,1999.0,North,COD
+RET200021,ORD100021,CUST68034,Electronics,Smartphone,Smartphone Model R,2023-11-07,2023-11-19,1,1499,1499,Changed Mind,Approved,1499.0,West,UPI
+RET200022,ORD100022,CUST55395,Beauty,Face Cream,Face Cream Model I,2025-01-30,2025-03-08,2,499,998,Not as Described,Pending,729.04,South,Credit Card
+RET200023,ORD100023,CUST59723,Clothing,T-Shirt,T-Shirt,2025-04-30,2025-05-08,3,3499,10497,Size Issue,Approved,6701.22,North,Net Banking
+RET200024,ORD100024,CUST52626,Clothing,T-Shirt,T-Shirt,2025-09-13,2025-10-14,2,499,998,Changed Mind,Approved,998.0,Central,Net Banking
+RET200025,ORD100025,CUST51303,Sports,Yoga Mat,Yoga Mat,2025-06-11,2025-08-23,3,2599,7797,Defective,Approved,7797.0,South,Debit Card
+RET200026,ORD100026,CUST62970,Clothing,Kurta,Kurta,2024-01-05,2024-01-07,2,1999,3998,Wrong Item,Pending,2250.85,North,Net Banking
+RET200027,ORD100027,CUST56985,Sports,Cricket Bat,Cricket Bat,2024-10-14,2024-10-23,1,499,499,Late Delivery,Approved,499.0,Central,Wallet
+RET200028,ORD100028,CUST67333,Electronics,Camera,Camera,2025-09-01,2025-09-15,1,499,499,Size Issue,Approved,499.0,East,Debit Card
+RET200029,ORD100029,CUST69820,Clothing,Kurta,Kurta,2025-08-02,2025-09-05,3,1499,4497,Damaged,Rejected,0.0,North,Wallet
+RET200030,ORD100030,CUST63880,Home & Kitchen,Cookware Set,Cookware Set,2024-03-04,2024-05-25,2,299,598,Missing Part,Approved,598.0,Central,UPI
+RET200031,ORD100031,CUST53666,Electronics,Laptop,Laptop,2024-11-04,2025-01-18,3,499,1497,Late Delivery,Approved,1497.0,East,UPI
+RET200032,ORD100032,CUST61725,Clothing,Jeans,Jeans Model L,2025-05-18,2025-07-10,3,9999,29997,Changed Mind,Pending,27770.14,South,Credit Card
+RET200033,ORD100033,CUST63511,Electronics,Laptop,Laptop Model K,2024-12-17,2025-03-13,3,1999,5997,Wrong Item,Refunded,5997.0,West,UPI
+RET200034,ORD100034,CUST65424,Clothing,Jeans,Jeans Model O,2024-10-15,2024-11-24,1,1299,1299,Missing Part,Approved,1299.0,East,Debit Card
+RET200035,ORD100035,CUST52275,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model M,2025-09-17,2025-10-20,1,499,499,Size Issue,Approved,499.0,Central,Debit Card
+RET200036,ORD100036,CUST51254,Electronics,Camera,Camera,2024-09-08,2024-11-03,3,4999,14997,Wrong Item,Exchanged,0.0,West,Net Banking
+RET200037,ORD100037,CUST56229,Home & Kitchen,Cookware Set,Cookware Set Model A,2025-04-07,2025-06-15,3,299,897,Changed Mind,Pending,665.53,East,COD
+RET200038,ORD100038,CUST52293,Books,Textbook,Textbook Model V,2024-02-27,2024-04-06,3,19999,59997,Missing Part,Approved,59997.0,North-East,Debit Card
+RET200039,ORD100039,CUST68167,Clothing,Jeans,Jeans,2024-11-14,2025-02-09,3,19999,59997,Late Delivery,Refunded,59997.0,West,Net Banking
+RET200040,ORD100040,CUST50014,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-06-07,2025-08-24,3,9999,29997,Changed Mind,Approved,29997.0,Central,COD
+RET200041,ORD100041,CUST55561,Books,Fiction,Fiction,2025-09-01,2025-10-18,2,499,998,Changed Mind,Approved,998.0,North-East,Debit Card
+RET200042,ORD100042,CUST57362,Clothing,Jeans,Jeans,2024-06-29,2024-08-29,3,499,1497,Changed Mind,Refunded,909.01,North-East,Wallet
+RET200043,ORD100043,CUST62583,Beauty,Lipstick,Lipstick,2025-08-24,2025-10-22,1,2599,2599,Not as Described,Refunded,2599.0,North,Net Banking
+RET200044,ORD100044,CUST58166,Electronics,Smartwatch,Smartwatch,2025-02-09,2025-05-06,3,2599,7797,Defective,Exchanged,0.0,West,Net Banking
+RET200045,ORD100045,CUST66541,Beauty,Sunscreen,Sunscreen,2024-04-02,2024-06-02,2,2599,5198,Late Delivery,Approved,5198.0,Central,COD
+RET200046,ORD100046,CUST57840,Home & Kitchen,Bedsheet,Bedsheet,2024-08-10,2024-09-10,2,799,1598,Wrong Item,Approved,1598.0,South,Credit Card
+RET200047,ORD100047,CUST57578,Beauty,Shampoo,Shampoo Model C,2024-12-20,2025-02-11,2,499,998,Missing Part,Rejected,0.0,North,Credit Card
+RET200048,ORD100048,CUST63768,Beauty,Sunscreen,Sunscreen Model A,2025-06-03,2025-07-22,2,2499,4998,Missing Part,Approved,4998.0,West,Net Banking
+RET200049,ORD100049,CUST67896,Sports,Dumbbells,Dumbbells,2024-07-28,2024-09-22,2,999,1998,Missing Part,Approved,1998.0,North-East,Credit Card
+RET200050,ORD100050,CUST65316,Clothing,Jacket,Jacket,2024-11-29,2025-02-13,3,4999,14997,Missing Part,Pending,1258.96,South,COD
+RET200051,ORD100051,CUST55955,Electronics,Headphones,Headphones,2024-05-26,2024-07-24,2,799,1598,Late Delivery,Approved,1598.0,West,Debit Card
+RET200052,ORD100052,CUST52684,Beauty,Face Cream,Face Cream Model B,2024-10-15,2024-11-13,3,1499,4497,Damaged,Approved,4497.0,North,Credit Card
+RET200053,ORD100053,CUST56533,Electronics,Camera,Camera,2024-02-29,2024-04-30,3,799,2397,Not as Described,Approved,2397.0,North-East,Debit Card
+RET200054,ORD100054,CUST62088,Clothing,Jacket,Jacket Model X,2024-02-17,2024-03-09,2,2499,4998,Missing Part,Approved,2778.78,West,Wallet
+RET200055,ORD100055,CUST56499,Electronics,Camera,Camera Model U,2024-06-27,2024-07-11,3,1499,4497,Wrong Item,Refunded,4497.0,Central,UPI
+RET200056,ORD100056,CUST61378,Sports,Running Shoes,Running Shoes Model C,2025-03-24,2025-06-15,2,4999,9998,Not as Described,Approved,9998.0,North,COD
+RET200057,ORD100057,CUST61869,Books,Children Book,Children Book Model N,2024-04-20,2024-06-26,3,2499,7497,Not as Described,Approved,7497.0,West,COD
+RET200058,ORD100058,CUST69415,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model C,2024-08-03,2024-09-30,1,499,499,Missing Part,Refunded,499.0,East,UPI
+RET200059,ORD100059,CUST66198,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-10-20,2024-11-23,2,999,1998,Late Delivery,Approved,1998.0,Central,UPI
+RET200060,ORD100060,CUST66929,Clothing,T-Shirt,T-Shirt,2024-12-12,2025-02-13,3,4999,14997,Not as Described,Refunded,14997.0,West,UPI
+RET200061,ORD100061,CUST53050,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-06-28,2024-08-07,3,499,1497,Not as Described,Rejected,0.0,Central,Net Banking
+RET200062,ORD100062,CUST61265,Beauty,Sunscreen,Sunscreen,2025-10-11,2025-10-20,2,2599,5198,Changed Mind,Approved,5198.0,East,UPI
+RET200063,ORD100063,CUST67560,Books,Non-Fiction,Non-Fiction,2025-03-01,2025-04-06,3,499,1497,Late Delivery,Rejected,0.0,North,Credit Card
+RET200064,ORD100064,CUST59708,Clothing,Kurta,Kurta,2023-11-06,2024-01-14,1,9999,9999,Late Delivery,Approved,9999.0,North-East,Credit Card
+RET200065,ORD100065,CUST66086,Electronics,Smartphone,Smartphone,2025-02-14,2025-04-17,2,4999,9998,Late Delivery,Approved,9998.0,West,UPI
+RET200066,ORD100066,CUST52142,Beauty,Lipstick,Lipstick,2025-07-28,2025-10-22,1,9999,9999,Late Delivery,Approved,9999.0,North,Credit Card
+RET200067,ORD100067,CUST53882,Sports,Running Shoes,Running Shoes Model Z,2025-07-17,2025-08-15,3,1499,4497,Late Delivery,Approved,4497.0,Central,COD
+RET200068,ORD100068,CUST60007,Sports,Cycle Helmet,Cycle Helmet,2024-02-01,2024-02-28,3,499,1497,Size Issue,Approved,1497.0,South,Credit Card
+RET200069,ORD100069,CUST68088,Electronics,Laptop,Laptop,2025-01-26,2025-04-25,3,999,2997,Damaged,Rejected,0.0,South,Debit Card
+RET200070,ORD100070,CUST59265,Books,Children Book,Children Book,2024-06-18,2024-07-22,3,499,1497,Changed Mind,Rejected,0.0,West,UPI
+RET200071,ORD100071,CUST67845,Clothing,Jeans,Jeans Model E,2024-01-04,2024-01-12,1,499,499,Late Delivery,Refunded,499.0,West,UPI
+RET200072,ORD100072,CUST65359,Books,Textbook,Textbook Model I,2025-03-18,2025-05-27,2,2499,4998,Missing Part,Approved,4998.0,North-East,Debit Card
+RET200073,ORD100073,CUST69783,Home & Kitchen,Cookware Set,Cookware Set,2025-09-12,2025-10-18,1,499,499,Late Delivery,Exchanged,0.0,Central,UPI
+RET200074,ORD100074,CUST55741,Beauty,Sunscreen,Sunscreen Model I,2024-04-25,2024-07-09,2,1299,2598,Wrong Item,Pending,1277.5,West,Debit Card
+RET200075,ORD100075,CUST63381,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model F,2024-09-24,2024-11-16,3,3499,10497,Missing Part,Rejected,0.0,Central,UPI
+RET200076,ORD100076,CUST64904,Electronics,Headphones,Headphones,2024-02-18,2024-04-10,3,799,2397,Not as Described,Refunded,2000.74,West,UPI
+RET200077,ORD100077,CUST56147,Sports,Cricket Bat,Cricket Bat Model P,2025-07-24,2025-09-19,1,2599,2599,Late Delivery,Approved,2599.0,West,Wallet
+RET200078,ORD100078,CUST65884,Electronics,Smartphone,Smartphone Model T,2024-06-24,2024-07-15,2,299,598,Missing Part,Rejected,0.0,North,Credit Card
+RET200079,ORD100079,CUST53718,Beauty,Face Cream,Face Cream Model E,2025-03-16,2025-04-23,3,999,2997,Not as Described,Pending,1245.22,West,Credit Card
+RET200080,ORD100080,CUST64968,Sports,Dumbbells,Dumbbells,2025-06-27,2025-09-01,3,499,1497,Late Delivery,Refunded,1497.0,West,Debit Card
+RET200081,ORD100081,CUST66638,Home & Kitchen,Cookware Set,Cookware Set,2024-08-23,2024-11-07,3,3499,10497,Not as Described,Exchanged,0.0,South,COD
+RET200082,ORD100082,CUST67649,Beauty,Perfume,Perfume,2025-05-01,2025-06-19,2,999,1998,Changed Mind,Refunded,1998.0,Central,COD
+RET200083,ORD100083,CUST57654,Beauty,Face Cream,Face Cream,2025-02-18,2025-04-08,2,499,998,Size Issue,Exchanged,0.0,West,UPI
+RET200084,ORD100084,CUST54137,Sports,Cycle Helmet,Cycle Helmet,2024-02-02,2024-03-30,1,2599,2599,Not as Described,Rejected,0.0,North,Wallet
+RET200085,ORD100085,CUST54724,Beauty,Shampoo,Shampoo,2024-07-20,2024-09-02,3,1999,5997,Defective,Pending,3897.07,North-East,Net Banking
+RET200086,ORD100086,CUST62453,Home & Kitchen,Bedsheet,Bedsheet Model B,2025-07-16,2025-07-25,1,1999,1999,Changed Mind,Pending,1840.94,North-East,UPI
+RET200087,ORD100087,CUST64221,Electronics,Smartphone,Smartphone,2025-10-02,2025-10-22,1,9999,9999,Missing Part,Approved,5791.74,South,Credit Card
+RET200088,ORD100088,CUST67406,Beauty,Sunscreen,Sunscreen Model F,2024-04-14,2024-05-07,1,999,999,Changed Mind,Pending,382.16,West,Net Banking
+RET200089,ORD100089,CUST54690,Clothing,Dress,Dress Model O,2024-07-10,2024-10-04,1,1999,1999,Late Delivery,Refunded,1999.0,North-East,Net Banking
+RET200090,ORD100090,CUST55177,Electronics,Smartwatch,Smartwatch Model S,2024-08-24,2024-11-14,2,1299,2598,Late Delivery,Pending,1186.86,South,COD
+RET200091,ORD100091,CUST65834,Electronics,Laptop,Laptop,2024-10-24,2025-01-06,2,499,998,Late Delivery,Exchanged,0.0,North,Wallet
+RET200092,ORD100092,CUST62970,Home & Kitchen,Cookware Set,Cookware Set,2025-09-24,2025-10-01,3,9999,29997,Late Delivery,Pending,24982.67,South,Net Banking
+RET200093,ORD100093,CUST61545,Clothing,Jeans,Jeans Model V,2025-08-28,2025-10-21,3,499,1497,Damaged,Approved,1497.0,East,COD
+RET200094,ORD100094,CUST51094,Sports,Cricket Bat,Cricket Bat Model C,2024-08-20,2024-10-01,3,499,1497,Defective,Approved,1497.0,Central,Net Banking
+RET200095,ORD100095,CUST58931,Clothing,Kurta,Kurta Model P,2024-08-20,2024-10-03,1,9999,9999,Wrong Item,Rejected,0.0,South,Credit Card
+RET200096,ORD100096,CUST63023,Sports,Cricket Bat,Cricket Bat,2024-11-30,2024-12-02,2,2599,5198,Not as Described,Rejected,0.0,East,Wallet
+RET200097,ORD100097,CUST58591,Sports,Running Shoes,Running Shoes Model L,2024-02-10,2024-05-07,1,999,999,Defective,Rejected,0.0,Central,Credit Card
+RET200098,ORD100098,CUST52072,Books,Children Book,Children Book Model J,2025-08-17,2025-10-09,1,2599,2599,Late Delivery,Approved,2599.0,West,UPI
+RET200099,ORD100099,CUST53185,Clothing,Jacket,Jacket,2025-01-29,2025-03-18,3,3499,10497,Missing Part,Refunded,10497.0,Central,Wallet
+RET200100,ORD100100,CUST55064,Beauty,Face Cream,Face Cream Model T,2024-12-13,2025-01-18,1,2599,2599,Not as Described,Pending,564.68,South,Debit Card
+RET200101,ORD100101,CUST53256,Books,Textbook,Textbook,2025-08-13,2025-09-28,1,2499,2499,Wrong Item,Approved,2499.0,West,UPI
+RET200102,ORD100102,CUST56951,Books,Comics,Comics Model B,2024-09-28,2024-10-30,1,499,499,Changed Mind,Refunded,499.0,Central,Credit Card
+RET200103,ORD100103,CUST57635,Home & Kitchen,Mixer Grinder,Mixer Grinder Model T,2023-10-25,2023-11-30,1,4999,4999,Late Delivery,Exchanged,0.0,South,UPI
+RET200104,ORD100104,CUST50845,Clothing,T-Shirt,T-Shirt,2024-06-22,2024-09-06,2,2599,5198,Size Issue,Approved,5198.0,North-East,COD
+RET200105,ORD100105,CUST67239,Electronics,Smartphone,Smartphone,2024-10-27,2025-01-01,3,3499,10497,Damaged,Approved,10497.0,North-East,Wallet
+RET200106,ORD100106,CUST67087,Home & Kitchen,Bedsheet,Bedsheet Model A,2023-12-24,2024-02-24,2,1499,2998,Not as Described,Approved,2267.09,North,UPI
+RET200107,ORD100107,CUST60555,Sports,Dumbbells,Dumbbells,2024-07-30,2024-10-18,3,1299,3897,Defective,Rejected,0.0,West,Net Banking
+RET200108,ORD100108,CUST67386,Home & Kitchen,Bedsheet,Bedsheet,2025-01-05,2025-01-18,3,499,1497,Changed Mind,Approved,1497.0,West,COD
+RET200109,ORD100109,CUST57488,Beauty,Perfume,Perfume Model M,2024-12-21,2025-01-03,2,1499,2998,Defective,Approved,2998.0,South,Wallet
+RET200110,ORD100110,CUST65541,Electronics,Smartphone,Smartphone Model C,2025-01-07,2025-01-20,3,3499,10497,Damaged,Pending,8521.14,Central,Net Banking
+RET200111,ORD100111,CUST68406,Home & Kitchen,Cookware Set,Cookware Set,2025-09-03,2025-10-17,1,9999,9999,Late Delivery,Exchanged,0.0,East,UPI
+RET200112,ORD100112,CUST68938,Sports,Dumbbells,Dumbbells,2025-02-27,2025-03-28,1,4999,4999,Wrong Item,Approved,4999.0,East,Net Banking
+RET200113,ORD100113,CUST57411,Beauty,Sunscreen,Sunscreen Model T,2025-07-12,2025-10-07,3,499,1497,Late Delivery,Rejected,0.0,North,Credit Card
+RET200114,ORD100114,CUST58955,Books,Textbook,Textbook Model L,2023-10-29,2023-11-22,1,499,499,Missing Part,Rejected,0.0,North,Credit Card
+RET200115,ORD100115,CUST51005,Electronics,Camera,Camera,2024-12-25,2025-02-22,2,499,998,Defective,Approved,998.0,Central,Net Banking
+RET200116,ORD100116,CUST52784,Electronics,Laptop,Laptop,2025-07-16,2025-07-23,3,1299,3897,Missing Part,Approved,3897.0,West,Net Banking
+RET200117,ORD100117,CUST64485,Beauty,Perfume,Perfume,2025-03-30,2025-04-14,2,4999,9998,Not as Described,Approved,9998.0,Central,Wallet
+RET200118,ORD100118,CUST60107,Electronics,Laptop,Laptop,2025-06-27,2025-07-05,1,1299,1299,Size Issue,Approved,1299.0,East,Debit Card
+RET200119,ORD100119,CUST60752,Electronics,Smartphone,Smartphone,2025-01-05,2025-01-28,1,1299,1299,Defective,Approved,1299.0,North,COD
+RET200120,ORD100120,CUST51387,Beauty,Face Cream,Face Cream,2024-01-10,2024-02-20,3,299,897,Missing Part,Approved,897.0,East,UPI
+RET200121,ORD100121,CUST63273,Electronics,Headphones,Headphones,2025-07-16,2025-09-13,3,4999,14997,Changed Mind,Refunded,12331.17,West,Net Banking
+RET200122,ORD100122,CUST63122,Sports,Yoga Mat,Yoga Mat,2024-09-04,2024-10-18,1,2499,2499,Wrong Item,Approved,2499.0,Central,Net Banking
+RET200123,ORD100123,CUST56354,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model U,2024-03-22,2024-04-22,1,4999,4999,Size Issue,Approved,4999.0,North-East,UPI
+RET200124,ORD100124,CUST55805,Books,Children Book,Children Book,2025-05-22,2025-08-05,2,3499,6998,Defective,Pending,6172.57,North-East,Debit Card
+RET200125,ORD100125,CUST54947,Beauty,Face Cream,Face Cream,2025-07-30,2025-09-07,2,299,598,Defective,Rejected,0.0,Central,UPI
+RET200126,ORD100126,CUST60172,Beauty,Lipstick,Lipstick,2024-11-03,2024-12-10,1,499,499,Wrong Item,Pending,487.71,Central,Net Banking
+RET200127,ORD100127,CUST66616,Beauty,Lipstick,Lipstick,2023-12-04,2024-01-31,3,3499,10497,Not as Described,Pending,3375.07,Central,Credit Card
+RET200128,ORD100128,CUST52028,Beauty,Face Cream,Face Cream Model K,2024-01-17,2024-03-22,3,3499,10497,Not as Described,Approved,10497.0,West,Net Banking
+RET200129,ORD100129,CUST67130,Sports,Dumbbells,Dumbbells,2024-08-07,2024-09-26,2,19999,39998,Damaged,Refunded,39998.0,North-East,Wallet
+RET200130,ORD100130,CUST60966,Electronics,Headphones,Headphones,2025-09-16,2025-10-20,2,799,1598,Size Issue,Pending,1049.19,East,UPI
+RET200131,ORD100131,CUST69096,Books,Non-Fiction,Non-Fiction Model J,2025-08-24,2025-10-17,2,299,598,Wrong Item,Approved,598.0,East,Net Banking
+RET200132,ORD100132,CUST62344,Books,Textbook,Textbook Model V,2025-10-11,2025-10-18,1,3499,3499,Defective,Pending,1481.5,North,Debit Card
+RET200133,ORD100133,CUST60121,Clothing,Jeans,Jeans,2025-03-03,2025-03-28,1,799,799,Size Issue,Exchanged,0.0,North,Debit Card
+RET200134,ORD100134,CUST53315,Sports,Cycle Helmet,Cycle Helmet Model Q,2023-11-30,2024-02-23,2,799,1598,Missing Part,Refunded,1598.0,South,Credit Card
+RET200135,ORD100135,CUST55926,Books,Comics,Comics Model F,2025-01-13,2025-01-19,2,299,598,Not as Described,Approved,598.0,Central,Debit Card
+RET200136,ORD100136,CUST64711,Clothing,Jacket,Jacket,2025-02-14,2025-03-11,2,19999,39998,Not as Described,Pending,22815.63,West,Debit Card
+RET200137,ORD100137,CUST62514,Sports,Cycle Helmet,Cycle Helmet,2024-04-05,2024-05-01,3,1499,4497,Not as Described,Approved,4497.0,East,Net Banking
+RET200138,ORD100138,CUST53362,Books,Comics,Comics Model J,2024-01-16,2024-02-06,2,9999,19998,Missing Part,Approved,19998.0,North,Credit Card
+RET200139,ORD100139,CUST64783,Home & Kitchen,Cookware Set,Cookware Set,2024-12-01,2025-02-04,2,2499,4998,Defective,Approved,4998.0,South,UPI
+RET200140,ORD100140,CUST60443,Electronics,Headphones,Headphones Model E,2023-12-01,2024-01-07,2,9999,19998,Not as Described,Pending,2775.58,West,Net Banking
+RET200141,ORD100141,CUST50173,Electronics,Smartphone,Smartphone,2024-03-24,2024-06-03,3,4999,14997,Late Delivery,Pending,6347.55,South,Debit Card
+RET200142,ORD100142,CUST53993,Electronics,Laptop,Laptop,2025-07-21,2025-09-18,1,499,499,Damaged,Approved,499.0,North-East,Net Banking
+RET200143,ORD100143,CUST68844,Clothing,Jeans,Jeans,2023-10-24,2024-01-11,2,2499,4998,Wrong Item,Approved,4998.0,Central,Debit Card
+RET200144,ORD100144,CUST52218,Sports,Cycle Helmet,Cycle Helmet,2025-03-25,2025-06-04,1,4999,4999,Missing Part,Approved,4999.0,East,Debit Card
+RET200145,ORD100145,CUST50533,Home & Kitchen,Cookware Set,Cookware Set,2025-08-25,2025-10-22,3,3499,10497,Damaged,Pending,3490.45,East,Net Banking
+RET200146,ORD100146,CUST61094,Books,Non-Fiction,Non-Fiction Model V,2025-02-09,2025-05-10,2,499,998,Wrong Item,Pending,809.87,North-East,COD
+RET200147,ORD100147,CUST51212,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-05-14,2024-05-20,2,499,998,Not as Described,Refunded,998.0,East,UPI
+RET200148,ORD100148,CUST56263,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model B,2025-08-24,2025-10-06,2,299,598,Missing Part,Approved,598.0,North-East,COD
+RET200149,ORD100149,CUST62670,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-03-15,2025-05-02,3,2499,7497,Missing Part,Approved,4590.04,Central,Credit Card
+RET200150,ORD100150,CUST67875,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-09-22,2024-12-16,2,2499,4998,Missing Part,Approved,4998.0,South,Wallet
+RET200151,ORD100151,CUST64546,Home & Kitchen,Bedsheet,Bedsheet,2024-10-18,2025-01-05,2,2599,5198,Damaged,Approved,5198.0,North,Wallet
+RET200152,ORD100152,CUST63311,Home & Kitchen,Dining Set,Dining Set Model V,2024-04-03,2024-04-07,1,3499,3499,Not as Described,Refunded,3499.0,North,Credit Card
+RET200153,ORD100153,CUST52204,Clothing,Kurta,Kurta,2025-05-25,2025-05-30,3,1499,4497,Defective,Approved,4497.0,East,COD
+RET200154,ORD100154,CUST52520,Sports,Dumbbells,Dumbbells,2024-12-03,2025-01-13,3,799,2397,Damaged,Approved,2397.0,North-East,Credit Card
+RET200155,ORD100155,CUST66353,Sports,Running Shoes,Running Shoes Model D,2024-07-17,2024-08-20,3,499,1497,Late Delivery,Approved,1497.0,North-East,COD
+RET200156,ORD100156,CUST56560,Electronics,Laptop,Laptop Model O,2024-04-16,2024-06-12,1,3499,3499,Defective,Refunded,3499.0,North-East,Debit Card
+RET200157,ORD100157,CUST52128,Sports,Cycle Helmet,Cycle Helmet,2024-08-25,2024-09-15,3,1999,5997,Size Issue,Pending,4199.21,East,Net Banking
+RET200158,ORD100158,CUST57348,Electronics,Laptop,Laptop Model H,2025-03-11,2025-03-15,2,19999,39998,Defective,Rejected,0.0,West,Net Banking
+RET200159,ORD100159,CUST54253,Sports,Yoga Mat,Yoga Mat,2024-12-03,2025-02-03,3,799,2397,Wrong Item,Approved,2397.0,South,Debit Card
+RET200160,ORD100160,CUST52431,Beauty,Lipstick,Lipstick Model L,2024-03-02,2024-05-12,3,299,897,Size Issue,Rejected,0.0,West,Net Banking
+RET200161,ORD100161,CUST51816,Electronics,Camera,Camera,2024-04-08,2024-04-29,2,799,1598,Late Delivery,Refunded,1598.0,North,Debit Card
+RET200162,ORD100162,CUST56433,Books,Comics,Comics,2025-07-24,2025-09-01,3,1499,4497,Size Issue,Rejected,0.0,Central,Net Banking
+RET200163,ORD100163,CUST55053,Clothing,Jacket,Jacket Model T,2024-10-02,2024-12-14,1,2599,2599,Late Delivery,Refunded,1098.68,North-East,Credit Card
+RET200164,ORD100164,CUST68748,Beauty,Sunscreen,Sunscreen Model P,2025-07-26,2025-10-04,2,799,1598,Changed Mind,Pending,482.75,North-East,COD
+RET200165,ORD100165,CUST59747,Beauty,Face Cream,Face Cream Model F,2025-01-15,2025-03-10,2,299,598,Defective,Rejected,0.0,Central,Credit Card
+RET200166,ORD100166,CUST60243,Books,Textbook,Textbook Model L,2024-12-04,2024-12-21,2,1499,2998,Wrong Item,Rejected,0.0,East,Credit Card
+RET200167,ORD100167,CUST65286,Electronics,Headphones,Headphones,2024-03-15,2024-03-28,1,9999,9999,Missing Part,Approved,9999.0,South,Credit Card
+RET200168,ORD100168,CUST60730,Sports,Cricket Bat,Cricket Bat,2024-04-03,2024-06-06,3,2499,7497,Late Delivery,Rejected,0.0,West,UPI
+RET200169,ORD100169,CUST52951,Beauty,Sunscreen,Sunscreen,2024-06-25,2024-07-23,3,2599,7797,Not as Described,Approved,5048.15,East,Net Banking
+RET200170,ORD100170,CUST50268,Electronics,Smartwatch,Smartwatch,2024-07-19,2024-09-04,2,2499,4998,Changed Mind,Approved,4998.0,East,Net Banking
+RET200171,ORD100171,CUST59457,Electronics,Smartwatch,Smartwatch,2025-05-08,2025-06-13,3,19999,59997,Wrong Item,Pending,7128.3,West,Debit Card
+RET200172,ORD100172,CUST61112,Sports,Cricket Bat,Cricket Bat Model G,2025-06-30,2025-09-04,2,4999,9998,Damaged,Rejected,0.0,North,Credit Card
+RET200173,ORD100173,CUST60914,Beauty,Sunscreen,Sunscreen,2025-07-04,2025-09-08,1,9999,9999,Size Issue,Approved,9999.0,West,Net Banking
+RET200174,ORD100174,CUST59806,Sports,Cricket Bat,Cricket Bat,2025-03-27,2025-06-04,2,9999,19998,Damaged,Pending,5995.21,East,Debit Card
+RET200175,ORD100175,CUST53592,Beauty,Sunscreen,Sunscreen,2025-09-26,2025-10-22,3,499,1497,Changed Mind,Rejected,0.0,North-East,UPI
+RET200176,ORD100176,CUST69121,Beauty,Shampoo,Shampoo,2025-07-18,2025-09-05,1,1299,1299,Wrong Item,Refunded,1299.0,South,UPI
+RET200177,ORD100177,CUST64452,Home & Kitchen,Bedsheet,Bedsheet,2025-09-29,2025-10-19,3,799,2397,Damaged,Refunded,2397.0,North-East,Credit Card
+RET200178,ORD100178,CUST66997,Clothing,Jacket,Jacket,2025-08-31,2025-10-18,2,2499,4998,Defective,Approved,4998.0,Central,Debit Card
+RET200179,ORD100179,CUST58663,Sports,Running Shoes,Running Shoes,2024-07-01,2024-08-06,3,299,897,Late Delivery,Approved,897.0,East,Wallet
+RET200180,ORD100180,CUST56793,Books,Children Book,Children Book,2024-10-14,2024-12-25,3,999,2997,Missing Part,Approved,2997.0,West,Debit Card
+RET200181,ORD100181,CUST54800,Home & Kitchen,Cookware Set,Cookware Set,2024-01-11,2024-02-25,2,1299,2598,Changed Mind,Pending,1941.59,South,Net Banking
+RET200182,ORD100182,CUST58885,Sports,Cricket Bat,Cricket Bat,2025-07-14,2025-09-28,1,999,999,Changed Mind,Approved,999.0,North-East,Credit Card
+RET200183,ORD100183,CUST51721,Electronics,Smartwatch,Smartwatch,2025-02-17,2025-03-02,3,2599,7797,Size Issue,Refunded,5264.35,West,Wallet
+RET200184,ORD100184,CUST65588,Beauty,Shampoo,Shampoo Model J,2024-09-15,2024-10-22,3,1499,4497,Changed Mind,Approved,4497.0,Central,Wallet
+RET200185,ORD100185,CUST51223,Clothing,Dress,Dress Model F,2023-11-29,2024-01-19,2,2499,4998,Late Delivery,Approved,4998.0,North,UPI
+RET200186,ORD100186,CUST59778,Sports,Cycle Helmet,Cycle Helmet,2024-09-30,2024-11-06,2,2499,4998,Not as Described,Exchanged,0.0,South,Net Banking
+RET200187,ORD100187,CUST65337,Home & Kitchen,Mixer Grinder,Mixer Grinder Model K,2024-04-06,2024-06-04,3,1299,3897,Defective,Approved,3897.0,East,Net Banking
+RET200188,ORD100188,CUST56330,Clothing,Jacket,Jacket Model M,2025-01-02,2025-03-09,2,19999,39998,Size Issue,Approved,39998.0,South,COD
+RET200189,ORD100189,CUST60604,Clothing,T-Shirt,T-Shirt,2024-06-20,2024-08-17,2,1299,2598,Late Delivery,Exchanged,0.0,Central,Wallet
+RET200190,ORD100190,CUST68773,Electronics,Headphones,Headphones Model W,2024-06-20,2024-06-28,3,999,2997,Missing Part,Approved,2997.0,North-East,Net Banking
+RET200191,ORD100191,CUST60191,Books,Fiction,Fiction Model J,2024-11-02,2025-01-20,1,1299,1299,Size Issue,Approved,1299.0,West,Wallet
+RET200192,ORD100192,CUST69849,Home & Kitchen,Bedsheet,Bedsheet Model P,2025-04-25,2025-07-20,1,2499,2499,Wrong Item,Refunded,2499.0,Central,COD
+RET200193,ORD100193,CUST67308,Books,Textbook,Textbook,2025-05-22,2025-06-06,1,19999,19999,Changed Mind,Refunded,19999.0,Central,Net Banking
+RET200194,ORD100194,CUST54911,Clothing,Kurta,Kurta Model O,2024-02-19,2024-05-17,1,799,799,Not as Described,Pending,390.57,North,COD
+RET200195,ORD100195,CUST54324,Sports,Running Shoes,Running Shoes,2023-12-21,2024-03-02,2,1999,3998,Damaged,Pending,1232.06,West,Debit Card
+RET200196,ORD100196,CUST50099,Books,Non-Fiction,Non-Fiction,2023-12-08,2024-02-01,2,499,998,Damaged,Pending,540.08,North,COD
+RET200197,ORD100197,CUST51040,Home & Kitchen,Bedsheet,Bedsheet,2024-03-09,2024-05-31,3,499,1497,Missing Part,Pending,629.28,West,COD
+RET200198,ORD100198,CUST62310,Electronics,Camera,Camera,2024-10-13,2024-10-29,1,9999,9999,Missing Part,Exchanged,0.0,Central,Credit Card
+RET200199,ORD100199,CUST57298,Electronics,Smartphone,Smartphone Model O,2025-09-11,2025-10-19,3,1299,3897,Not as Described,Approved,3897.0,East,Credit Card
+RET200200,ORD100200,CUST59033,Clothing,T-Shirt,T-Shirt,2025-08-29,2025-10-22,3,2599,7797,Damaged,Refunded,7797.0,South,Credit Card
+RET200201,ORD100201,CUST52205,Electronics,Camera,Camera,2025-06-26,2025-09-21,3,4999,14997,Damaged,Refunded,14997.0,West,COD
+RET200202,ORD100202,CUST57679,Sports,Dumbbells,Dumbbells Model Y,2023-12-19,2024-01-06,3,1499,4497,Changed Mind,Exchanged,0.0,North-East,Net Banking
+RET200203,ORD100203,CUST60450,Sports,Cycle Helmet,Cycle Helmet Model K,2024-06-21,2024-07-30,1,1999,1999,Changed Mind,Exchanged,0.0,West,Debit Card
+RET200204,ORD100204,CUST59017,Electronics,Camera,Camera Model X,2024-04-19,2024-07-09,3,499,1497,Defective,Approved,1497.0,North-East,Wallet
+RET200205,ORD100205,CUST62490,Sports,Cricket Bat,Cricket Bat Model N,2024-03-23,2024-05-01,2,499,998,Changed Mind,Approved,998.0,South,Debit Card
+RET200206,ORD100206,CUST54731,Beauty,Face Cream,Face Cream,2024-12-22,2025-03-04,3,499,1497,Changed Mind,Approved,1497.0,East,Wallet
+RET200207,ORD100207,CUST52591,Beauty,Perfume,Perfume,2024-05-05,2024-05-12,2,499,998,Damaged,Approved,998.0,North,Credit Card
+RET200208,ORD100208,CUST69254,Books,Comics,Comics,2024-05-23,2024-07-05,2,999,1998,Damaged,Exchanged,0.0,South,Credit Card
+RET200209,ORD100209,CUST53845,Books,Children Book,Children Book Model W,2025-07-02,2025-07-29,2,2599,5198,Late Delivery,Refunded,5198.0,West,COD
+RET200210,ORD100210,CUST67487,Books,Textbook,Textbook,2024-10-25,2024-12-30,2,2599,5198,Not as Described,Rejected,0.0,East,Credit Card
+RET200211,ORD100211,CUST62148,Home & Kitchen,Bedsheet,Bedsheet,2024-06-05,2024-06-24,1,19999,19999,Missing Part,Approved,19999.0,East,Credit Card
+RET200212,ORD100212,CUST56429,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-06-30,2024-09-02,3,9999,29997,Late Delivery,Pending,20543.34,West,Wallet
+RET200213,ORD100213,CUST66076,Beauty,Shampoo,Shampoo Model L,2024-04-13,2024-05-01,3,2499,7497,Size Issue,Rejected,0.0,Central,Wallet
+RET200214,ORD100214,CUST51925,Sports,Yoga Mat,Yoga Mat Model C,2025-09-06,2025-09-13,1,499,499,Changed Mind,Approved,499.0,North,Wallet
+RET200215,ORD100215,CUST54949,Electronics,Laptop,Laptop,2024-11-08,2024-11-16,3,4999,14997,Not as Described,Pending,14005.75,North-East,COD
+RET200216,ORD100216,CUST50516,Electronics,Camera,Camera,2023-11-04,2023-11-07,3,2499,7497,Late Delivery,Pending,4016.43,North,Net Banking
+RET200217,ORD100217,CUST64110,Clothing,T-Shirt,T-Shirt Model Q,2024-03-23,2024-04-23,1,2599,2599,Defective,Pending,656.03,East,COD
+RET200218,ORD100218,CUST52590,Home & Kitchen,Bedsheet,Bedsheet,2024-06-28,2024-09-26,1,299,299,Wrong Item,Approved,299.0,North-East,Wallet
+RET200219,ORD100219,CUST51039,Electronics,Smartwatch,Smartwatch,2025-05-10,2025-07-10,1,299,299,Wrong Item,Pending,210.15,West,COD
+RET200220,ORD100220,CUST60856,Sports,Yoga Mat,Yoga Mat Model B,2024-06-14,2024-07-12,3,4999,14997,Damaged,Refunded,14997.0,North,Wallet
+RET200221,ORD100221,CUST59188,Sports,Cycle Helmet,Cycle Helmet Model F,2024-09-09,2024-09-12,1,19999,19999,Missing Part,Rejected,0.0,North,Debit Card
+RET200222,ORD100222,CUST55324,Sports,Dumbbells,Dumbbells,2024-11-24,2025-02-19,3,2599,7797,Size Issue,Approved,7797.0,North-East,Wallet
+RET200223,ORD100223,CUST52570,Sports,Cricket Bat,Cricket Bat,2025-01-12,2025-02-11,1,4999,4999,Missing Part,Approved,4999.0,East,UPI
+RET200224,ORD100224,CUST58957,Beauty,Lipstick,Lipstick,2025-05-11,2025-06-29,2,999,1998,Missing Part,Approved,1998.0,North,Net Banking
+RET200225,ORD100225,CUST59679,Clothing,T-Shirt,T-Shirt,2024-03-28,2024-05-16,3,1299,3897,Missing Part,Refunded,3897.0,East,Debit Card
+RET200226,ORD100226,CUST53492,Electronics,Smartphone,Smartphone Model O,2024-10-25,2024-11-29,1,4999,4999,Not as Described,Approved,4999.0,Central,Net Banking
+RET200227,ORD100227,CUST66792,Beauty,Face Cream,Face Cream,2024-10-19,2024-12-29,1,799,799,Defective,Rejected,0.0,West,UPI
+RET200228,ORD100228,CUST59564,Beauty,Lipstick,Lipstick Model X,2025-05-17,2025-06-18,3,2499,7497,Missing Part,Rejected,0.0,South,Credit Card
+RET200229,ORD100229,CUST58812,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2023-12-26,2024-01-17,2,1999,3998,Wrong Item,Approved,3998.0,East,Debit Card
+RET200230,ORD100230,CUST58081,Books,Children Book,Children Book,2024-05-10,2024-07-08,1,3499,3499,Missing Part,Approved,2091.86,East,COD
+RET200231,ORD100231,CUST60969,Beauty,Sunscreen,Sunscreen,2024-09-15,2024-12-02,3,19999,59997,Missing Part,Approved,59997.0,East,Debit Card
+RET200232,ORD100232,CUST66090,Sports,Dumbbells,Dumbbells,2024-08-05,2024-09-25,2,4999,9998,Size Issue,Approved,9998.0,North-East,Net Banking
+RET200233,ORD100233,CUST50882,Books,Children Book,Children Book Model G,2025-01-13,2025-02-20,3,2599,7797,Missing Part,Approved,7797.0,North-East,COD
+RET200234,ORD100234,CUST54561,Books,Textbook,Textbook,2025-08-27,2025-09-16,3,1499,4497,Not as Described,Approved,4497.0,Central,COD
+RET200235,ORD100235,CUST69079,Beauty,Sunscreen,Sunscreen,2025-09-30,2025-10-18,1,299,299,Wrong Item,Refunded,299.0,North,Credit Card
+RET200236,ORD100236,CUST61633,Clothing,Jacket,Jacket,2025-08-13,2025-10-17,2,799,1598,Defective,Exchanged,0.0,West,UPI
+RET200237,ORD100237,CUST50346,Electronics,Headphones,Headphones,2025-04-06,2025-06-17,3,9999,29997,Defective,Pending,6630.29,West,COD
+RET200238,ORD100238,CUST69287,Books,Comics,Comics,2023-11-17,2024-01-18,1,499,499,Wrong Item,Approved,499.0,North,Wallet
+RET200239,ORD100239,CUST54643,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-05-21,2024-07-27,2,3499,6998,Not as Described,Approved,5325.46,East,UPI
+RET200240,ORD100240,CUST59840,Electronics,Smartphone,Smartphone,2024-10-08,2024-12-30,1,19999,19999,Changed Mind,Pending,3286.92,Central,Credit Card
+RET200241,ORD100241,CUST68085,Clothing,Kurta,Kurta,2025-02-07,2025-03-09,2,1999,3998,Missing Part,Pending,745.17,West,UPI
+RET200242,ORD100242,CUST56466,Beauty,Sunscreen,Sunscreen,2023-10-27,2023-11-24,1,3499,3499,Wrong Item,Approved,3499.0,Central,UPI
+RET200243,ORD100243,CUST67593,Clothing,Kurta,Kurta,2025-02-02,2025-02-17,2,4999,9998,Defective,Pending,4893.86,Central,COD
+RET200244,ORD100244,CUST62863,Sports,Yoga Mat,Yoga Mat,2025-02-02,2025-04-23,1,999,999,Late Delivery,Refunded,999.0,Central,Net Banking
+RET200245,ORD100245,CUST52778,Books,Non-Fiction,Non-Fiction,2024-06-23,2024-08-02,1,299,299,Missing Part,Approved,299.0,West,Net Banking
+RET200246,ORD100246,CUST54518,Sports,Running Shoes,Running Shoes,2025-03-04,2025-05-25,3,2599,7797,Size Issue,Pending,5031.09,Central,Credit Card
+RET200247,ORD100247,CUST66045,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-01-26,2025-04-16,1,299,299,Not as Described,Refunded,299.0,South,Credit Card
+RET200248,ORD100248,CUST62582,Sports,Cycle Helmet,Cycle Helmet Model N,2025-09-23,2025-10-19,3,9999,29997,Wrong Item,Refunded,29997.0,Central,UPI
+RET200249,ORD100249,CUST57227,Home & Kitchen,Cookware Set,Cookware Set,2025-04-25,2025-06-01,1,999,999,Not as Described,Refunded,999.0,Central,Net Banking
+RET200250,ORD100250,CUST53710,Sports,Yoga Mat,Yoga Mat,2025-05-01,2025-06-17,3,499,1497,Changed Mind,Refunded,1136.96,West,UPI
+RET200251,ORD100251,CUST58112,Home & Kitchen,Cookware Set,Cookware Set,2024-10-13,2024-10-25,2,2599,5198,Changed Mind,Refunded,4189.3,North-East,Net Banking
+RET200252,ORD100252,CUST61490,Books,Comics,Comics Model F,2025-07-14,2025-08-01,1,2499,2499,Defective,Refunded,2499.0,Central,Debit Card
+RET200253,ORD100253,CUST69558,Sports,Dumbbells,Dumbbells,2025-10-12,2025-10-20,3,499,1497,Wrong Item,Approved,1497.0,South,COD
+RET200254,ORD100254,CUST51943,Home & Kitchen,Mixer Grinder,Mixer Grinder Model E,2024-07-04,2024-07-23,3,799,2397,Missing Part,Approved,2397.0,West,Credit Card
+RET200255,ORD100255,CUST68922,Books,Textbook,Textbook Model M,2025-01-27,2025-02-06,3,299,897,Missing Part,Refunded,897.0,Central,Wallet
+RET200256,ORD100256,CUST59117,Books,Textbook,Textbook,2025-03-05,2025-04-16,3,1499,4497,Wrong Item,Approved,4497.0,North-East,COD
+RET200257,ORD100257,CUST61739,Electronics,Camera,Camera,2025-01-04,2025-02-01,2,299,598,Defective,Approved,598.0,Central,Net Banking
+RET200258,ORD100258,CUST54280,Sports,Running Shoes,Running Shoes Model V,2023-12-11,2023-12-17,1,3499,3499,Damaged,Pending,2927.62,North,Credit Card
+RET200259,ORD100259,CUST64461,Beauty,Face Cream,Face Cream Model N,2024-05-17,2024-08-14,1,299,299,Late Delivery,Refunded,299.0,North,Wallet
+RET200260,ORD100260,CUST61811,Home & Kitchen,Cookware Set,Cookware Set,2025-08-17,2025-09-08,1,19999,19999,Changed Mind,Approved,19999.0,West,Wallet
+RET200261,ORD100261,CUST52989,Books,Fiction,Fiction,2025-02-22,2025-03-04,1,299,299,Not as Described,Rejected,0.0,North,UPI
+RET200262,ORD100262,CUST61259,Electronics,Smartwatch,Smartwatch Model P,2024-01-03,2024-02-02,2,499,998,Wrong Item,Approved,998.0,East,Debit Card
+RET200263,ORD100263,CUST59806,Clothing,Dress,Dress Model Y,2024-03-07,2024-05-29,3,499,1497,Damaged,Approved,1497.0,Central,Wallet
+RET200264,ORD100264,CUST55378,Beauty,Perfume,Perfume Model U,2024-03-26,2024-05-18,3,499,1497,Wrong Item,Pending,1287.36,North,Credit Card
+RET200265,ORD100265,CUST54036,Sports,Running Shoes,Running Shoes,2025-01-04,2025-02-14,1,1999,1999,Changed Mind,Approved,1999.0,Central,Net Banking
+RET200266,ORD100266,CUST69662,Books,Comics,Comics,2025-09-29,2025-10-03,3,2499,7497,Changed Mind,Refunded,7497.0,North-East,COD
+RET200267,ORD100267,CUST59685,Books,Fiction,Fiction Model Z,2024-06-24,2024-08-27,2,1499,2998,Wrong Item,Approved,2998.0,Central,UPI
+RET200268,ORD100268,CUST61833,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-05-27,2025-07-20,2,299,598,Size Issue,Rejected,0.0,West,UPI
+RET200269,ORD100269,CUST50547,Sports,Yoga Mat,Yoga Mat,2024-05-30,2024-06-05,1,299,299,Late Delivery,Refunded,299.0,North-East,Wallet
+RET200270,ORD100270,CUST66419,Beauty,Lipstick,Lipstick Model C,2025-08-08,2025-10-16,3,799,2397,Late Delivery,Pending,665.09,North,Net Banking
+RET200271,ORD100271,CUST56659,Clothing,Jacket,Jacket,2025-06-14,2025-09-04,3,2599,7797,Missing Part,Pending,515.5,North-East,Credit Card
+RET200272,ORD100272,CUST51898,Clothing,T-Shirt,T-Shirt Model D,2025-01-29,2025-04-18,3,499,1497,Size Issue,Approved,1497.0,North,UPI
+RET200273,ORD100273,CUST54497,Books,Fiction,Fiction,2024-10-12,2024-12-18,3,1499,4497,Size Issue,Refunded,4497.0,East,Credit Card
+RET200274,ORD100274,CUST58807,Books,Fiction,Fiction Model A,2024-09-30,2024-11-24,2,499,998,Late Delivery,Rejected,0.0,North-East,Net Banking
+RET200275,ORD100275,CUST52526,Beauty,Lipstick,Lipstick,2023-12-18,2024-02-20,3,9999,29997,Wrong Item,Approved,29997.0,Central,Wallet
+RET200276,ORD100276,CUST53780,Clothing,Jacket,Jacket,2023-11-04,2023-12-06,1,1999,1999,Missing Part,Rejected,0.0,South,Credit Card
+RET200277,ORD100277,CUST51159,Sports,Running Shoes,Running Shoes,2024-07-03,2024-08-26,3,2499,7497,Defective,Approved,7497.0,North,Net Banking
+RET200278,ORD100278,CUST51726,Clothing,Jeans,Jeans Model B,2024-12-06,2024-12-15,2,999,1998,Late Delivery,Refunded,1998.0,East,UPI
+RET200279,ORD100279,CUST68124,Beauty,Face Cream,Face Cream,2024-08-16,2024-10-28,2,2499,4998,Defective,Pending,1212.43,Central,COD
+RET200280,ORD100280,CUST56404,Books,Comics,Comics Model H,2024-03-25,2024-03-26,2,19999,39998,Damaged,Approved,39998.0,East,UPI
+RET200281,ORD100281,CUST62330,Books,Textbook,Textbook,2025-04-17,2025-05-18,2,3499,6998,Damaged,Rejected,0.0,South,Wallet
+RET200282,ORD100282,CUST59170,Electronics,Smartphone,Smartphone Model Q,2024-12-18,2025-03-18,2,19999,39998,Wrong Item,Rejected,0.0,Central,UPI
+RET200283,ORD100283,CUST66562,Clothing,Dress,Dress,2025-05-26,2025-06-03,2,299,598,Late Delivery,Pending,78.16,East,Debit Card
+RET200284,ORD100284,CUST62877,Books,Textbook,Textbook,2024-07-27,2024-08-26,1,1999,1999,Wrong Item,Refunded,1999.0,South,UPI
+RET200285,ORD100285,CUST55387,Beauty,Lipstick,Lipstick,2024-02-23,2024-05-02,2,3499,6998,Changed Mind,Exchanged,0.0,West,Debit Card
+RET200286,ORD100286,CUST65183,Home & Kitchen,Cookware Set,Cookware Set,2025-09-24,2025-10-17,3,1499,4497,Defective,Pending,966.95,South,UPI
+RET200287,ORD100287,CUST58134,Home & Kitchen,Bedsheet,Bedsheet,2025-09-15,2025-10-20,1,999,999,Not as Described,Approved,999.0,Central,Wallet
+RET200288,ORD100288,CUST68027,Clothing,T-Shirt,T-Shirt,2024-03-14,2024-03-30,1,499,499,Changed Mind,Approved,499.0,South,Credit Card
+RET200289,ORD100289,CUST63127,Home & Kitchen,Cookware Set,Cookware Set,2024-07-14,2024-07-24,1,1999,1999,Changed Mind,Exchanged,0.0,North-East,COD
+RET200290,ORD100290,CUST54221,Electronics,Headphones,Headphones,2025-02-06,2025-02-13,1,1999,1999,Missing Part,Refunded,1999.0,West,UPI
+RET200291,ORD100291,CUST62542,Books,Children Book,Children Book,2024-05-29,2024-06-22,2,19999,39998,Damaged,Approved,39998.0,Central,Net Banking
+RET200292,ORD100292,CUST58054,Books,Textbook,Textbook,2025-05-08,2025-07-09,1,299,299,Missing Part,Approved,299.0,South,Wallet
+RET200293,ORD100293,CUST67230,Clothing,Jacket,Jacket Model M,2024-10-24,2024-12-25,3,4999,14997,Defective,Refunded,14997.0,West,Debit Card
+RET200294,ORD100294,CUST55893,Electronics,Headphones,Headphones,2023-11-22,2023-12-28,1,499,499,Defective,Refunded,499.0,Central,Credit Card
+RET200295,ORD100295,CUST55231,Electronics,Laptop,Laptop Model I,2025-04-21,2025-04-29,1,19999,19999,Missing Part,Rejected,0.0,East,Credit Card
+RET200296,ORD100296,CUST55771,Clothing,Jacket,Jacket,2025-10-06,2025-10-18,1,1999,1999,Size Issue,Pending,703.01,Central,Credit Card
+RET200297,ORD100297,CUST66130,Sports,Cricket Bat,Cricket Bat,2023-11-30,2023-12-12,1,1299,1299,Not as Described,Approved,1299.0,North,Debit Card
+RET200298,ORD100298,CUST56602,Clothing,Kurta,Kurta Model Z,2024-09-18,2024-09-26,1,799,799,Size Issue,Approved,799.0,North,Net Banking
+RET200299,ORD100299,CUST61957,Electronics,Headphones,Headphones Model V,2024-12-01,2025-02-15,1,999,999,Size Issue,Approved,999.0,North-East,COD
+RET200300,ORD100300,CUST65965,Books,Textbook,Textbook,2025-05-20,2025-08-17,3,499,1497,Size Issue,Refunded,1497.0,West,Debit Card
+RET200301,ORD100301,CUST59651,Clothing,Jeans,Jeans Model W,2025-05-31,2025-07-21,3,19999,59997,Changed Mind,Approved,59997.0,North-East,Net Banking
+RET200302,ORD100302,CUST53412,Beauty,Shampoo,Shampoo,2024-01-10,2024-02-10,2,999,1998,Size Issue,Exchanged,0.0,North-East,UPI
+RET200303,ORD100303,CUST61002,Beauty,Face Cream,Face Cream,2024-07-04,2024-10-01,1,799,799,Damaged,Approved,799.0,North,COD
+RET200304,ORD100304,CUST64360,Books,Children Book,Children Book Model N,2025-03-10,2025-04-28,2,9999,19998,Wrong Item,Rejected,0.0,West,Net Banking
+RET200305,ORD100305,CUST57392,Clothing,Dress,Dress,2023-11-26,2024-01-03,1,799,799,Wrong Item,Approved,799.0,East,Credit Card
+RET200306,ORD100306,CUST62304,Clothing,T-Shirt,T-Shirt,2024-01-26,2024-03-10,3,799,2397,Not as Described,Exchanged,0.0,North-East,UPI
+RET200307,ORD100307,CUST64134,Books,Non-Fiction,Non-Fiction Model N,2024-03-31,2024-04-07,1,999,999,Missing Part,Approved,999.0,North-East,Net Banking
+RET200308,ORD100308,CUST67699,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-01-29,2024-02-05,2,2499,4998,Not as Described,Rejected,0.0,South,UPI
+RET200309,ORD100309,CUST61824,Electronics,Smartwatch,Smartwatch,2025-08-30,2025-10-18,2,999,1998,Late Delivery,Approved,969.86,North,COD
+RET200310,ORD100310,CUST53785,Home & Kitchen,Bedsheet,Bedsheet,2025-08-29,2025-10-02,1,4999,4999,Defective,Pending,1937.25,West,Debit Card
+RET200311,ORD100311,CUST56114,Beauty,Face Cream,Face Cream,2025-02-10,2025-03-16,1,299,299,Size Issue,Refunded,299.0,North-East,Wallet
+RET200312,ORD100312,CUST53169,Electronics,Headphones,Headphones Model N,2025-06-17,2025-07-17,3,3499,10497,Missing Part,Approved,10497.0,Central,Wallet
+RET200313,ORD100313,CUST65560,Sports,Dumbbells,Dumbbells,2024-01-11,2024-03-02,3,2499,7497,Size Issue,Approved,7497.0,North,COD
+RET200314,ORD100314,CUST55665,Clothing,Jeans,Jeans Model E,2023-12-05,2024-01-29,1,499,499,Missing Part,Exchanged,0.0,South,Wallet
+RET200315,ORD100315,CUST54846,Sports,Cricket Bat,Cricket Bat,2023-12-30,2024-01-11,2,3499,6998,Defective,Rejected,0.0,East,Net Banking
+RET200316,ORD100316,CUST65013,Electronics,Camera,Camera,2024-12-25,2025-01-09,2,299,598,Wrong Item,Approved,598.0,North,Net Banking
+RET200317,ORD100317,CUST53310,Home & Kitchen,Dining Set,Dining Set Model N,2024-07-19,2024-09-07,3,19999,59997,Not as Described,Rejected,0.0,North,Credit Card
+RET200318,ORD100318,CUST59025,Beauty,Shampoo,Shampoo Model V,2025-10-02,2025-10-22,2,499,998,Changed Mind,Refunded,998.0,North,Wallet
+RET200319,ORD100319,CUST65572,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-08-28,2024-10-07,2,4999,9998,Wrong Item,Refunded,9998.0,South,Credit Card
+RET200320,ORD100320,CUST59847,Books,Children Book,Children Book Model K,2024-07-24,2024-09-16,3,4999,14997,Changed Mind,Pending,2818.47,West,Wallet
+RET200321,ORD100321,CUST65875,Sports,Cricket Bat,Cricket Bat Model Q,2024-04-02,2024-04-11,2,499,998,Damaged,Pending,402.58,South,Credit Card
+RET200322,ORD100322,CUST56578,Electronics,Laptop,Laptop,2023-12-13,2024-01-29,3,2499,7497,Not as Described,Approved,7497.0,Central,COD
+RET200323,ORD100323,CUST54060,Books,Fiction,Fiction,2025-03-06,2025-05-22,2,2599,5198,Defective,Approved,5198.0,East,Credit Card
+RET200324,ORD100324,CUST58476,Books,Fiction,Fiction,2024-11-21,2024-11-28,1,9999,9999,Changed Mind,Refunded,9999.0,South,Wallet
+RET200325,ORD100325,CUST57377,Books,Non-Fiction,Non-Fiction,2024-12-15,2025-02-19,1,799,799,Damaged,Refunded,799.0,West,Credit Card
+RET200326,ORD100326,CUST55676,Sports,Yoga Mat,Yoga Mat,2025-07-06,2025-08-15,3,2499,7497,Late Delivery,Exchanged,0.0,West,COD
+RET200327,ORD100327,CUST61427,Beauty,Perfume,Perfume,2024-08-27,2024-11-22,3,499,1497,Wrong Item,Refunded,1497.0,North,Net Banking
+RET200328,ORD100328,CUST62263,Sports,Cycle Helmet,Cycle Helmet Model J,2025-09-22,2025-10-06,2,9999,19998,Defective,Approved,19998.0,East,Debit Card
+RET200329,ORD100329,CUST59791,Clothing,Jeans,Jeans,2024-06-25,2024-07-03,3,4999,14997,Size Issue,Approved,14997.0,North-East,UPI
+RET200330,ORD100330,CUST66298,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model M,2024-11-23,2024-11-28,3,999,2997,Changed Mind,Pending,1714.41,East,Wallet
+RET200331,ORD100331,CUST57287,Books,Comics,Comics Model P,2025-09-09,2025-10-18,2,499,998,Size Issue,Refunded,998.0,East,UPI
+RET200332,ORD100332,CUST65427,Clothing,Kurta,Kurta Model R,2024-04-27,2024-07-24,2,299,598,Changed Mind,Pending,132.91,North-East,Debit Card
+RET200333,ORD100333,CUST63779,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-08-19,2024-10-18,1,499,499,Wrong Item,Rejected,0.0,West,Credit Card
+RET200334,ORD100334,CUST66400,Electronics,Smartwatch,Smartwatch,2024-12-19,2024-12-26,1,299,299,Missing Part,Approved,299.0,Central,COD
+RET200335,ORD100335,CUST54694,Home & Kitchen,Mixer Grinder,Mixer Grinder Model P,2024-09-27,2024-12-17,1,2599,2599,Changed Mind,Approved,1627.04,South,Net Banking
+RET200336,ORD100336,CUST55192,Beauty,Face Cream,Face Cream,2025-01-09,2025-04-01,2,499,998,Missing Part,Approved,998.0,North,UPI
+RET200337,ORD100337,CUST67491,Clothing,Kurta,Kurta Model K,2025-04-18,2025-05-13,1,1499,1499,Changed Mind,Pending,939.4,South,Wallet
+RET200338,ORD100338,CUST61284,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-03-21,2025-06-05,2,1499,2998,Late Delivery,Approved,2998.0,East,COD
+RET200339,ORD100339,CUST67049,Sports,Cycle Helmet,Cycle Helmet,2025-09-25,2025-10-13,2,19999,39998,Not as Described,Exchanged,0.0,East,Credit Card
+RET200340,ORD100340,CUST55403,Beauty,Face Cream,Face Cream,2024-03-05,2024-04-02,3,2499,7497,Wrong Item,Approved,7497.0,East,Wallet
+RET200341,ORD100341,CUST51225,Beauty,Perfume,Perfume Model T,2023-12-11,2024-02-26,1,4999,4999,Damaged,Pending,3267.18,North,Wallet
+RET200342,ORD100342,CUST53795,Beauty,Lipstick,Lipstick,2025-05-05,2025-06-07,2,4999,9998,Damaged,Pending,2054.54,East,COD
+RET200343,ORD100343,CUST53309,Books,Comics,Comics,2025-07-04,2025-10-02,1,799,799,Wrong Item,Approved,799.0,East,UPI
+RET200344,ORD100344,CUST53483,Beauty,Shampoo,Shampoo Model Y,2024-07-18,2024-09-23,1,799,799,Size Issue,Approved,799.0,North,Net Banking
+RET200345,ORD100345,CUST66265,Clothing,Dress,Dress,2023-10-25,2023-10-27,3,799,2397,Not as Described,Approved,1646.92,South,UPI
+RET200346,ORD100346,CUST66768,Electronics,Smartphone,Smartphone Model U,2024-06-15,2024-08-13,2,999,1998,Damaged,Approved,1611.57,East,Debit Card
+RET200347,ORD100347,CUST60247,Beauty,Face Cream,Face Cream,2023-12-08,2023-12-10,1,3499,3499,Defective,Pending,596.62,West,Net Banking
+RET200348,ORD100348,CUST58792,Books,Fiction,Fiction,2024-10-07,2024-10-31,1,1999,1999,Late Delivery,Approved,1999.0,West,Wallet
+RET200349,ORD100349,CUST65672,Beauty,Shampoo,Shampoo,2025-10-04,2025-10-12,1,3499,3499,Not as Described,Approved,3499.0,Central,Wallet
+RET200350,ORD100350,CUST64358,Clothing,Jacket,Jacket,2024-10-24,2025-01-11,1,299,299,Size Issue,Refunded,299.0,West,COD
+RET200351,ORD100351,CUST53701,Beauty,Lipstick,Lipstick,2024-07-16,2024-10-08,2,3499,6998,Changed Mind,Approved,6998.0,North-East,Debit Card
+RET200352,ORD100352,CUST67010,Sports,Cycle Helmet,Cycle Helmet,2025-08-30,2025-10-01,2,999,1998,Missing Part,Approved,1998.0,South,Net Banking
+RET200353,ORD100353,CUST51789,Electronics,Laptop,Laptop,2025-02-14,2025-04-19,1,19999,19999,Changed Mind,Approved,19999.0,East,Debit Card
+RET200354,ORD100354,CUST51650,Sports,Dumbbells,Dumbbells,2024-11-13,2025-01-04,1,299,299,Not as Described,Approved,299.0,North,COD
+RET200355,ORD100355,CUST64650,Home & Kitchen,Cookware Set,Cookware Set Model X,2025-08-22,2025-08-25,1,3499,3499,Wrong Item,Approved,2360.25,Central,Net Banking
+RET200356,ORD100356,CUST59982,Sports,Cycle Helmet,Cycle Helmet,2025-09-09,2025-10-20,2,999,1998,Not as Described,Refunded,1998.0,East,Net Banking
+RET200357,ORD100357,CUST69660,Beauty,Perfume,Perfume Model D,2024-01-30,2024-04-24,1,1999,1999,Late Delivery,Approved,1999.0,Central,Net Banking
+RET200358,ORD100358,CUST62252,Books,Fiction,Fiction,2024-04-08,2024-06-11,1,3499,3499,Missing Part,Refunded,3499.0,North,Debit Card
+RET200359,ORD100359,CUST56420,Clothing,T-Shirt,T-Shirt Model M,2024-05-30,2024-07-28,1,999,999,Missing Part,Pending,107.66,North,Wallet
+RET200360,ORD100360,CUST69295,Electronics,Smartwatch,Smartwatch,2025-06-17,2025-08-21,1,2599,2599,Damaged,Exchanged,0.0,Central,Wallet
+RET200361,ORD100361,CUST51592,Sports,Running Shoes,Running Shoes Model P,2025-03-26,2025-04-18,3,799,2397,Size Issue,Rejected,0.0,North,COD
+RET200362,ORD100362,CUST69679,Sports,Cricket Bat,Cricket Bat,2024-11-19,2025-01-12,3,2599,7797,Late Delivery,Refunded,7797.0,West,Debit Card
+RET200363,ORD100363,CUST59640,Beauty,Shampoo,Shampoo,2025-06-30,2025-09-28,3,4999,14997,Defective,Rejected,0.0,North-East,Wallet
+RET200364,ORD100364,CUST68140,Books,Non-Fiction,Non-Fiction,2025-07-23,2025-08-30,3,799,2397,Size Issue,Approved,2397.0,Central,Net Banking
+RET200365,ORD100365,CUST60564,Books,Fiction,Fiction Model R,2025-02-25,2025-05-11,3,4999,14997,Late Delivery,Refunded,14997.0,West,UPI
+RET200366,ORD100366,CUST67129,Electronics,Smartphone,Smartphone,2023-12-16,2024-03-11,1,1299,1299,Size Issue,Approved,1299.0,East,Wallet
+RET200367,ORD100367,CUST58211,Clothing,T-Shirt,T-Shirt Model J,2024-05-18,2024-07-27,1,499,499,Changed Mind,Approved,499.0,North-East,Wallet
+RET200368,ORD100368,CUST68392,Beauty,Shampoo,Shampoo,2025-10-04,2025-10-17,3,2599,7797,Missing Part,Approved,7797.0,North-East,Debit Card
+RET200369,ORD100369,CUST68093,Electronics,Smartphone,Smartphone Model G,2025-07-19,2025-09-14,1,499,499,Defective,Refunded,499.0,Central,Net Banking
+RET200370,ORD100370,CUST69772,Clothing,Jeans,Jeans,2024-04-21,2024-07-18,1,499,499,Wrong Item,Approved,499.0,West,UPI
+RET200371,ORD100371,CUST64042,Home & Kitchen,Dining Set,Dining Set,2024-04-04,2024-06-18,2,1999,3998,Size Issue,Approved,3998.0,North,Credit Card
+RET200372,ORD100372,CUST60572,Sports,Yoga Mat,Yoga Mat Model U,2025-07-14,2025-10-07,2,799,1598,Defective,Rejected,0.0,North,Wallet
+RET200373,ORD100373,CUST60416,Sports,Dumbbells,Dumbbells Model Q,2023-12-31,2024-03-05,1,1299,1299,Wrong Item,Approved,1299.0,East,Credit Card
+RET200374,ORD100374,CUST56992,Books,Textbook,Textbook,2024-08-18,2024-09-15,3,4999,14997,Damaged,Rejected,0.0,North,Wallet
+RET200375,ORD100375,CUST61338,Beauty,Shampoo,Shampoo Model T,2025-07-20,2025-08-21,1,999,999,Wrong Item,Pending,320.62,West,Debit Card
+RET200376,ORD100376,CUST67703,Books,Textbook,Textbook,2025-04-04,2025-05-22,3,299,897,Damaged,Refunded,897.0,East,Wallet
+RET200377,ORD100377,CUST56309,Home & Kitchen,Dining Set,Dining Set,2024-01-29,2024-02-20,3,999,2997,Wrong Item,Rejected,0.0,South,Wallet
+RET200378,ORD100378,CUST56986,Books,Children Book,Children Book Model G,2025-04-25,2025-07-24,3,299,897,Wrong Item,Refunded,897.0,North-East,Wallet
+RET200379,ORD100379,CUST55039,Electronics,Smartwatch,Smartwatch Model B,2024-01-20,2024-01-30,1,2599,2599,Wrong Item,Approved,2599.0,Central,Credit Card
+RET200380,ORD100380,CUST58476,Beauty,Lipstick,Lipstick,2024-12-10,2025-02-04,2,1499,2998,Damaged,Approved,2998.0,North-East,Wallet
+RET200381,ORD100381,CUST52073,Books,Comics,Comics,2024-01-05,2024-02-20,3,999,2997,Late Delivery,Approved,2997.0,Central,UPI
+RET200382,ORD100382,CUST59225,Beauty,Lipstick,Lipstick,2025-08-29,2025-09-02,2,3499,6998,Missing Part,Approved,6998.0,Central,Debit Card
+RET200383,ORD100383,CUST54722,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model A,2025-05-11,2025-07-22,1,3499,3499,Wrong Item,Approved,2443.45,East,Credit Card
+RET200384,ORD100384,CUST61268,Clothing,Dress,Dress Model Q,2024-03-16,2024-04-06,1,2499,2499,Changed Mind,Approved,2499.0,North,Credit Card
+RET200385,ORD100385,CUST68590,Electronics,Camera,Camera,2025-05-07,2025-05-17,2,799,1598,Changed Mind,Pending,400.6,North-East,Net Banking
+RET200386,ORD100386,CUST65965,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-08-24,2025-09-24,1,299,299,Not as Described,Approved,148.53,West,Debit Card
+RET200387,ORD100387,CUST60017,Books,Comics,Comics,2025-05-25,2025-07-11,2,299,598,Size Issue,Exchanged,0.0,North,Debit Card
+RET200388,ORD100388,CUST58067,Clothing,Dress,Dress,2024-10-25,2024-11-12,3,499,1497,Not as Described,Pending,1314.2,West,Debit Card
+RET200389,ORD100389,CUST60010,Beauty,Sunscreen,Sunscreen,2025-08-14,2025-10-22,2,19999,39998,Changed Mind,Refunded,39998.0,East,Wallet
+RET200390,ORD100390,CUST52506,Books,Fiction,Fiction Model Q,2025-07-30,2025-08-03,3,799,2397,Changed Mind,Rejected,0.0,North,Net Banking
+RET200391,ORD100391,CUST58540,Sports,Cycle Helmet,Cycle Helmet,2024-03-23,2024-05-09,2,1999,3998,Late Delivery,Approved,3998.0,South,COD
+RET200392,ORD100392,CUST66421,Sports,Yoga Mat,Yoga Mat,2025-03-20,2025-03-22,3,2499,7497,Size Issue,Approved,7497.0,Central,Credit Card
+RET200393,ORD100393,CUST64622,Clothing,Jeans,Jeans,2025-05-24,2025-08-17,1,1999,1999,Defective,Pending,966.52,North,Credit Card
+RET200394,ORD100394,CUST65980,Clothing,T-Shirt,T-Shirt,2024-06-18,2024-06-24,3,2599,7797,Defective,Approved,7797.0,West,COD
+RET200395,ORD100395,CUST64898,Electronics,Smartphone,Smartphone Model K,2024-02-05,2024-04-12,3,2599,7797,Late Delivery,Refunded,7797.0,Central,Net Banking
+RET200396,ORD100396,CUST68684,Clothing,Dress,Dress Model L,2025-06-15,2025-09-07,1,1999,1999,Missing Part,Rejected,0.0,South,Net Banking
+RET200397,ORD100397,CUST63299,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-02-27,2025-05-16,1,1999,1999,Size Issue,Rejected,0.0,West,Credit Card
+RET200398,ORD100398,CUST57537,Electronics,Camera,Camera Model G,2024-03-24,2024-04-17,1,1299,1299,Wrong Item,Approved,1299.0,North-East,Credit Card
+RET200399,ORD100399,CUST63587,Home & Kitchen,Cookware Set,Cookware Set,2025-02-24,2025-04-27,1,799,799,Missing Part,Rejected,0.0,North,Credit Card
+RET200400,ORD100400,CUST51414,Clothing,Jacket,Jacket,2024-03-08,2024-05-28,3,1999,5997,Damaged,Approved,5997.0,South,Debit Card
+RET200401,ORD100401,CUST55900,Sports,Running Shoes,Running Shoes,2025-05-22,2025-08-12,1,3499,3499,Late Delivery,Refunded,3499.0,North,Credit Card
+RET200402,ORD100402,CUST64720,Sports,Running Shoes,Running Shoes Model F,2024-06-03,2024-07-26,3,19999,59997,Size Issue,Approved,59997.0,Central,Wallet
+RET200403,ORD100403,CUST66739,Home & Kitchen,Mixer Grinder,Mixer Grinder Model K,2025-01-29,2025-04-16,3,19999,59997,Size Issue,Approved,59997.0,North,UPI
+RET200404,ORD100404,CUST56631,Sports,Cycle Helmet,Cycle Helmet Model E,2025-07-04,2025-07-17,1,499,499,Damaged,Rejected,0.0,Central,Net Banking
+RET200405,ORD100405,CUST53851,Electronics,Smartwatch,Smartwatch Model T,2025-04-27,2025-04-28,3,1499,4497,Defective,Pending,2347.63,North,Wallet
+RET200406,ORD100406,CUST67362,Beauty,Shampoo,Shampoo Model P,2024-11-16,2024-12-31,3,2599,7797,Wrong Item,Refunded,7797.0,West,Credit Card
+RET200407,ORD100407,CUST58341,Beauty,Shampoo,Shampoo Model C,2024-08-08,2024-10-24,3,299,897,Damaged,Approved,897.0,Central,Net Banking
+RET200408,ORD100408,CUST53862,Sports,Yoga Mat,Yoga Mat,2024-05-20,2024-08-17,2,499,998,Late Delivery,Approved,611.81,East,Net Banking
+RET200409,ORD100409,CUST63880,Sports,Cricket Bat,Cricket Bat Model V,2024-12-02,2024-12-29,2,299,598,Not as Described,Rejected,0.0,South,Debit Card
+RET200410,ORD100410,CUST68321,Sports,Running Shoes,Running Shoes,2024-09-01,2024-11-14,2,1499,2998,Size Issue,Refunded,2998.0,North-East,UPI
+RET200411,ORD100411,CUST57530,Beauty,Shampoo,Shampoo,2025-03-26,2025-05-17,2,499,998,Damaged,Refunded,998.0,South,COD
+RET200412,ORD100412,CUST50174,Electronics,Laptop,Laptop,2025-06-28,2025-08-23,1,1299,1299,Wrong Item,Approved,1299.0,Central,UPI
+RET200413,ORD100413,CUST62594,Beauty,Sunscreen,Sunscreen Model J,2025-10-20,2025-10-22,1,799,799,Changed Mind,Pending,350.74,North-East,Net Banking
+RET200414,ORD100414,CUST59372,Clothing,T-Shirt,T-Shirt Model Q,2025-04-03,2025-07-02,1,999,999,Defective,Pending,673.35,South,Wallet
+RET200415,ORD100415,CUST50010,Clothing,T-Shirt,T-Shirt Model Y,2024-12-05,2025-01-20,3,799,2397,Damaged,Approved,2397.0,North-East,Wallet
+RET200416,ORD100416,CUST52249,Electronics,Camera,Camera,2025-05-17,2025-07-31,2,299,598,Changed Mind,Approved,598.0,Central,Credit Card
+RET200417,ORD100417,CUST64902,Beauty,Sunscreen,Sunscreen,2024-04-19,2024-06-11,3,299,897,Wrong Item,Approved,490.77,Central,Debit Card
+RET200418,ORD100418,CUST67627,Sports,Cricket Bat,Cricket Bat Model M,2025-05-21,2025-07-22,1,499,499,Not as Described,Refunded,499.0,North-East,COD
+RET200419,ORD100419,CUST69230,Electronics,Smartwatch,Smartwatch,2023-12-31,2024-02-18,3,499,1497,Changed Mind,Refunded,1497.0,East,COD
+RET200420,ORD100420,CUST61571,Sports,Cycle Helmet,Cycle Helmet,2024-07-18,2024-08-19,2,2599,5198,Defective,Approved,5198.0,North,Net Banking
+RET200421,ORD100421,CUST55849,Beauty,Perfume,Perfume,2025-06-01,2025-07-06,1,1299,1299,Changed Mind,Refunded,1299.0,West,Wallet
+RET200422,ORD100422,CUST56543,Clothing,Jeans,Jeans Model G,2024-06-13,2024-07-09,1,2599,2599,Wrong Item,Refunded,2599.0,North,UPI
+RET200423,ORD100423,CUST66144,Sports,Yoga Mat,Yoga Mat Model R,2023-12-05,2024-02-05,2,1499,2998,Late Delivery,Pending,1476.04,West,Credit Card
+RET200424,ORD100424,CUST66749,Home & Kitchen,Bedsheet,Bedsheet,2025-06-04,2025-06-21,1,1999,1999,Missing Part,Rejected,0.0,West,Net Banking
+RET200425,ORD100425,CUST51068,Sports,Cricket Bat,Cricket Bat,2025-09-24,2025-10-17,2,799,1598,Not as Described,Exchanged,0.0,East,Wallet
+RET200426,ORD100426,CUST50276,Electronics,Laptop,Laptop,2024-02-03,2024-03-16,2,499,998,Late Delivery,Pending,259.18,South,Debit Card
+RET200427,ORD100427,CUST65446,Sports,Cricket Bat,Cricket Bat,2025-03-16,2025-05-10,1,4999,4999,Defective,Approved,4999.0,West,Debit Card
+RET200428,ORD100428,CUST64770,Clothing,Jacket,Jacket,2025-06-03,2025-08-30,1,1499,1499,Changed Mind,Refunded,1499.0,Central,COD
+RET200429,ORD100429,CUST62481,Clothing,Jeans,Jeans Model X,2024-03-24,2024-05-24,1,3499,3499,Defective,Approved,3499.0,West,Debit Card
+RET200430,ORD100430,CUST58224,Sports,Cycle Helmet,Cycle Helmet,2024-02-01,2024-04-30,1,1299,1299,Not as Described,Approved,1299.0,North-East,UPI
+RET200431,ORD100431,CUST64741,Books,Textbook,Textbook,2024-10-25,2025-01-05,3,299,897,Damaged,Refunded,897.0,West,UPI
+RET200432,ORD100432,CUST61505,Books,Comics,Comics,2025-06-03,2025-08-26,3,2599,7797,Late Delivery,Rejected,0.0,East,Debit Card
+RET200433,ORD100433,CUST66727,Beauty,Lipstick,Lipstick Model M,2025-07-12,2025-08-18,2,1499,2998,Size Issue,Pending,434.26,North-East,Debit Card
+RET200434,ORD100434,CUST63823,Books,Comics,Comics,2024-01-04,2024-01-15,1,799,799,Late Delivery,Approved,799.0,North-East,Debit Card
+RET200435,ORD100435,CUST69838,Books,Children Book,Children Book,2025-01-20,2025-03-08,3,499,1497,Not as Described,Rejected,0.0,West,Credit Card
+RET200436,ORD100436,CUST56026,Electronics,Laptop,Laptop Model V,2024-07-06,2024-10-04,3,299,897,Wrong Item,Approved,897.0,North,UPI
+RET200437,ORD100437,CUST65506,Sports,Yoga Mat,Yoga Mat,2024-12-02,2025-02-08,1,999,999,Wrong Item,Approved,999.0,North-East,COD
+RET200438,ORD100438,CUST60138,Clothing,Jeans,Jeans Model O,2025-07-25,2025-08-11,1,1299,1299,Size Issue,Rejected,0.0,North,UPI
+RET200439,ORD100439,CUST61693,Home & Kitchen,Bedsheet,Bedsheet,2025-04-28,2025-06-02,3,1499,4497,Size Issue,Approved,4497.0,Central,Net Banking
+RET200440,ORD100440,CUST64961,Books,Comics,Comics,2025-08-08,2025-10-18,2,2499,4998,Changed Mind,Refunded,4998.0,North,COD
+RET200441,ORD100441,CUST60089,Home & Kitchen,Bedsheet,Bedsheet,2024-08-28,2024-08-30,1,299,299,Size Issue,Rejected,0.0,East,Debit Card
+RET200442,ORD100442,CUST65375,Sports,Yoga Mat,Yoga Mat Model P,2025-02-22,2025-04-02,1,799,799,Changed Mind,Refunded,799.0,North,Net Banking
+RET200443,ORD100443,CUST62244,Clothing,Dress,Dress Model N,2024-11-30,2025-01-01,1,499,499,Missing Part,Pending,322.35,South,Debit Card
+RET200444,ORD100444,CUST52596,Beauty,Shampoo,Shampoo,2025-07-11,2025-10-08,3,4999,14997,Late Delivery,Approved,14997.0,West,Credit Card
+RET200445,ORD100445,CUST52244,Clothing,Jeans,Jeans,2025-08-05,2025-10-03,3,9999,29997,Not as Described,Rejected,0.0,South,Debit Card
+RET200446,ORD100446,CUST50636,Clothing,T-Shirt,T-Shirt Model A,2024-04-30,2024-05-14,2,1999,3998,Damaged,Approved,3998.0,South,UPI
+RET200447,ORD100447,CUST54938,Electronics,Smartwatch,Smartwatch,2024-12-26,2025-02-04,2,9999,19998,Not as Described,Exchanged,0.0,North-East,UPI
+RET200448,ORD100448,CUST60822,Electronics,Laptop,Laptop,2024-11-27,2024-12-07,3,799,2397,Changed Mind,Rejected,0.0,East,COD
+RET200449,ORD100449,CUST50414,Electronics,Laptop,Laptop,2025-01-18,2025-02-19,3,3499,10497,Changed Mind,Exchanged,0.0,West,Wallet
+RET200450,ORD100450,CUST53079,Sports,Dumbbells,Dumbbells,2025-09-19,2025-10-20,1,2599,2599,Wrong Item,Pending,109.64,East,COD
+RET200451,ORD100451,CUST59792,Clothing,Kurta,Kurta Model V,2024-06-02,2024-06-17,1,3499,3499,Size Issue,Pending,1135.47,East,Net Banking
+RET200452,ORD100452,CUST53921,Beauty,Shampoo,Shampoo,2023-12-05,2024-02-18,3,499,1497,Size Issue,Rejected,0.0,East,UPI
+RET200453,ORD100453,CUST58151,Clothing,Dress,Dress,2025-07-17,2025-08-30,3,1999,5997,Size Issue,Approved,5997.0,North-East,Net Banking
+RET200454,ORD100454,CUST53520,Clothing,Dress,Dress,2025-05-16,2025-08-07,2,2499,4998,Changed Mind,Refunded,4998.0,North,Wallet
+RET200455,ORD100455,CUST62379,Home & Kitchen,Mixer Grinder,Mixer Grinder,2023-12-02,2024-02-03,3,499,1497,Not as Described,Approved,1497.0,South,Net Banking
+RET200456,ORD100456,CUST56116,Sports,Cricket Bat,Cricket Bat,2025-02-13,2025-03-21,3,19999,59997,Wrong Item,Refunded,59997.0,Central,Credit Card
+RET200457,ORD100457,CUST64726,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-01-29,2025-01-30,3,9999,29997,Size Issue,Rejected,0.0,North,Net Banking
+RET200458,ORD100458,CUST61931,Sports,Dumbbells,Dumbbells,2023-12-26,2024-03-20,3,499,1497,Not as Described,Refunded,1497.0,Central,Credit Card
+RET200459,ORD100459,CUST59278,Home & Kitchen,Bedsheet,Bedsheet Model D,2024-01-29,2024-04-05,3,9999,29997,Size Issue,Approved,29997.0,South,UPI
+RET200460,ORD100460,CUST56622,Electronics,Smartwatch,Smartwatch,2023-11-24,2024-02-06,3,299,897,Late Delivery,Refunded,897.0,North,Debit Card
+RET200461,ORD100461,CUST57233,Sports,Yoga Mat,Yoga Mat,2024-05-23,2024-08-15,2,3499,6998,Not as Described,Refunded,6998.0,North-East,UPI
+RET200462,ORD100462,CUST61827,Sports,Running Shoes,Running Shoes Model Z,2025-10-17,2025-10-18,2,299,598,Wrong Item,Rejected,0.0,East,UPI
+RET200463,ORD100463,CUST57075,Sports,Yoga Mat,Yoga Mat,2024-06-15,2024-08-23,2,4999,9998,Changed Mind,Approved,9998.0,Central,Wallet
+RET200464,ORD100464,CUST55863,Sports,Cycle Helmet,Cycle Helmet,2024-02-08,2024-04-30,3,19999,59997,Missing Part,Approved,59997.0,North,Credit Card
+RET200465,ORD100465,CUST55912,Sports,Running Shoes,Running Shoes,2025-08-26,2025-09-16,3,1999,5997,Not as Described,Exchanged,0.0,East,Debit Card
+RET200466,ORD100466,CUST68026,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-08-01,2025-09-26,3,2499,7497,Changed Mind,Approved,7497.0,West,Net Banking
+RET200467,ORD100467,CUST58326,Home & Kitchen,Bedsheet,Bedsheet,2024-12-02,2024-12-03,3,1299,3897,Damaged,Approved,3897.0,Central,Credit Card
+RET200468,ORD100468,CUST59891,Electronics,Headphones,Headphones Model G,2024-09-09,2024-09-12,3,9999,29997,Size Issue,Refunded,29997.0,North,UPI
+RET200469,ORD100469,CUST65086,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-11-01,2025-01-15,1,2499,2499,Wrong Item,Approved,2499.0,Central,COD
+RET200470,ORD100470,CUST68648,Clothing,T-Shirt,T-Shirt Model Z,2025-02-28,2025-03-23,2,9999,19998,Wrong Item,Refunded,19998.0,Central,Wallet
+RET200471,ORD100471,CUST59844,Electronics,Camera,Camera,2023-12-19,2024-01-31,2,799,1598,Wrong Item,Refunded,1598.0,South,Wallet
+RET200472,ORD100472,CUST69737,Electronics,Smartwatch,Smartwatch,2025-04-11,2025-04-17,2,499,998,Size Issue,Rejected,0.0,East,Net Banking
+RET200473,ORD100473,CUST57236,Clothing,T-Shirt,T-Shirt Model M,2025-01-21,2025-04-08,3,4999,14997,Changed Mind,Rejected,0.0,West,Debit Card
+RET200474,ORD100474,CUST62922,Clothing,Jeans,Jeans,2025-02-21,2025-05-06,3,3499,10497,Wrong Item,Approved,10497.0,West,Net Banking
+RET200475,ORD100475,CUST64238,Books,Non-Fiction,Non-Fiction Model P,2025-05-17,2025-06-12,2,1299,2598,Changed Mind,Approved,2598.0,South,UPI
+RET200476,ORD100476,CUST58725,Beauty,Perfume,Perfume Model S,2024-01-22,2024-02-06,3,499,1497,Changed Mind,Approved,1497.0,East,Debit Card
+RET200477,ORD100477,CUST69461,Books,Fiction,Fiction Model F,2024-10-15,2025-01-02,2,9999,19998,Changed Mind,Pending,8808.39,South,Wallet
+RET200478,ORD100478,CUST62250,Clothing,T-Shirt,T-Shirt,2023-12-17,2024-01-18,3,2499,7497,Late Delivery,Refunded,7497.0,North,Debit Card
+RET200479,ORD100479,CUST53647,Home & Kitchen,Bedsheet,Bedsheet,2024-09-26,2024-10-23,3,4999,14997,Changed Mind,Rejected,0.0,Central,Net Banking
+RET200480,ORD100480,CUST58476,Sports,Running Shoes,Running Shoes Model E,2025-10-03,2025-10-17,1,999,999,Damaged,Approved,999.0,East,Credit Card
+RET200481,ORD100481,CUST51970,Home & Kitchen,Mixer Grinder,Mixer Grinder Model T,2024-07-26,2024-08-02,2,1299,2598,Missing Part,Pending,21.65,North-East,Debit Card
+RET200482,ORD100482,CUST61804,Electronics,Smartphone,Smartphone,2025-08-17,2025-10-06,1,999,999,Wrong Item,Exchanged,0.0,East,COD
+RET200483,ORD100483,CUST69566,Sports,Yoga Mat,Yoga Mat,2025-03-18,2025-05-16,3,299,897,Late Delivery,Refunded,469.76,East,COD
+RET200484,ORD100484,CUST62891,Books,Non-Fiction,Non-Fiction,2025-09-22,2025-10-20,3,3499,10497,Late Delivery,Approved,10497.0,North,Wallet
+RET200485,ORD100485,CUST58444,Beauty,Face Cream,Face Cream Model I,2024-06-09,2024-06-29,2,2599,5198,Wrong Item,Refunded,5198.0,North-East,COD
+RET200486,ORD100486,CUST67063,Books,Comics,Comics Model V,2024-06-11,2024-08-04,1,2599,2599,Missing Part,Rejected,0.0,East,Net Banking
+RET200487,ORD100487,CUST60791,Beauty,Sunscreen,Sunscreen,2025-08-21,2025-09-08,3,499,1497,Changed Mind,Rejected,0.0,South,Debit Card
+RET200488,ORD100488,CUST67165,Clothing,Dress,Dress Model Y,2024-03-19,2024-06-11,3,799,2397,Wrong Item,Refunded,2397.0,South,Debit Card
+RET200489,ORD100489,CUST54769,Books,Fiction,Fiction Model N,2024-12-17,2025-01-25,2,2499,4998,Late Delivery,Pending,4106.85,South,Credit Card
+RET200490,ORD100490,CUST53499,Clothing,Jeans,Jeans,2025-07-10,2025-09-27,2,499,998,Changed Mind,Pending,611.14,South,Wallet
+RET200491,ORD100491,CUST50855,Home & Kitchen,Cookware Set,Cookware Set Model P,2024-03-08,2024-05-12,3,499,1497,Defective,Rejected,0.0,South,COD
+RET200492,ORD100492,CUST66104,Beauty,Shampoo,Shampoo,2024-06-10,2024-06-15,2,499,998,Missing Part,Refunded,533.86,South,Wallet
+RET200493,ORD100493,CUST56647,Clothing,T-Shirt,T-Shirt,2025-01-14,2025-04-03,2,2499,4998,Changed Mind,Pending,4332.14,West,COD
+RET200494,ORD100494,CUST51371,Sports,Running Shoes,Running Shoes Model M,2025-07-10,2025-09-22,3,1999,5997,Damaged,Rejected,0.0,Central,UPI
+RET200495,ORD100495,CUST64799,Beauty,Face Cream,Face Cream Model H,2025-04-06,2025-06-14,2,799,1598,Damaged,Exchanged,0.0,Central,COD
+RET200496,ORD100496,CUST66913,Books,Fiction,Fiction,2025-01-15,2025-03-07,2,4999,9998,Size Issue,Refunded,9998.0,West,Debit Card
+RET200497,ORD100497,CUST51788,Books,Comics,Comics Model O,2025-08-14,2025-10-11,1,9999,9999,Size Issue,Pending,1131.6,West,COD
+RET200498,ORD100498,CUST60600,Beauty,Face Cream,Face Cream,2025-06-18,2025-07-14,2,2599,5198,Size Issue,Approved,5198.0,North-East,Wallet
+RET200499,ORD100499,CUST54049,Electronics,Smartphone,Smartphone Model U,2024-10-28,2024-11-08,3,1299,3897,Size Issue,Pending,2832.63,West,Net Banking
+RET200500,ORD100500,CUST62472,Electronics,Laptop,Laptop Model S,2025-08-28,2025-09-17,1,1999,1999,Damaged,Refunded,1999.0,West,Debit Card
+RET200501,ORD100501,CUST60143,Books,Children Book,Children Book,2024-04-25,2024-05-11,1,9999,9999,Damaged,Exchanged,0.0,Central,Debit Card
+RET200502,ORD100502,CUST50401,Beauty,Lipstick,Lipstick Model R,2023-10-28,2024-01-14,2,9999,19998,Not as Described,Approved,19998.0,West,COD
+RET200503,ORD100503,CUST64480,Electronics,Camera,Camera Model H,2025-05-05,2025-06-10,3,1999,5997,Changed Mind,Pending,4918.27,North,Credit Card
+RET200504,ORD100504,CUST54859,Electronics,Headphones,Headphones,2023-11-25,2024-02-19,3,299,897,Wrong Item,Refunded,897.0,North,UPI
+RET200505,ORD100505,CUST63663,Clothing,Jeans,Jeans Model T,2025-08-29,2025-10-17,3,999,2997,Size Issue,Rejected,0.0,West,Wallet
+RET200506,ORD100506,CUST68972,Home & Kitchen,Cookware Set,Cookware Set,2024-08-24,2024-10-05,2,9999,19998,Missing Part,Refunded,19998.0,Central,UPI
+RET200507,ORD100507,CUST59596,Beauty,Shampoo,Shampoo,2024-07-30,2024-09-11,3,1999,5997,Changed Mind,Approved,5997.0,Central,UPI
+RET200508,ORD100508,CUST53582,Sports,Cycle Helmet,Cycle Helmet Model P,2025-09-27,2025-10-17,2,1999,3998,Late Delivery,Approved,3998.0,Central,Net Banking
+RET200509,ORD100509,CUST61596,Clothing,Jacket,Jacket,2025-04-07,2025-06-27,2,19999,39998,Size Issue,Rejected,0.0,Central,Credit Card
+RET200510,ORD100510,CUST59519,Clothing,T-Shirt,T-Shirt,2025-02-10,2025-05-02,1,499,499,Missing Part,Pending,103.46,West,UPI
+RET200511,ORD100511,CUST60938,Home & Kitchen,Dining Set,Dining Set Model G,2023-11-03,2024-01-24,1,1499,1499,Wrong Item,Pending,381.37,East,Debit Card
+RET200512,ORD100512,CUST66604,Sports,Cricket Bat,Cricket Bat Model D,2025-09-24,2025-10-20,2,299,598,Damaged,Pending,368.36,South,Credit Card
+RET200513,ORD100513,CUST60831,Home & Kitchen,Bedsheet,Bedsheet Model Z,2023-11-28,2024-02-19,1,3499,3499,Not as Described,Rejected,0.0,Central,Debit Card
+RET200514,ORD100514,CUST65155,Beauty,Face Cream,Face Cream Model J,2025-05-23,2025-08-18,2,1499,2998,Damaged,Rejected,0.0,South,Net Banking
+RET200515,ORD100515,CUST60870,Home & Kitchen,Cookware Set,Cookware Set Model I,2023-11-23,2024-01-06,2,499,998,Missing Part,Pending,840.72,South,Net Banking
+RET200516,ORD100516,CUST53829,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model I,2024-12-19,2024-12-31,2,499,998,Late Delivery,Refunded,998.0,South,Net Banking
+RET200517,ORD100517,CUST59907,Clothing,T-Shirt,T-Shirt,2023-11-30,2023-12-26,1,499,499,Size Issue,Approved,320.02,South,Debit Card
+RET200518,ORD100518,CUST65843,Books,Comics,Comics,2024-09-22,2024-10-11,1,1499,1499,Size Issue,Refunded,1499.0,South,Wallet
+RET200519,ORD100519,CUST51198,Beauty,Lipstick,Lipstick Model Q,2024-02-18,2024-02-19,2,2499,4998,Wrong Item,Refunded,4998.0,East,COD
+RET200520,ORD100520,CUST51512,Electronics,Camera,Camera Model X,2024-09-06,2024-09-09,3,999,2997,Changed Mind,Refunded,2997.0,East,Credit Card
+RET200521,ORD100521,CUST56310,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-01-16,2025-04-12,1,1999,1999,Wrong Item,Approved,1999.0,North,Net Banking
+RET200522,ORD100522,CUST68338,Sports,Yoga Mat,Yoga Mat,2024-10-15,2024-12-25,2,1299,2598,Late Delivery,Approved,2598.0,Central,Credit Card
+RET200523,ORD100523,CUST55613,Electronics,Headphones,Headphones Model K,2025-04-28,2025-06-24,1,999,999,Damaged,Approved,999.0,North,COD
+RET200524,ORD100524,CUST51763,Electronics,Smartwatch,Smartwatch,2025-10-13,2025-10-18,3,2599,7797,Defective,Refunded,7797.0,East,Debit Card
+RET200525,ORD100525,CUST56493,Books,Comics,Comics,2025-02-10,2025-04-24,1,799,799,Not as Described,Approved,799.0,North,COD
+RET200526,ORD100526,CUST60171,Books,Children Book,Children Book,2024-06-08,2024-06-27,3,2499,7497,Size Issue,Approved,7497.0,North-East,Wallet
+RET200527,ORD100527,CUST60825,Home & Kitchen,Bedsheet,Bedsheet,2023-12-28,2024-02-27,1,3499,3499,Size Issue,Approved,3499.0,East,Debit Card
+RET200528,ORD100528,CUST69807,Sports,Dumbbells,Dumbbells,2024-12-11,2024-12-25,2,999,1998,Wrong Item,Rejected,0.0,East,Net Banking
+RET200529,ORD100529,CUST65106,Beauty,Sunscreen,Sunscreen,2025-07-19,2025-08-20,3,1299,3897,Wrong Item,Approved,3897.0,East,Credit Card
+RET200530,ORD100530,CUST69365,Beauty,Lipstick,Lipstick,2024-10-07,2024-12-16,3,499,1497,Wrong Item,Approved,1497.0,North-East,Wallet
+RET200531,ORD100531,CUST68816,Beauty,Face Cream,Face Cream,2025-02-08,2025-03-22,3,499,1497,Late Delivery,Approved,1497.0,West,UPI
+RET200532,ORD100532,CUST69604,Electronics,Camera,Camera Model M,2024-09-22,2024-11-25,3,9999,29997,Size Issue,Pending,2715.72,Central,Wallet
+RET200533,ORD100533,CUST50007,Clothing,Jeans,Jeans,2024-08-16,2024-10-05,3,2599,7797,Changed Mind,Rejected,0.0,South,Wallet
+RET200534,ORD100534,CUST60375,Home & Kitchen,Dining Set,Dining Set Model V,2024-08-29,2024-10-24,3,799,2397,Defective,Exchanged,0.0,North,Net Banking
+RET200535,ORD100535,CUST50267,Sports,Cycle Helmet,Cycle Helmet,2024-03-01,2024-04-08,1,299,299,Damaged,Approved,299.0,North,Wallet
+RET200536,ORD100536,CUST68352,Home & Kitchen,Cookware Set,Cookware Set Model A,2024-06-19,2024-08-14,3,3499,10497,Defective,Rejected,0.0,North-East,COD
+RET200537,ORD100537,CUST63305,Beauty,Lipstick,Lipstick,2025-08-31,2025-09-23,2,799,1598,Defective,Approved,1598.0,West,Credit Card
+RET200538,ORD100538,CUST59453,Books,Non-Fiction,Non-Fiction,2024-01-04,2024-03-27,1,499,499,Missing Part,Approved,499.0,South,UPI
+RET200539,ORD100539,CUST54497,Books,Children Book,Children Book Model Z,2025-10-04,2025-10-19,3,9999,29997,Not as Described,Approved,29997.0,West,Debit Card
+RET200540,ORD100540,CUST57398,Clothing,Dress,Dress Model S,2025-03-16,2025-04-16,3,2499,7497,Missing Part,Rejected,0.0,Central,Net Banking
+RET200541,ORD100541,CUST62025,Electronics,Smartphone,Smartphone,2025-10-13,2025-10-22,3,9999,29997,Wrong Item,Rejected,0.0,South,Wallet
+RET200542,ORD100542,CUST67250,Home & Kitchen,Bedsheet,Bedsheet,2025-04-10,2025-06-28,1,1499,1499,Wrong Item,Approved,1499.0,North-East,Wallet
+RET200543,ORD100543,CUST67669,Sports,Cricket Bat,Cricket Bat Model K,2025-04-22,2025-04-24,2,9999,19998,Not as Described,Rejected,0.0,Central,Wallet
+RET200544,ORD100544,CUST60864,Beauty,Perfume,Perfume Model Z,2024-08-19,2024-09-26,1,1499,1499,Late Delivery,Approved,1499.0,North-East,Net Banking
+RET200545,ORD100545,CUST58535,Electronics,Smartwatch,Smartwatch,2025-05-31,2025-06-07,3,2599,7797,Damaged,Exchanged,0.0,East,COD
+RET200546,ORD100546,CUST52704,Clothing,Jacket,Jacket,2024-08-02,2024-09-04,1,2499,2499,Late Delivery,Pending,687.77,North,Wallet
+RET200547,ORD100547,CUST53656,Sports,Dumbbells,Dumbbells Model X,2024-03-25,2024-06-18,2,4999,9998,Changed Mind,Approved,9998.0,West,Credit Card
+RET200548,ORD100548,CUST67282,Electronics,Headphones,Headphones Model E,2025-06-23,2025-07-13,2,499,998,Missing Part,Refunded,998.0,South,Wallet
+RET200549,ORD100549,CUST64424,Books,Non-Fiction,Non-Fiction,2024-10-10,2024-10-17,3,1499,4497,Damaged,Approved,4497.0,South,COD
+RET200550,ORD100550,CUST63067,Beauty,Perfume,Perfume,2025-04-20,2025-05-20,2,299,598,Late Delivery,Pending,233.26,South,Net Banking
+RET200551,ORD100551,CUST64246,Electronics,Headphones,Headphones Model O,2024-11-17,2025-02-12,2,9999,19998,Damaged,Exchanged,0.0,North,Net Banking
+RET200552,ORD100552,CUST61595,Beauty,Sunscreen,Sunscreen Model I,2024-09-30,2024-11-04,2,9999,19998,Missing Part,Refunded,19998.0,West,Wallet
+RET200553,ORD100553,CUST57924,Books,Comics,Comics Model Q,2024-10-02,2024-12-28,3,299,897,Defective,Exchanged,0.0,Central,UPI
+RET200554,ORD100554,CUST50278,Electronics,Smartphone,Smartphone,2025-04-12,2025-04-26,3,499,1497,Late Delivery,Approved,1497.0,East,Credit Card
+RET200555,ORD100555,CUST51116,Electronics,Camera,Camera,2025-06-22,2025-09-15,1,2599,2599,Wrong Item,Exchanged,0.0,North-East,UPI
+RET200556,ORD100556,CUST52831,Sports,Dumbbells,Dumbbells,2025-08-16,2025-10-21,1,1999,1999,Not as Described,Pending,506.42,North-East,UPI
+RET200557,ORD100557,CUST64859,Home & Kitchen,Bedsheet,Bedsheet Model V,2024-09-18,2024-10-21,1,4999,4999,Damaged,Refunded,4999.0,West,COD
+RET200558,ORD100558,CUST60901,Electronics,Headphones,Headphones Model I,2024-04-22,2024-06-18,1,3499,3499,Changed Mind,Rejected,0.0,Central,COD
+RET200559,ORD100559,CUST55848,Books,Children Book,Children Book,2025-04-28,2025-06-23,1,1299,1299,Not as Described,Pending,138.02,North-East,Debit Card
+RET200560,ORD100560,CUST53385,Electronics,Smartphone,Smartphone,2024-07-05,2024-09-01,1,1499,1499,Damaged,Refunded,1499.0,North,Wallet
+RET200561,ORD100561,CUST62796,Home & Kitchen,Mixer Grinder,Mixer Grinder Model M,2025-06-02,2025-06-03,3,299,897,Not as Described,Pending,691.58,West,COD
+RET200562,ORD100562,CUST52298,Sports,Dumbbells,Dumbbells,2025-09-27,2025-10-22,3,1299,3897,Defective,Rejected,0.0,East,Wallet
+RET200563,ORD100563,CUST59924,Beauty,Face Cream,Face Cream Model U,2024-01-23,2024-03-10,3,2499,7497,Not as Described,Refunded,7497.0,East,Wallet
+RET200564,ORD100564,CUST56656,Clothing,Jacket,Jacket,2024-11-19,2025-02-12,1,1499,1499,Wrong Item,Approved,1499.0,North-East,Wallet
+RET200565,ORD100565,CUST61773,Beauty,Face Cream,Face Cream Model O,2024-05-04,2024-05-22,1,1999,1999,Changed Mind,Approved,1999.0,West,COD
+RET200566,ORD100566,CUST52065,Sports,Cricket Bat,Cricket Bat,2025-01-25,2025-01-28,1,1299,1299,Damaged,Approved,1299.0,West,UPI
+RET200567,ORD100567,CUST56937,Books,Comics,Comics,2025-09-16,2025-10-21,3,2499,7497,Wrong Item,Rejected,0.0,North,Wallet
+RET200568,ORD100568,CUST54640,Beauty,Face Cream,Face Cream,2025-07-17,2025-07-23,1,799,799,Size Issue,Pending,104.3,North-East,UPI
+RET200569,ORD100569,CUST60071,Electronics,Smartwatch,Smartwatch Model S,2023-12-27,2024-01-10,1,499,499,Changed Mind,Rejected,0.0,North,Credit Card
+RET200570,ORD100570,CUST63967,Home & Kitchen,Bedsheet,Bedsheet,2025-09-22,2025-10-18,1,9999,9999,Changed Mind,Approved,9999.0,North,Net Banking
+RET200571,ORD100571,CUST55684,Home & Kitchen,Cookware Set,Cookware Set,2024-03-15,2024-05-08,1,799,799,Not as Described,Pending,442.17,South,Net Banking
+RET200572,ORD100572,CUST51334,Clothing,T-Shirt,T-Shirt Model U,2025-07-11,2025-08-29,1,1499,1499,Damaged,Approved,1499.0,North,Credit Card
+RET200573,ORD100573,CUST52921,Books,Comics,Comics Model N,2025-10-02,2025-10-17,1,1999,1999,Not as Described,Approved,1999.0,West,Credit Card
+RET200574,ORD100574,CUST55720,Sports,Yoga Mat,Yoga Mat,2025-03-17,2025-06-04,1,4999,4999,Defective,Pending,3912.13,West,UPI
+RET200575,ORD100575,CUST68276,Clothing,Jeans,Jeans,2025-04-17,2025-04-30,3,1299,3897,Changed Mind,Approved,3897.0,West,Wallet
+RET200576,ORD100576,CUST56820,Home & Kitchen,Cookware Set,Cookware Set,2024-03-23,2024-06-19,2,2599,5198,Size Issue,Rejected,0.0,North-East,UPI
+RET200577,ORD100577,CUST51771,Books,Textbook,Textbook,2025-01-10,2025-02-12,2,499,998,Not as Described,Pending,888.3,North,UPI
+RET200578,ORD100578,CUST51719,Sports,Dumbbells,Dumbbells,2023-11-21,2024-01-23,3,1499,4497,Not as Described,Approved,4497.0,Central,Net Banking
+RET200579,ORD100579,CUST60682,Beauty,Shampoo,Shampoo Model K,2024-06-14,2024-06-29,2,299,598,Missing Part,Approved,598.0,South,COD
+RET200580,ORD100580,CUST57231,Electronics,Smartwatch,Smartwatch,2023-12-17,2024-02-11,1,2599,2599,Size Issue,Approved,2599.0,West,Debit Card
+RET200581,ORD100581,CUST54470,Beauty,Shampoo,Shampoo Model I,2024-05-17,2024-06-29,1,2599,2599,Late Delivery,Approved,2599.0,South,UPI
+RET200582,ORD100582,CUST65255,Beauty,Lipstick,Lipstick,2024-10-08,2024-11-06,2,2599,5198,Size Issue,Pending,4104.07,Central,Net Banking
+RET200583,ORD100583,CUST57527,Electronics,Smartwatch,Smartwatch Model P,2024-05-31,2024-08-15,2,999,1998,Missing Part,Refunded,1998.0,North-East,Credit Card
+RET200584,ORD100584,CUST58121,Home & Kitchen,Bedsheet,Bedsheet,2025-06-19,2025-07-09,3,1499,4497,Damaged,Refunded,4497.0,North,COD
+RET200585,ORD100585,CUST66523,Electronics,Smartwatch,Smartwatch,2025-02-24,2025-05-25,1,499,499,Changed Mind,Rejected,0.0,North,Net Banking
+RET200586,ORD100586,CUST50408,Books,Children Book,Children Book Model E,2024-10-24,2024-12-01,1,9999,9999,Not as Described,Pending,907.2,North-East,Debit Card
+RET200587,ORD100587,CUST55302,Books,Children Book,Children Book Model X,2025-06-11,2025-06-15,2,9999,19998,Size Issue,Rejected,0.0,North-East,COD
+RET200588,ORD100588,CUST56061,Home & Kitchen,Bedsheet,Bedsheet Model A,2025-07-26,2025-08-05,2,1499,2998,Damaged,Refunded,2998.0,East,COD
+RET200589,ORD100589,CUST58841,Books,Comics,Comics,2024-05-22,2024-08-18,1,2499,2499,Damaged,Pending,838.9,Central,Wallet
+RET200590,ORD100590,CUST61928,Electronics,Smartphone,Smartphone,2025-02-10,2025-05-01,1,999,999,Wrong Item,Approved,999.0,Central,Wallet
+RET200591,ORD100591,CUST56709,Clothing,Kurta,Kurta,2024-02-16,2024-05-10,2,299,598,Changed Mind,Pending,449.86,North-East,Credit Card
+RET200592,ORD100592,CUST60501,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-12-29,2025-02-03,1,2599,2599,Not as Described,Approved,2599.0,Central,Net Banking
+RET200593,ORD100593,CUST54021,Beauty,Sunscreen,Sunscreen Model R,2024-08-17,2024-10-14,3,2599,7797,Wrong Item,Approved,7797.0,South,COD
+RET200594,ORD100594,CUST52861,Electronics,Smartwatch,Smartwatch Model J,2024-01-09,2024-01-23,1,1499,1499,Not as Described,Approved,1499.0,South,Credit Card
+RET200595,ORD100595,CUST67062,Books,Fiction,Fiction,2025-09-20,2025-10-21,2,2499,4998,Damaged,Approved,4998.0,East,Credit Card
+RET200596,ORD100596,CUST52063,Electronics,Laptop,Laptop Model Q,2025-08-13,2025-09-25,2,9999,19998,Defective,Rejected,0.0,West,Net Banking
+RET200597,ORD100597,CUST67373,Sports,Running Shoes,Running Shoes,2025-05-25,2025-06-11,2,9999,19998,Not as Described,Approved,19998.0,East,Debit Card
+RET200598,ORD100598,CUST51551,Clothing,Kurta,Kurta,2024-04-10,2024-06-29,1,1999,1999,Size Issue,Pending,570.21,North-East,Wallet
+RET200599,ORD100599,CUST55030,Clothing,Jeans,Jeans,2024-09-11,2024-11-24,1,1499,1499,Changed Mind,Approved,1499.0,Central,Wallet
+RET200600,ORD100600,CUST51137,Books,Textbook,Textbook Model E,2024-11-07,2025-01-04,3,999,2997,Late Delivery,Exchanged,0.0,North,UPI
+RET200601,ORD100601,CUST63257,Beauty,Shampoo,Shampoo Model K,2024-03-30,2024-03-31,3,499,1497,Defective,Rejected,0.0,North-East,Wallet
+RET200602,ORD100602,CUST59685,Beauty,Perfume,Perfume Model Y,2025-06-01,2025-08-26,1,999,999,Not as Described,Refunded,999.0,East,Wallet
+RET200603,ORD100603,CUST53681,Books,Children Book,Children Book Model E,2025-09-16,2025-10-22,2,9999,19998,Changed Mind,Approved,19998.0,West,Debit Card
+RET200604,ORD100604,CUST53031,Home & Kitchen,Cookware Set,Cookware Set Model G,2025-06-11,2025-08-18,1,9999,9999,Changed Mind,Refunded,9999.0,North,UPI
+RET200605,ORD100605,CUST67643,Beauty,Face Cream,Face Cream Model M,2024-05-09,2024-07-11,2,799,1598,Damaged,Pending,817.47,North-East,Debit Card
+RET200606,ORD100606,CUST63028,Clothing,Dress,Dress,2024-11-07,2024-11-09,2,9999,19998,Not as Described,Approved,19998.0,Central,UPI
+RET200607,ORD100607,CUST57068,Books,Children Book,Children Book Model N,2025-01-18,2025-02-24,1,299,299,Missing Part,Refunded,299.0,North-East,COD
+RET200608,ORD100608,CUST54574,Sports,Cycle Helmet,Cycle Helmet,2024-05-22,2024-06-30,2,3499,6998,Defective,Exchanged,0.0,North,Net Banking
+RET200609,ORD100609,CUST62314,Electronics,Smartphone,Smartphone,2024-07-28,2024-09-20,1,1499,1499,Size Issue,Rejected,0.0,South,Credit Card
+RET200610,ORD100610,CUST62510,Home & Kitchen,Dining Set,Dining Set,2024-08-27,2024-11-10,2,1299,2598,Not as Described,Rejected,0.0,South,UPI
+RET200611,ORD100611,CUST50081,Clothing,Kurta,Kurta,2025-08-08,2025-10-19,1,999,999,Missing Part,Pending,891.79,South,COD
+RET200612,ORD100612,CUST58020,Electronics,Smartphone,Smartphone Model P,2023-12-30,2024-03-16,3,3499,10497,Missing Part,Approved,10497.0,East,Wallet
+RET200613,ORD100613,CUST65599,Books,Fiction,Fiction,2025-06-03,2025-06-06,2,2499,4998,Size Issue,Approved,2798.08,East,Credit Card
+RET200614,ORD100614,CUST51734,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-10-21,2024-10-28,2,499,998,Wrong Item,Approved,998.0,Central,Credit Card
+RET200615,ORD100615,CUST56005,Electronics,Camera,Camera Model R,2024-09-17,2024-10-28,3,299,897,Defective,Refunded,897.0,North,Net Banking
+RET200616,ORD100616,CUST69007,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-04-05,2025-05-12,2,499,998,Size Issue,Refunded,998.0,North,Credit Card
+RET200617,ORD100617,CUST55065,Sports,Dumbbells,Dumbbells Model Z,2025-05-17,2025-08-04,3,19999,59997,Wrong Item,Refunded,59997.0,West,COD
+RET200618,ORD100618,CUST52504,Electronics,Laptop,Laptop Model P,2024-10-13,2024-11-22,3,999,2997,Defective,Approved,2997.0,South,Wallet
+RET200619,ORD100619,CUST59984,Electronics,Smartphone,Smartphone,2025-10-02,2025-10-21,3,3499,10497,Size Issue,Approved,10497.0,North,COD
+RET200620,ORD100620,CUST53661,Electronics,Smartphone,Smartphone Model Y,2025-01-06,2025-01-12,1,499,499,Damaged,Approved,499.0,West,UPI
+RET200621,ORD100621,CUST58291,Electronics,Smartphone,Smartphone,2023-11-02,2023-11-15,1,499,499,Changed Mind,Refunded,499.0,South,Wallet
+RET200622,ORD100622,CUST61520,Electronics,Smartphone,Smartphone,2024-08-02,2024-10-16,2,799,1598,Changed Mind,Approved,1598.0,Central,Net Banking
+RET200623,ORD100623,CUST52240,Electronics,Camera,Camera Model Q,2024-06-01,2024-06-26,2,499,998,Damaged,Approved,998.0,North-East,UPI
+RET200624,ORD100624,CUST57013,Sports,Running Shoes,Running Shoes,2025-06-17,2025-07-11,2,299,598,Defective,Pending,64.18,West,COD
+RET200625,ORD100625,CUST57022,Sports,Dumbbells,Dumbbells,2024-09-08,2024-09-24,2,299,598,Defective,Approved,598.0,North-East,Debit Card
+RET200626,ORD100626,CUST68257,Books,Fiction,Fiction,2025-03-11,2025-03-26,2,1299,2598,Late Delivery,Approved,2598.0,North-East,COD
+RET200627,ORD100627,CUST57402,Sports,Running Shoes,Running Shoes,2025-01-03,2025-01-28,1,799,799,Defective,Refunded,799.0,South,UPI
+RET200628,ORD100628,CUST66111,Books,Fiction,Fiction,2025-04-10,2025-07-04,3,19999,59997,Missing Part,Approved,59997.0,North-East,Net Banking
+RET200629,ORD100629,CUST53334,Books,Non-Fiction,Non-Fiction,2024-05-13,2024-06-26,1,1499,1499,Missing Part,Rejected,0.0,North,Credit Card
+RET200630,ORD100630,CUST63917,Books,Children Book,Children Book,2025-06-09,2025-08-24,2,499,998,Missing Part,Refunded,998.0,East,COD
+RET200631,ORD100631,CUST69765,Beauty,Lipstick,Lipstick,2024-03-21,2024-05-19,1,799,799,Changed Mind,Approved,799.0,North-East,Credit Card
+RET200632,ORD100632,CUST50974,Electronics,Smartphone,Smartphone Model P,2025-09-16,2025-09-20,1,299,299,Size Issue,Approved,299.0,East,Net Banking
+RET200633,ORD100633,CUST53157,Electronics,Camera,Camera Model Z,2025-02-11,2025-03-09,2,299,598,Late Delivery,Pending,293.17,Central,Debit Card
+RET200634,ORD100634,CUST67713,Sports,Yoga Mat,Yoga Mat Model B,2025-01-05,2025-01-21,2,3499,6998,Missing Part,Rejected,0.0,West,COD
+RET200635,ORD100635,CUST51180,Electronics,Laptop,Laptop,2024-08-28,2024-09-19,2,9999,19998,Missing Part,Approved,19998.0,West,UPI
+RET200636,ORD100636,CUST68641,Books,Children Book,Children Book Model V,2025-04-27,2025-07-10,2,19999,39998,Size Issue,Rejected,0.0,Central,UPI
+RET200637,ORD100637,CUST62825,Home & Kitchen,Bedsheet,Bedsheet,2024-11-12,2025-01-30,3,499,1497,Defective,Approved,1497.0,North,UPI
+RET200638,ORD100638,CUST69349,Electronics,Laptop,Laptop Model L,2025-06-11,2025-06-15,3,1299,3897,Defective,Approved,2231.31,West,Debit Card
+RET200639,ORD100639,CUST51850,Books,Non-Fiction,Non-Fiction,2025-08-16,2025-09-25,3,1299,3897,Late Delivery,Approved,3897.0,North,Debit Card
+RET200640,ORD100640,CUST55564,Electronics,Camera,Camera,2025-02-05,2025-05-01,2,499,998,Missing Part,Rejected,0.0,East,UPI
+RET200641,ORD100641,CUST65392,Sports,Yoga Mat,Yoga Mat Model M,2025-05-29,2025-07-18,2,2599,5198,Not as Described,Rejected,0.0,North,Wallet
+RET200642,ORD100642,CUST56748,Home & Kitchen,Bedsheet,Bedsheet,2025-09-05,2025-10-19,1,499,499,Missing Part,Pending,181.3,South,COD
+RET200643,ORD100643,CUST52469,Sports,Dumbbells,Dumbbells,2023-12-10,2024-01-18,3,1299,3897,Wrong Item,Approved,3897.0,North-East,Net Banking
+RET200644,ORD100644,CUST53105,Sports,Cricket Bat,Cricket Bat,2025-05-25,2025-08-01,2,799,1598,Wrong Item,Approved,1598.0,North-East,Debit Card
+RET200645,ORD100645,CUST66537,Home & Kitchen,Bedsheet,Bedsheet Model K,2024-05-14,2024-07-07,2,499,998,Size Issue,Approved,998.0,North,Wallet
+RET200646,ORD100646,CUST66916,Clothing,Jacket,Jacket,2025-08-29,2025-10-20,3,799,2397,Missing Part,Rejected,0.0,Central,Wallet
+RET200647,ORD100647,CUST51963,Sports,Dumbbells,Dumbbells,2024-03-22,2024-04-22,1,2499,2499,Missing Part,Pending,1913.06,West,Debit Card
+RET200648,ORD100648,CUST52112,Books,Non-Fiction,Non-Fiction Model I,2024-08-11,2024-11-02,1,299,299,Missing Part,Approved,299.0,South,UPI
+RET200649,ORD100649,CUST54914,Clothing,T-Shirt,T-Shirt,2024-09-04,2024-11-03,2,9999,19998,Missing Part,Rejected,0.0,West,Wallet
+RET200650,ORD100650,CUST51213,Clothing,Jeans,Jeans,2023-11-21,2023-12-25,2,3499,6998,Damaged,Pending,1231.54,North-East,COD
+RET200651,ORD100651,CUST50653,Electronics,Smartphone,Smartphone,2024-08-23,2024-09-01,2,1299,2598,Wrong Item,Refunded,2598.0,West,Wallet
+RET200652,ORD100652,CUST54606,Clothing,T-Shirt,T-Shirt,2025-03-18,2025-04-03,3,9999,29997,Late Delivery,Pending,17410.85,West,UPI
+RET200653,ORD100653,CUST57802,Sports,Yoga Mat,Yoga Mat Model K,2024-09-24,2024-12-08,3,9999,29997,Changed Mind,Approved,29997.0,West,Credit Card
+RET200654,ORD100654,CUST54728,Electronics,Laptop,Laptop,2024-07-30,2024-09-25,2,9999,19998,Not as Described,Approved,19998.0,Central,Debit Card
+RET200655,ORD100655,CUST53702,Home & Kitchen,Dining Set,Dining Set,2025-09-21,2025-10-20,1,2599,2599,Late Delivery,Approved,2599.0,North,Wallet
+RET200656,ORD100656,CUST69852,Electronics,Smartphone,Smartphone Model Z,2025-09-09,2025-10-10,2,499,998,Late Delivery,Rejected,0.0,North-East,Wallet
+RET200657,ORD100657,CUST61891,Books,Fiction,Fiction,2024-06-21,2024-08-17,2,799,1598,Late Delivery,Approved,1598.0,East,UPI
+RET200658,ORD100658,CUST57716,Home & Kitchen,Mixer Grinder,Mixer Grinder Model F,2025-01-14,2025-04-05,2,4999,9998,Missing Part,Refunded,9998.0,North,Debit Card
+RET200659,ORD100659,CUST52625,Beauty,Lipstick,Lipstick Model K,2024-12-28,2025-01-10,1,2499,2499,Defective,Pending,1265.33,West,Net Banking
+RET200660,ORD100660,CUST67948,Books,Textbook,Textbook,2023-11-20,2023-11-27,3,999,2997,Size Issue,Pending,1888.58,North,COD
+RET200661,ORD100661,CUST56557,Books,Textbook,Textbook,2024-01-15,2024-01-30,1,9999,9999,Size Issue,Approved,9999.0,Central,Wallet
+RET200662,ORD100662,CUST63446,Home & Kitchen,Bedsheet,Bedsheet,2024-03-07,2024-04-10,1,1499,1499,Late Delivery,Pending,1239.33,South,UPI
+RET200663,ORD100663,CUST63583,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-11-12,2025-01-25,1,499,499,Changed Mind,Approved,338.95,North,COD
+RET200664,ORD100664,CUST56497,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-07-16,2025-09-09,3,1299,3897,Wrong Item,Approved,2275.69,North,Wallet
+RET200665,ORD100665,CUST67231,Beauty,Lipstick,Lipstick Model P,2024-02-21,2024-03-21,3,19999,59997,Late Delivery,Approved,59997.0,East,Wallet
+RET200666,ORD100666,CUST66193,Beauty,Shampoo,Shampoo,2024-05-21,2024-08-06,1,1299,1299,Late Delivery,Exchanged,0.0,North-East,Wallet
+RET200667,ORD100667,CUST56206,Beauty,Shampoo,Shampoo,2024-03-20,2024-03-24,2,3499,6998,Changed Mind,Exchanged,0.0,Central,COD
+RET200668,ORD100668,CUST58137,Home & Kitchen,Dining Set,Dining Set Model O,2024-01-18,2024-01-20,2,999,1998,Missing Part,Approved,1998.0,North-East,Credit Card
+RET200669,ORD100669,CUST62567,Books,Children Book,Children Book Model I,2024-01-05,2024-01-18,3,4999,14997,Changed Mind,Approved,14997.0,West,Debit Card
+RET200670,ORD100670,CUST69870,Books,Comics,Comics Model Z,2023-12-08,2023-12-09,2,1499,2998,Missing Part,Rejected,0.0,East,COD
+RET200671,ORD100671,CUST62154,Clothing,Jacket,Jacket,2024-04-23,2024-05-27,1,1299,1299,Defective,Rejected,0.0,West,Credit Card
+RET200672,ORD100672,CUST52938,Home & Kitchen,Dining Set,Dining Set,2024-07-15,2024-07-30,2,4999,9998,Late Delivery,Approved,9998.0,North-East,Debit Card
+RET200673,ORD100673,CUST64094,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model Y,2024-07-19,2024-09-24,2,999,1998,Not as Described,Approved,1998.0,South,Net Banking
+RET200674,ORD100674,CUST64418,Electronics,Laptop,Laptop,2024-06-14,2024-07-08,1,9999,9999,Size Issue,Rejected,0.0,North-East,COD
+RET200675,ORD100675,CUST64301,Electronics,Smartwatch,Smartwatch,2024-10-22,2025-01-02,2,1499,2998,Wrong Item,Rejected,0.0,North-East,Credit Card
+RET200676,ORD100676,CUST54052,Home & Kitchen,Cookware Set,Cookware Set,2024-08-08,2024-09-01,1,4999,4999,Changed Mind,Pending,4112.04,Central,UPI
+RET200677,ORD100677,CUST67237,Sports,Dumbbells,Dumbbells,2024-01-09,2024-02-10,2,3499,6998,Damaged,Pending,6209.8,East,Wallet
+RET200678,ORD100678,CUST53998,Beauty,Perfume,Perfume,2024-02-08,2024-03-21,1,799,799,Not as Described,Approved,799.0,West,Wallet
+RET200679,ORD100679,CUST58826,Sports,Yoga Mat,Yoga Mat,2023-12-06,2024-02-28,3,299,897,Defective,Exchanged,0.0,North-East,Wallet
+RET200680,ORD100680,CUST68651,Clothing,Jeans,Jeans Model Z,2025-08-12,2025-09-18,2,799,1598,Missing Part,Refunded,1598.0,North,COD
+RET200681,ORD100681,CUST58362,Clothing,Jeans,Jeans Model M,2024-01-22,2024-01-25,1,999,999,Late Delivery,Approved,999.0,North-East,Wallet
+RET200682,ORD100682,CUST55051,Electronics,Headphones,Headphones,2025-01-07,2025-02-16,3,499,1497,Wrong Item,Pending,537.49,East,Net Banking
+RET200683,ORD100683,CUST56550,Beauty,Lipstick,Lipstick Model P,2024-07-23,2024-10-04,3,299,897,Defective,Approved,897.0,Central,Credit Card
+RET200684,ORD100684,CUST64225,Books,Children Book,Children Book,2025-03-31,2025-05-14,2,2499,4998,Size Issue,Pending,3236.76,West,Net Banking
+RET200685,ORD100685,CUST67193,Electronics,Headphones,Headphones,2024-01-12,2024-03-14,2,3499,6998,Late Delivery,Approved,6998.0,South,Net Banking
+RET200686,ORD100686,CUST64016,Home & Kitchen,Dining Set,Dining Set,2024-01-09,2024-01-15,3,2499,7497,Wrong Item,Approved,7497.0,West,Wallet
+RET200687,ORD100687,CUST68628,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-01-14,2024-03-19,1,2599,2599,Size Issue,Approved,2599.0,South,COD
+RET200688,ORD100688,CUST51484,Electronics,Smartwatch,Smartwatch Model J,2024-09-08,2024-11-23,3,1499,4497,Not as Described,Rejected,0.0,Central,Debit Card
+RET200689,ORD100689,CUST61185,Clothing,Jeans,Jeans,2025-07-02,2025-08-05,3,499,1497,Damaged,Approved,1497.0,West,UPI
+RET200690,ORD100690,CUST50436,Clothing,Dress,Dress,2024-12-10,2025-03-05,3,299,897,Defective,Pending,436.59,North-East,Wallet
+RET200691,ORD100691,CUST62944,Home & Kitchen,Cookware Set,Cookware Set,2023-11-06,2023-12-01,1,2499,2499,Changed Mind,Refunded,2499.0,North,Credit Card
+RET200692,ORD100692,CUST65766,Books,Non-Fiction,Non-Fiction Model N,2025-07-25,2025-10-02,1,1299,1299,Size Issue,Approved,1299.0,West,COD
+RET200693,ORD100693,CUST50715,Electronics,Laptop,Laptop Model X,2025-10-11,2025-10-19,2,2499,4998,Changed Mind,Approved,4998.0,South,Debit Card
+RET200694,ORD100694,CUST68660,Beauty,Face Cream,Face Cream,2024-02-05,2024-04-26,3,4999,14997,Not as Described,Approved,14997.0,North-East,Net Banking
+RET200695,ORD100695,CUST69525,Books,Comics,Comics Model B,2025-03-05,2025-04-26,2,799,1598,Not as Described,Rejected,0.0,South,Wallet
+RET200696,ORD100696,CUST51990,Sports,Yoga Mat,Yoga Mat,2024-09-10,2024-11-20,1,4999,4999,Not as Described,Approved,4999.0,North,COD
+RET200697,ORD100697,CUST61363,Beauty,Lipstick,Lipstick,2024-08-12,2024-09-06,2,2599,5198,Changed Mind,Approved,5198.0,Central,Wallet
+RET200698,ORD100698,CUST61114,Sports,Running Shoes,Running Shoes,2024-08-18,2024-10-07,2,299,598,Defective,Refunded,598.0,West,Credit Card
+RET200699,ORD100699,CUST56790,Home & Kitchen,Cookware Set,Cookware Set Model E,2024-04-17,2024-05-13,1,299,299,Missing Part,Pending,30.17,West,Debit Card
+RET200700,ORD100700,CUST57692,Clothing,Jacket,Jacket,2023-11-10,2023-12-26,2,2599,5198,Damaged,Approved,5198.0,North,Debit Card
+RET200701,ORD100701,CUST64111,Electronics,Camera,Camera,2025-05-20,2025-06-18,2,999,1998,Defective,Approved,1998.0,North,Net Banking
+RET200702,ORD100702,CUST58766,Clothing,Jacket,Jacket Model D,2025-10-15,2025-10-22,2,4999,9998,Wrong Item,Refunded,9998.0,North,Net Banking
+RET200703,ORD100703,CUST69978,Electronics,Camera,Camera,2024-02-07,2024-02-29,3,1999,5997,Defective,Approved,5997.0,South,Wallet
+RET200704,ORD100704,CUST59573,Books,Children Book,Children Book Model P,2024-02-01,2024-02-21,3,1299,3897,Wrong Item,Approved,3897.0,South,COD
+RET200705,ORD100705,CUST63624,Electronics,Laptop,Laptop Model P,2024-10-06,2024-11-12,3,19999,59997,Missing Part,Approved,59997.0,East,Wallet
+RET200706,ORD100706,CUST58043,Clothing,Jacket,Jacket,2024-06-12,2024-06-30,2,799,1598,Not as Described,Approved,1598.0,Central,Wallet
+RET200707,ORD100707,CUST61855,Electronics,Smartwatch,Smartwatch,2023-11-02,2024-01-08,1,299,299,Size Issue,Approved,299.0,West,UPI
+RET200708,ORD100708,CUST62887,Electronics,Laptop,Laptop Model B,2025-07-30,2025-10-18,2,999,1998,Late Delivery,Approved,1998.0,North-East,Wallet
+RET200709,ORD100709,CUST60280,Home & Kitchen,Cookware Set,Cookware Set Model Q,2025-07-09,2025-07-28,3,499,1497,Not as Described,Approved,1497.0,North-East,Debit Card
+RET200710,ORD100710,CUST63255,Clothing,Kurta,Kurta,2025-04-25,2025-06-07,2,1299,2598,Size Issue,Pending,1922.66,Central,Net Banking
+RET200711,ORD100711,CUST59304,Clothing,T-Shirt,T-Shirt,2024-09-06,2024-11-12,2,4999,9998,Damaged,Refunded,9998.0,Central,Net Banking
+RET200712,ORD100712,CUST58477,Clothing,Kurta,Kurta Model Q,2024-02-13,2024-02-21,2,799,1598,Wrong Item,Approved,1598.0,North,Wallet
+RET200713,ORD100713,CUST54088,Beauty,Perfume,Perfume,2023-10-28,2023-12-26,2,499,998,Changed Mind,Exchanged,0.0,East,Debit Card
+RET200714,ORD100714,CUST59324,Books,Comics,Comics Model W,2024-11-12,2025-01-18,3,4999,14997,Changed Mind,Approved,14997.0,East,COD
+RET200715,ORD100715,CUST53211,Clothing,Dress,Dress Model C,2024-01-25,2024-02-02,2,2499,4998,Not as Described,Refunded,4998.0,North,Debit Card
+RET200716,ORD100716,CUST67245,Beauty,Sunscreen,Sunscreen,2024-11-30,2025-01-03,3,499,1497,Missing Part,Rejected,0.0,West,Wallet
+RET200717,ORD100717,CUST66042,Books,Children Book,Children Book Model E,2025-03-23,2025-04-09,2,2599,5198,Wrong Item,Pending,672.54,North-East,Credit Card
+RET200718,ORD100718,CUST64924,Beauty,Face Cream,Face Cream Model R,2024-11-04,2024-11-20,3,999,2997,Late Delivery,Refunded,1752.62,North,Net Banking
+RET200719,ORD100719,CUST55024,Electronics,Headphones,Headphones,2024-11-09,2024-12-18,2,799,1598,Size Issue,Rejected,0.0,South,Net Banking
+RET200720,ORD100720,CUST63821,Electronics,Headphones,Headphones Model G,2024-04-27,2024-06-29,1,9999,9999,Damaged,Approved,9999.0,West,COD
+RET200721,ORD100721,CUST68779,Home & Kitchen,Dining Set,Dining Set,2024-10-02,2024-11-20,2,1499,2998,Size Issue,Refunded,2998.0,South,Net Banking
+RET200722,ORD100722,CUST65104,Beauty,Lipstick,Lipstick,2024-09-20,2024-10-02,3,1499,4497,Changed Mind,Pending,1842.1,West,Debit Card
+RET200723,ORD100723,CUST67728,Electronics,Smartwatch,Smartwatch Model U,2024-01-21,2024-02-12,3,799,2397,Late Delivery,Approved,2397.0,Central,Wallet
+RET200724,ORD100724,CUST54057,Books,Comics,Comics,2025-07-17,2025-09-25,3,499,1497,Changed Mind,Refunded,1497.0,West,Net Banking
+RET200725,ORD100725,CUST50612,Electronics,Camera,Camera,2023-11-11,2023-12-17,1,4999,4999,Not as Described,Approved,4999.0,North,Net Banking
+RET200726,ORD100726,CUST69886,Home & Kitchen,Bedsheet,Bedsheet,2025-03-09,2025-03-12,2,999,1998,Defective,Approved,1998.0,West,Debit Card
+RET200727,ORD100727,CUST52983,Electronics,Smartphone,Smartphone,2024-08-10,2024-08-29,1,19999,19999,Missing Part,Approved,11067.39,North-East,Credit Card
+RET200728,ORD100728,CUST51931,Sports,Cricket Bat,Cricket Bat,2023-12-21,2024-01-29,2,1499,2998,Defective,Approved,2998.0,East,COD
+RET200729,ORD100729,CUST53964,Electronics,Laptop,Laptop,2025-06-25,2025-09-09,1,999,999,Missing Part,Rejected,0.0,North,Debit Card
+RET200730,ORD100730,CUST51987,Home & Kitchen,Bedsheet,Bedsheet,2023-12-29,2024-02-29,1,1499,1499,Damaged,Approved,1499.0,East,Net Banking
+RET200731,ORD100731,CUST69208,Books,Fiction,Fiction,2025-05-13,2025-08-05,1,2499,2499,Wrong Item,Approved,2499.0,North-East,Net Banking
+RET200732,ORD100732,CUST56667,Clothing,Kurta,Kurta,2024-04-12,2024-05-14,3,4999,14997,Not as Described,Exchanged,0.0,North,UPI
+RET200733,ORD100733,CUST65226,Sports,Cricket Bat,Cricket Bat Model F,2023-10-23,2023-10-31,2,2499,4998,Missing Part,Approved,4998.0,East,Wallet
+RET200734,ORD100734,CUST56972,Sports,Cycle Helmet,Cycle Helmet,2024-04-05,2024-06-13,3,1299,3897,Size Issue,Approved,2919.69,North-East,Net Banking
+RET200735,ORD100735,CUST59158,Beauty,Shampoo,Shampoo Model Z,2024-09-12,2024-12-09,2,1499,2998,Not as Described,Pending,2936.96,East,Credit Card
+RET200736,ORD100736,CUST60540,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-06-27,2025-08-09,1,9999,9999,Damaged,Refunded,9999.0,Central,COD
+RET200737,ORD100737,CUST50141,Electronics,Laptop,Laptop,2025-10-05,2025-10-19,3,9999,29997,Wrong Item,Approved,29997.0,Central,UPI
+RET200738,ORD100738,CUST64588,Books,Fiction,Fiction,2024-11-11,2025-01-27,2,2499,4998,Damaged,Approved,4998.0,North,COD
+RET200739,ORD100739,CUST62140,Clothing,Dress,Dress,2023-11-12,2023-12-18,3,2599,7797,Wrong Item,Refunded,7797.0,Central,Wallet
+RET200740,ORD100740,CUST59935,Books,Non-Fiction,Non-Fiction,2025-03-11,2025-04-27,1,9999,9999,Changed Mind,Approved,9999.0,North,Credit Card
+RET200741,ORD100741,CUST62979,Electronics,Headphones,Headphones,2025-03-11,2025-04-02,3,1499,4497,Size Issue,Approved,4497.0,North,Net Banking
+RET200742,ORD100742,CUST54203,Books,Fiction,Fiction,2025-05-28,2025-06-27,3,799,2397,Damaged,Pending,657.56,North-East,Wallet
+RET200743,ORD100743,CUST67464,Sports,Cricket Bat,Cricket Bat Model O,2023-10-25,2023-12-19,3,2499,7497,Defective,Pending,4873.28,West,COD
+RET200744,ORD100744,CUST58980,Electronics,Camera,Camera,2024-10-27,2025-01-02,1,1299,1299,Late Delivery,Refunded,1299.0,West,Net Banking
+RET200745,ORD100745,CUST64709,Home & Kitchen,Cookware Set,Cookware Set,2024-09-29,2024-10-10,3,19999,59997,Changed Mind,Refunded,59997.0,North-East,COD
+RET200746,ORD100746,CUST52440,Clothing,Jeans,Jeans,2024-09-05,2024-09-14,3,19999,59997,Missing Part,Pending,1672.28,North,Net Banking
+RET200747,ORD100747,CUST60955,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-06-23,2024-08-06,1,499,499,Changed Mind,Refunded,499.0,North,Net Banking
+RET200748,ORD100748,CUST64370,Electronics,Smartwatch,Smartwatch,2024-01-18,2024-01-26,1,499,499,Wrong Item,Approved,499.0,South,UPI
+RET200749,ORD100749,CUST64481,Electronics,Headphones,Headphones Model N,2023-12-29,2024-01-12,3,4999,14997,Missing Part,Approved,12371.99,North,Net Banking
+RET200750,ORD100750,CUST63472,Clothing,Jacket,Jacket Model T,2023-11-02,2023-12-31,2,9999,19998,Missing Part,Rejected,0.0,Central,Net Banking
+RET200751,ORD100751,CUST53319,Home & Kitchen,Cookware Set,Cookware Set,2024-09-23,2024-12-08,1,9999,9999,Changed Mind,Approved,7565.74,Central,Credit Card
+RET200752,ORD100752,CUST66676,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2025-07-19,2025-09-14,1,499,499,Damaged,Approved,499.0,South,Debit Card
+RET200753,ORD100753,CUST69154,Beauty,Sunscreen,Sunscreen Model Y,2024-10-23,2024-12-02,3,299,897,Size Issue,Refunded,897.0,West,Debit Card
+RET200754,ORD100754,CUST69770,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2023-10-31,2024-01-06,3,1299,3897,Changed Mind,Pending,563.51,Central,Net Banking
+RET200755,ORD100755,CUST51790,Beauty,Perfume,Perfume,2024-05-15,2024-08-05,1,1999,1999,Not as Described,Refunded,1999.0,North-East,Wallet
+RET200756,ORD100756,CUST65316,Sports,Cricket Bat,Cricket Bat Model S,2024-09-30,2024-12-18,2,2499,4998,Not as Described,Approved,4998.0,North,COD
+RET200757,ORD100757,CUST57190,Electronics,Laptop,Laptop Model O,2025-07-22,2025-08-19,1,2599,2599,Defective,Rejected,0.0,North-East,COD
+RET200758,ORD100758,CUST56728,Beauty,Shampoo,Shampoo Model A,2024-10-28,2024-10-30,1,1299,1299,Size Issue,Approved,1299.0,East,COD
+RET200759,ORD100759,CUST56371,Books,Comics,Comics Model L,2023-12-06,2023-12-10,1,3499,3499,Late Delivery,Approved,3499.0,North-East,Credit Card
+RET200760,ORD100760,CUST61136,Sports,Dumbbells,Dumbbells,2023-11-14,2023-12-07,2,9999,19998,Missing Part,Refunded,14773.05,North-East,UPI
+RET200761,ORD100761,CUST61089,Clothing,Kurta,Kurta,2024-11-04,2024-12-22,3,4999,14997,Missing Part,Approved,14997.0,North-East,UPI
+RET200762,ORD100762,CUST53883,Clothing,Jeans,Jeans Model G,2025-04-20,2025-06-08,3,499,1497,Changed Mind,Approved,1497.0,North,Net Banking
+RET200763,ORD100763,CUST69246,Clothing,Jacket,Jacket,2024-03-23,2024-05-04,1,19999,19999,Size Issue,Approved,19999.0,Central,Net Banking
+RET200764,ORD100764,CUST66024,Clothing,T-Shirt,T-Shirt Model Z,2025-09-01,2025-10-22,1,9999,9999,Defective,Rejected,0.0,West,Net Banking
+RET200765,ORD100765,CUST65214,Clothing,Kurta,Kurta Model Q,2025-10-03,2025-10-17,2,499,998,Missing Part,Rejected,0.0,North-East,Net Banking
+RET200766,ORD100766,CUST51200,Clothing,Jeans,Jeans Model O,2024-06-19,2024-08-09,1,1499,1499,Size Issue,Approved,1499.0,East,Debit Card
+RET200767,ORD100767,CUST68041,Electronics,Laptop,Laptop Model J,2025-01-20,2025-03-28,2,1299,2598,Defective,Approved,1704.63,West,COD
+RET200768,ORD100768,CUST65321,Beauty,Lipstick,Lipstick,2025-03-15,2025-04-25,2,1499,2998,Changed Mind,Approved,2998.0,East,Wallet
+RET200769,ORD100769,CUST52487,Home & Kitchen,Cookware Set,Cookware Set,2025-03-19,2025-05-24,3,1999,5997,Changed Mind,Pending,4712.88,North,UPI
+RET200770,ORD100770,CUST52338,Home & Kitchen,Cookware Set,Cookware Set,2024-09-28,2024-10-24,3,799,2397,Late Delivery,Approved,2397.0,South,Wallet
+RET200771,ORD100771,CUST69793,Clothing,Jacket,Jacket Model A,2024-08-24,2024-09-30,2,3499,6998,Missing Part,Refunded,6998.0,Central,Wallet
+RET200772,ORD100772,CUST50390,Beauty,Sunscreen,Sunscreen Model E,2024-12-03,2025-01-02,1,1299,1299,Changed Mind,Pending,272.63,Central,Net Banking
+RET200773,ORD100773,CUST68109,Beauty,Lipstick,Lipstick,2024-01-18,2024-02-28,1,299,299,Missing Part,Approved,299.0,South,COD
+RET200774,ORD100774,CUST64745,Sports,Yoga Mat,Yoga Mat,2025-06-05,2025-06-22,2,1999,3998,Defective,Refunded,3219.19,East,Credit Card
+RET200775,ORD100775,CUST63735,Beauty,Lipstick,Lipstick Model W,2025-04-25,2025-06-03,2,999,1998,Damaged,Rejected,0.0,South,Credit Card
+RET200776,ORD100776,CUST60822,Sports,Cycle Helmet,Cycle Helmet Model S,2024-11-26,2025-01-14,1,299,299,Not as Described,Refunded,177.37,North,Debit Card
+RET200777,ORD100777,CUST68662,Beauty,Perfume,Perfume,2024-02-06,2024-05-03,3,2499,7497,Not as Described,Approved,7497.0,North,Credit Card
+RET200778,ORD100778,CUST56521,Electronics,Smartwatch,Smartwatch,2024-06-17,2024-07-25,3,4999,14997,Not as Described,Rejected,0.0,North,Debit Card
+RET200779,ORD100779,CUST66992,Electronics,Laptop,Laptop,2024-12-16,2025-02-05,1,1299,1299,Size Issue,Exchanged,0.0,Central,COD
+RET200780,ORD100780,CUST65672,Books,Fiction,Fiction,2024-05-21,2024-06-07,1,999,999,Not as Described,Approved,999.0,South,Net Banking
+RET200781,ORD100781,CUST68845,Home & Kitchen,Dining Set,Dining Set,2025-09-23,2025-10-20,1,999,999,Wrong Item,Approved,999.0,West,Net Banking
+RET200782,ORD100782,CUST58089,Sports,Cricket Bat,Cricket Bat Model P,2025-02-05,2025-04-06,3,1999,5997,Not as Described,Approved,4336.73,East,Wallet
+RET200783,ORD100783,CUST59747,Beauty,Sunscreen,Sunscreen Model F,2024-12-21,2025-01-22,1,499,499,Not as Described,Refunded,499.0,West,Wallet
+RET200784,ORD100784,CUST56012,Books,Comics,Comics,2025-10-07,2025-10-13,1,799,799,Late Delivery,Refunded,799.0,North-East,UPI
+RET200785,ORD100785,CUST57120,Beauty,Lipstick,Lipstick Model R,2024-02-24,2024-04-12,1,1299,1299,Defective,Refunded,1299.0,West,COD
+RET200786,ORD100786,CUST55402,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-02-07,2025-02-11,1,499,499,Not as Described,Pending,337.14,West,Debit Card
+RET200787,ORD100787,CUST63086,Clothing,Dress,Dress,2024-07-05,2024-07-20,3,1999,5997,Not as Described,Refunded,5997.0,West,COD
+RET200788,ORD100788,CUST52236,Electronics,Camera,Camera Model W,2025-01-13,2025-01-31,2,2499,4998,Size Issue,Refunded,4998.0,North,Net Banking
+RET200789,ORD100789,CUST53294,Clothing,Kurta,Kurta,2024-11-26,2024-12-18,1,19999,19999,Late Delivery,Pending,224.2,South,COD
+RET200790,ORD100790,CUST61734,Clothing,Jeans,Jeans Model V,2025-04-20,2025-05-18,2,9999,19998,Wrong Item,Pending,16728.35,West,Wallet
+RET200791,ORD100791,CUST60104,Beauty,Face Cream,Face Cream,2023-12-11,2024-01-29,1,9999,9999,Changed Mind,Refunded,9999.0,South,UPI
+RET200792,ORD100792,CUST50526,Beauty,Face Cream,Face Cream Model K,2024-05-06,2024-08-02,3,799,2397,Wrong Item,Approved,2397.0,North-East,Credit Card
+RET200793,ORD100793,CUST55474,Electronics,Smartwatch,Smartwatch,2024-09-21,2024-11-02,3,2499,7497,Missing Part,Pending,4683.18,West,UPI
+RET200794,ORD100794,CUST57616,Clothing,T-Shirt,T-Shirt,2024-04-17,2024-04-19,2,2599,5198,Changed Mind,Pending,62.28,West,Credit Card
+RET200795,ORD100795,CUST52164,Books,Textbook,Textbook Model L,2023-12-06,2023-12-15,1,799,799,Not as Described,Approved,799.0,North,Wallet
+RET200796,ORD100796,CUST67570,Sports,Dumbbells,Dumbbells,2024-01-28,2024-04-14,2,1299,2598,Missing Part,Exchanged,0.0,North-East,Wallet
+RET200797,ORD100797,CUST54356,Home & Kitchen,Mixer Grinder,Mixer Grinder Model W,2024-09-12,2024-12-07,2,1299,2598,Not as Described,Approved,2224.02,West,Net Banking
+RET200798,ORD100798,CUST57617,Sports,Cycle Helmet,Cycle Helmet Model A,2024-06-17,2024-06-20,3,499,1497,Changed Mind,Refunded,1497.0,North-East,COD
+RET200799,ORD100799,CUST57981,Sports,Yoga Mat,Yoga Mat,2024-11-09,2025-01-12,2,499,998,Damaged,Approved,998.0,South,Wallet
+RET200800,ORD100800,CUST69598,Beauty,Perfume,Perfume,2024-09-12,2024-12-04,1,2599,2599,Missing Part,Rejected,0.0,North-East,Debit Card
+RET200801,ORD100801,CUST50777,Clothing,Kurta,Kurta,2024-05-20,2024-07-29,1,9999,9999,Changed Mind,Refunded,9999.0,North-East,Wallet
+RET200802,ORD100802,CUST57290,Sports,Running Shoes,Running Shoes,2024-04-27,2024-06-23,3,999,2997,Wrong Item,Approved,2997.0,South,UPI
+RET200803,ORD100803,CUST54638,Clothing,Jeans,Jeans,2025-06-20,2025-08-30,1,499,499,Late Delivery,Approved,380.48,South,Wallet
+RET200804,ORD100804,CUST56473,Clothing,Dress,Dress,2024-07-03,2024-08-11,2,3499,6998,Changed Mind,Rejected,0.0,East,COD
+RET200805,ORD100805,CUST52622,Home & Kitchen,Bedsheet,Bedsheet,2025-02-16,2025-04-14,2,1299,2598,Missing Part,Rejected,0.0,South,COD
+RET200806,ORD100806,CUST50650,Beauty,Lipstick,Lipstick Model Y,2024-08-25,2024-11-10,3,4999,14997,Late Delivery,Approved,14997.0,West,COD
+RET200807,ORD100807,CUST60023,Beauty,Perfume,Perfume,2025-07-04,2025-09-04,1,2499,2499,Changed Mind,Approved,2499.0,South,Credit Card
+RET200808,ORD100808,CUST50137,Electronics,Camera,Camera Model L,2025-03-09,2025-04-30,2,299,598,Defective,Refunded,598.0,West,COD
+RET200809,ORD100809,CUST60087,Books,Comics,Comics,2023-12-01,2023-12-17,2,799,1598,Missing Part,Refunded,1598.0,East,Wallet
+RET200810,ORD100810,CUST61423,Sports,Running Shoes,Running Shoes Model L,2025-10-05,2025-10-13,3,1299,3897,Changed Mind,Approved,3897.0,South,COD
+RET200811,ORD100811,CUST51131,Home & Kitchen,Cookware Set,Cookware Set Model U,2024-03-22,2024-04-25,3,499,1497,Size Issue,Rejected,0.0,East,Credit Card
+RET200812,ORD100812,CUST69732,Sports,Dumbbells,Dumbbells,2024-01-25,2024-04-17,3,2599,7797,Wrong Item,Refunded,7797.0,Central,Credit Card
+RET200813,ORD100813,CUST63860,Clothing,Dress,Dress,2024-08-27,2024-10-31,3,4999,14997,Late Delivery,Pending,5740.68,North-East,COD
+RET200814,ORD100814,CUST52913,Electronics,Camera,Camera Model L,2024-03-17,2024-04-21,3,499,1497,Late Delivery,Approved,1497.0,North,Credit Card
+RET200815,ORD100815,CUST66113,Electronics,Smartphone,Smartphone,2025-10-05,2025-10-18,2,299,598,Size Issue,Pending,438.36,South,Debit Card
+RET200816,ORD100816,CUST56108,Books,Non-Fiction,Non-Fiction,2024-04-26,2024-06-30,1,4999,4999,Changed Mind,Rejected,0.0,South,Credit Card
+RET200817,ORD100817,CUST51933,Books,Non-Fiction,Non-Fiction Model G,2024-07-14,2024-09-05,2,3499,6998,Size Issue,Pending,4369.7,North,Debit Card
+RET200818,ORD100818,CUST52809,Beauty,Face Cream,Face Cream,2024-10-07,2024-10-11,3,299,897,Wrong Item,Approved,897.0,North,UPI
+RET200819,ORD100819,CUST58719,Electronics,Camera,Camera Model B,2024-01-30,2024-02-27,3,1999,5997,Late Delivery,Refunded,5997.0,West,COD
+RET200820,ORD100820,CUST61044,Sports,Running Shoes,Running Shoes,2025-09-20,2025-10-20,1,1499,1499,Missing Part,Refunded,1499.0,Central,UPI
+RET200821,ORD100821,CUST61667,Home & Kitchen,Cookware Set,Cookware Set,2025-10-07,2025-10-17,1,1999,1999,Late Delivery,Approved,1999.0,North-East,Credit Card
+RET200822,ORD100822,CUST62073,Beauty,Sunscreen,Sunscreen Model P,2025-04-02,2025-05-25,3,9999,29997,Defective,Approved,29997.0,North,Wallet
+RET200823,ORD100823,CUST61804,Electronics,Headphones,Headphones Model H,2025-07-05,2025-09-06,2,499,998,Defective,Pending,792.37,West,COD
+RET200824,ORD100824,CUST53292,Books,Children Book,Children Book,2024-05-09,2024-05-28,3,1299,3897,Damaged,Refunded,3897.0,South,COD
+RET200825,ORD100825,CUST52854,Home & Kitchen,Dining Set,Dining Set Model O,2024-04-12,2024-06-09,1,1299,1299,Changed Mind,Rejected,0.0,South,Credit Card
+RET200826,ORD100826,CUST55585,Books,Fiction,Fiction,2023-11-21,2023-12-12,2,1299,2598,Changed Mind,Refunded,2598.0,North-East,Debit Card
+RET200827,ORD100827,CUST65608,Books,Fiction,Fiction Model R,2025-08-01,2025-10-03,1,1499,1499,Changed Mind,Refunded,1499.0,Central,Net Banking
+RET200828,ORD100828,CUST52120,Books,Textbook,Textbook,2024-11-16,2025-02-08,3,1999,5997,Missing Part,Refunded,5997.0,South,Credit Card
+RET200829,ORD100829,CUST58490,Electronics,Headphones,Headphones,2024-01-22,2024-03-06,3,1499,4497,Changed Mind,Rejected,0.0,North-East,UPI
+RET200830,ORD100830,CUST68771,Home & Kitchen,Mixer Grinder,Mixer Grinder Model M,2025-06-04,2025-06-05,2,19999,39998,Missing Part,Approved,39998.0,West,Debit Card
+RET200831,ORD100831,CUST61962,Books,Non-Fiction,Non-Fiction,2025-06-30,2025-09-14,1,499,499,Defective,Approved,412.26,South,Debit Card
+RET200832,ORD100832,CUST57174,Beauty,Lipstick,Lipstick,2024-08-08,2024-08-27,3,1499,4497,Damaged,Pending,3603.41,Central,Debit Card
+RET200833,ORD100833,CUST60122,Sports,Yoga Mat,Yoga Mat,2025-10-15,2025-10-19,3,999,2997,Missing Part,Refunded,2997.0,North,Debit Card
+RET200834,ORD100834,CUST55004,Books,Non-Fiction,Non-Fiction Model Z,2024-06-09,2024-09-07,3,799,2397,Size Issue,Approved,2397.0,West,Wallet
+RET200835,ORD100835,CUST62839,Home & Kitchen,Mixer Grinder,Mixer Grinder Model R,2024-11-27,2025-01-10,2,799,1598,Missing Part,Pending,1582.52,West,UPI
+RET200836,ORD100836,CUST67297,Books,Textbook,Textbook,2024-05-09,2024-08-07,3,999,2997,Damaged,Approved,2997.0,North-East,Debit Card
+RET200837,ORD100837,CUST64993,Books,Non-Fiction,Non-Fiction,2025-01-17,2025-04-17,2,4999,9998,Changed Mind,Approved,9998.0,North-East,Credit Card
+RET200838,ORD100838,CUST50300,Home & Kitchen,Dining Set,Dining Set,2024-03-22,2024-05-10,2,499,998,Damaged,Pending,167.89,North,Debit Card
+RET200839,ORD100839,CUST65528,Clothing,T-Shirt,T-Shirt,2025-04-02,2025-06-25,2,4999,9998,Size Issue,Rejected,0.0,North-East,Wallet
+RET200840,ORD100840,CUST63239,Clothing,T-Shirt,T-Shirt,2024-12-02,2025-02-03,2,299,598,Missing Part,Pending,570.82,North-East,Wallet
+RET200841,ORD100841,CUST52937,Beauty,Lipstick,Lipstick,2025-08-21,2025-10-17,2,2599,5198,Changed Mind,Approved,2396.41,North,Net Banking
+RET200842,ORD100842,CUST68776,Sports,Running Shoes,Running Shoes,2024-01-27,2024-04-12,1,299,299,Missing Part,Approved,299.0,East,Net Banking
+RET200843,ORD100843,CUST54104,Electronics,Headphones,Headphones,2025-04-25,2025-05-19,2,1499,2998,Not as Described,Refunded,2032.73,North,Net Banking
+RET200844,ORD100844,CUST69161,Sports,Yoga Mat,Yoga Mat Model G,2025-08-27,2025-09-12,1,1999,1999,Damaged,Refunded,1999.0,Central,COD
+RET200845,ORD100845,CUST60299,Electronics,Smartphone,Smartphone,2024-05-21,2024-08-13,1,1999,1999,Damaged,Approved,1999.0,North,UPI
+RET200846,ORD100846,CUST66586,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model F,2024-12-29,2025-03-24,1,799,799,Late Delivery,Approved,697.44,North-East,Net Banking
+RET200847,ORD100847,CUST64580,Clothing,Jacket,Jacket,2024-09-07,2024-11-13,2,2499,4998,Wrong Item,Pending,2551.93,North-East,UPI
+RET200848,ORD100848,CUST57770,Electronics,Laptop,Laptop,2024-05-30,2024-06-17,3,4999,14997,Defective,Rejected,0.0,East,Credit Card
+RET200849,ORD100849,CUST63829,Electronics,Camera,Camera,2024-11-16,2025-02-08,1,19999,19999,Missing Part,Approved,10541.27,North-East,Credit Card
+RET200850,ORD100850,CUST67561,Clothing,T-Shirt,T-Shirt Model I,2025-08-01,2025-10-17,1,499,499,Size Issue,Pending,281.26,West,Credit Card
+RET200851,ORD100851,CUST60367,Beauty,Lipstick,Lipstick,2025-07-02,2025-08-03,1,9999,9999,Missing Part,Approved,9999.0,North,Debit Card
+RET200852,ORD100852,CUST52916,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model E,2024-06-10,2024-07-16,1,3499,3499,Changed Mind,Approved,3499.0,West,UPI
+RET200853,ORD100853,CUST54047,Clothing,Jacket,Jacket Model J,2025-06-16,2025-08-18,1,1999,1999,Late Delivery,Rejected,0.0,Central,Debit Card
+RET200854,ORD100854,CUST69906,Electronics,Smartphone,Smartphone,2024-11-24,2024-12-18,2,499,998,Missing Part,Refunded,998.0,West,Net Banking
+RET200855,ORD100855,CUST54181,Home & Kitchen,Cookware Set,Cookware Set Model W,2024-03-30,2024-06-23,1,3499,3499,Late Delivery,Approved,3499.0,North,Wallet
+RET200856,ORD100856,CUST62130,Books,Non-Fiction,Non-Fiction Model N,2025-10-15,2025-10-21,2,499,998,Not as Described,Exchanged,0.0,Central,Debit Card
+RET200857,ORD100857,CUST59039,Beauty,Sunscreen,Sunscreen Model H,2024-08-30,2024-11-20,1,1499,1499,Defective,Refunded,1499.0,North,Wallet
+RET200858,ORD100858,CUST52605,Electronics,Laptop,Laptop Model F,2025-06-03,2025-06-11,1,3499,3499,Not as Described,Pending,1939.01,North,COD
+RET200859,ORD100859,CUST66669,Books,Non-Fiction,Non-Fiction,2025-04-02,2025-06-29,3,9999,29997,Missing Part,Refunded,29997.0,North,Net Banking
+RET200860,ORD100860,CUST56232,Books,Fiction,Fiction Model W,2025-04-22,2025-06-06,1,499,499,Damaged,Exchanged,0.0,Central,COD
+RET200861,ORD100861,CUST55523,Books,Comics,Comics Model F,2024-01-07,2024-02-23,1,999,999,Damaged,Rejected,0.0,West,COD
+RET200862,ORD100862,CUST62423,Clothing,Kurta,Kurta Model K,2025-09-17,2025-10-19,3,9999,29997,Late Delivery,Refunded,29997.0,East,COD
+RET200863,ORD100863,CUST59619,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-07-30,2025-10-11,2,3499,6998,Damaged,Approved,6998.0,West,Net Banking
+RET200864,ORD100864,CUST66000,Electronics,Headphones,Headphones,2025-02-05,2025-03-20,2,9999,19998,Size Issue,Approved,16900.27,West,Debit Card
+RET200865,ORD100865,CUST50291,Electronics,Smartwatch,Smartwatch,2024-01-17,2024-03-25,3,499,1497,Not as Described,Refunded,1497.0,North,Credit Card
+RET200866,ORD100866,CUST58197,Clothing,Dress,Dress,2024-08-24,2024-10-10,2,499,998,Late Delivery,Refunded,998.0,North,COD
+RET200867,ORD100867,CUST64397,Clothing,Jeans,Jeans,2025-01-09,2025-01-10,2,499,998,Wrong Item,Refunded,998.0,South,Debit Card
+RET200868,ORD100868,CUST51320,Clothing,Dress,Dress,2024-09-26,2024-10-01,1,499,499,Late Delivery,Pending,473.24,North,COD
+RET200869,ORD100869,CUST66026,Sports,Running Shoes,Running Shoes Model W,2024-03-01,2024-04-12,2,1499,2998,Missing Part,Rejected,0.0,South,UPI
+RET200870,ORD100870,CUST53535,Electronics,Laptop,Laptop,2025-03-18,2025-03-20,3,4999,14997,Defective,Approved,14997.0,West,Net Banking
+RET200871,ORD100871,CUST50264,Beauty,Lipstick,Lipstick,2025-03-03,2025-03-14,2,999,1998,Size Issue,Approved,1998.0,South,Debit Card
+RET200872,ORD100872,CUST53769,Home & Kitchen,Mixer Grinder,Mixer Grinder Model N,2024-05-13,2024-07-13,3,19999,59997,Size Issue,Refunded,45911.41,South,Net Banking
+RET200873,ORD100873,CUST54874,Clothing,T-Shirt,T-Shirt,2023-12-01,2024-01-06,1,1999,1999,Changed Mind,Refunded,1999.0,North,UPI
+RET200874,ORD100874,CUST62464,Beauty,Sunscreen,Sunscreen,2025-08-01,2025-08-31,1,299,299,Missing Part,Approved,299.0,North-East,UPI
+RET200875,ORD100875,CUST59971,Electronics,Headphones,Headphones,2024-10-16,2024-12-09,1,4999,4999,Damaged,Approved,2101.8,North-East,Wallet
+RET200876,ORD100876,CUST60540,Clothing,Kurta,Kurta,2025-07-05,2025-07-18,2,299,598,Defective,Approved,598.0,East,Debit Card
+RET200877,ORD100877,CUST53655,Electronics,Smartphone,Smartphone Model Y,2024-03-04,2024-04-16,2,1499,2998,Defective,Pending,1083.43,South,Wallet
+RET200878,ORD100878,CUST59043,Clothing,Jacket,Jacket,2024-02-08,2024-02-25,3,999,2997,Changed Mind,Pending,360.7,South,Wallet
+RET200879,ORD100879,CUST64607,Electronics,Smartphone,Smartphone Model T,2024-10-08,2024-11-16,3,1299,3897,Changed Mind,Rejected,0.0,Central,Wallet
+RET200880,ORD100880,CUST55036,Electronics,Laptop,Laptop,2025-05-08,2025-06-10,3,499,1497,Defective,Exchanged,0.0,West,Wallet
+RET200881,ORD100881,CUST53848,Beauty,Face Cream,Face Cream,2025-04-11,2025-06-15,1,1299,1299,Size Issue,Approved,1299.0,East,UPI
+RET200882,ORD100882,CUST68553,Electronics,Laptop,Laptop Model M,2025-03-12,2025-06-08,3,1299,3897,Size Issue,Refunded,3897.0,West,Net Banking
+RET200883,ORD100883,CUST62588,Sports,Running Shoes,Running Shoes,2024-07-27,2024-08-23,1,2599,2599,Damaged,Approved,2599.0,Central,COD
+RET200884,ORD100884,CUST66510,Books,Comics,Comics,2024-06-04,2024-07-12,3,799,2397,Changed Mind,Approved,1227.18,East,UPI
+RET200885,ORD100885,CUST54855,Home & Kitchen,Mixer Grinder,Mixer Grinder,2023-12-14,2024-03-06,1,1299,1299,Changed Mind,Exchanged,0.0,Central,UPI
+RET200886,ORD100886,CUST50046,Books,Textbook,Textbook Model L,2024-09-19,2024-09-30,3,1999,5997,Size Issue,Refunded,5997.0,West,Net Banking
+RET200887,ORD100887,CUST59664,Home & Kitchen,Cookware Set,Cookware Set Model A,2024-10-21,2024-11-19,3,499,1497,Size Issue,Exchanged,0.0,East,UPI
+RET200888,ORD100888,CUST67610,Books,Comics,Comics,2025-09-26,2025-10-17,2,799,1598,Changed Mind,Refunded,1598.0,West,Credit Card
+RET200889,ORD100889,CUST60626,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-11-30,2024-12-20,2,1499,2998,Defective,Approved,2998.0,South,COD
+RET200890,ORD100890,CUST53071,Beauty,Shampoo,Shampoo,2024-04-20,2024-05-15,3,4999,14997,Size Issue,Rejected,0.0,North-East,Debit Card
+RET200891,ORD100891,CUST50690,Home & Kitchen,Mixer Grinder,Mixer Grinder Model M,2025-09-25,2025-10-21,1,499,499,Not as Described,Approved,499.0,North-East,COD
+RET200892,ORD100892,CUST53285,Books,Comics,Comics,2023-11-04,2024-01-21,1,9999,9999,Damaged,Approved,8132.0,South,Credit Card
+RET200893,ORD100893,CUST52740,Home & Kitchen,Mixer Grinder,Mixer Grinder Model T,2023-11-05,2023-11-07,1,3499,3499,Defective,Rejected,0.0,North-East,UPI
+RET200894,ORD100894,CUST56630,Clothing,Dress,Dress Model O,2024-04-07,2024-05-17,2,2599,5198,Changed Mind,Rejected,0.0,North,Net Banking
+RET200895,ORD100895,CUST58765,Books,Comics,Comics,2023-12-07,2023-12-21,3,499,1497,Missing Part,Approved,1497.0,South,UPI
+RET200896,ORD100896,CUST57351,Electronics,Laptop,Laptop,2024-03-21,2024-05-06,3,19999,59997,Missing Part,Approved,59997.0,North-East,Wallet
+RET200897,ORD100897,CUST53684,Beauty,Shampoo,Shampoo Model H,2024-02-04,2024-03-12,2,1299,2598,Defective,Approved,2598.0,North,UPI
+RET200898,ORD100898,CUST69809,Clothing,Jeans,Jeans,2024-09-29,2024-12-15,1,1499,1499,Late Delivery,Pending,225.18,Central,Debit Card
+RET200899,ORD100899,CUST61416,Electronics,Headphones,Headphones Model V,2024-11-03,2024-12-07,3,2499,7497,Size Issue,Refunded,7497.0,North-East,Credit Card
+RET200900,ORD100900,CUST60495,Clothing,Dress,Dress,2025-02-23,2025-03-04,1,3499,3499,Late Delivery,Rejected,0.0,South,UPI
+RET200901,ORD100901,CUST60586,Clothing,Jeans,Jeans Model L,2024-09-13,2024-11-16,2,299,598,Missing Part,Rejected,0.0,Central,Wallet
+RET200902,ORD100902,CUST60927,Clothing,Jeans,Jeans,2025-05-07,2025-07-10,3,1999,5997,Changed Mind,Rejected,0.0,West,UPI
+RET200903,ORD100903,CUST69038,Books,Children Book,Children Book,2025-10-02,2025-10-17,1,299,299,Damaged,Approved,268.19,East,Net Banking
+RET200904,ORD100904,CUST65530,Clothing,T-Shirt,T-Shirt,2024-10-14,2024-11-30,1,499,499,Missing Part,Approved,499.0,South,Credit Card
+RET200905,ORD100905,CUST57360,Electronics,Laptop,Laptop,2025-10-04,2025-10-19,3,299,897,Defective,Approved,897.0,North,Wallet
+RET200906,ORD100906,CUST53474,Books,Comics,Comics,2025-06-22,2025-07-13,1,19999,19999,Changed Mind,Approved,19999.0,North,UPI
+RET200907,ORD100907,CUST68651,Beauty,Shampoo,Shampoo Model P,2024-03-14,2024-05-21,3,1499,4497,Defective,Refunded,4497.0,West,Wallet
+RET200908,ORD100908,CUST50433,Home & Kitchen,Cookware Set,Cookware Set,2025-08-10,2025-08-15,3,9999,29997,Damaged,Refunded,29997.0,West,COD
+RET200909,ORD100909,CUST64887,Sports,Cricket Bat,Cricket Bat Model Q,2024-08-31,2024-09-30,2,4999,9998,Wrong Item,Refunded,9998.0,Central,COD
+RET200910,ORD100910,CUST54101,Books,Non-Fiction,Non-Fiction,2023-12-19,2024-01-17,2,1999,3998,Wrong Item,Approved,3998.0,North-East,COD
+RET200911,ORD100911,CUST65644,Home & Kitchen,Bedsheet,Bedsheet Model F,2023-12-17,2024-02-03,3,19999,59997,Wrong Item,Approved,59997.0,North,Debit Card
+RET200912,ORD100912,CUST69766,Home & Kitchen,Cookware Set,Cookware Set,2024-04-06,2024-06-15,1,19999,19999,Late Delivery,Approved,19999.0,South,Net Banking
+RET200913,ORD100913,CUST56611,Books,Fiction,Fiction,2024-01-18,2024-03-31,3,299,897,Not as Described,Approved,897.0,North,UPI
+RET200914,ORD100914,CUST60309,Electronics,Headphones,Headphones,2024-10-22,2024-11-28,2,1299,2598,Defective,Rejected,0.0,West,Wallet
+RET200915,ORD100915,CUST61661,Clothing,T-Shirt,T-Shirt,2025-03-21,2025-04-03,3,299,897,Missing Part,Refunded,897.0,West,Net Banking
+RET200916,ORD100916,CUST51226,Home & Kitchen,Mixer Grinder,Mixer Grinder,2025-02-08,2025-02-19,3,499,1497,Changed Mind,Approved,1497.0,North-East,Wallet
+RET200917,ORD100917,CUST54616,Books,Non-Fiction,Non-Fiction Model Q,2025-04-03,2025-06-20,3,4999,14997,Defective,Rejected,0.0,West,Credit Card
+RET200918,ORD100918,CUST61110,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model N,2023-12-02,2024-02-28,2,799,1598,Wrong Item,Approved,1598.0,South,Net Banking
+RET200919,ORD100919,CUST66303,Electronics,Smartphone,Smartphone,2024-09-03,2024-11-13,1,299,299,Not as Described,Rejected,0.0,East,Credit Card
+RET200920,ORD100920,CUST59687,Clothing,T-Shirt,T-Shirt,2024-10-29,2024-12-14,1,1499,1499,Not as Described,Approved,1499.0,East,COD
+RET200921,ORD100921,CUST58390,Beauty,Shampoo,Shampoo Model S,2025-03-05,2025-03-11,2,2499,4998,Size Issue,Refunded,4998.0,West,Debit Card
+RET200922,ORD100922,CUST66793,Sports,Cricket Bat,Cricket Bat,2025-09-20,2025-10-18,2,1999,3998,Damaged,Approved,3998.0,Central,Wallet
+RET200923,ORD100923,CUST51870,Books,Non-Fiction,Non-Fiction Model R,2023-10-31,2023-11-20,1,499,499,Missing Part,Approved,499.0,North,Credit Card
+RET200924,ORD100924,CUST62722,Beauty,Face Cream,Face Cream,2025-02-13,2025-05-07,3,299,897,Wrong Item,Refunded,897.0,South,Wallet
+RET200925,ORD100925,CUST53551,Beauty,Lipstick,Lipstick,2024-09-23,2024-10-02,2,1499,2998,Changed Mind,Approved,2998.0,North-East,Wallet
+RET200926,ORD100926,CUST65605,Electronics,Headphones,Headphones,2025-05-03,2025-05-23,2,1499,2998,Damaged,Approved,2998.0,Central,COD
+RET200927,ORD100927,CUST52045,Home & Kitchen,Bedsheet,Bedsheet Model G,2023-12-17,2024-01-14,1,1999,1999,Missing Part,Exchanged,0.0,East,Debit Card
+RET200928,ORD100928,CUST55771,Electronics,Laptop,Laptop,2024-12-10,2024-12-21,2,799,1598,Missing Part,Refunded,1598.0,Central,Credit Card
+RET200929,ORD100929,CUST58502,Clothing,T-Shirt,T-Shirt,2025-01-03,2025-02-16,2,1499,2998,Missing Part,Approved,2998.0,West,COD
+RET200930,ORD100930,CUST67548,Books,Non-Fiction,Non-Fiction Model N,2024-10-20,2025-01-17,3,2499,7497,Changed Mind,Approved,5934.15,North,Wallet
+RET200931,ORD100931,CUST68956,Sports,Dumbbells,Dumbbells,2024-09-11,2024-09-13,1,1499,1499,Not as Described,Refunded,1499.0,East,UPI
+RET200932,ORD100932,CUST63317,Home & Kitchen,Dining Set,Dining Set Model O,2024-02-28,2024-05-20,2,1499,2998,Damaged,Pending,1733.97,South,Wallet
+RET200933,ORD100933,CUST56150,Beauty,Sunscreen,Sunscreen Model T,2024-11-12,2024-12-10,2,1499,2998,Damaged,Approved,2998.0,East,Debit Card
+RET200934,ORD100934,CUST50531,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-02-27,2024-05-27,2,9999,19998,Missing Part,Pending,9119.04,East,Debit Card
+RET200935,ORD100935,CUST67776,Beauty,Sunscreen,Sunscreen Model K,2024-02-16,2024-03-10,2,9999,19998,Size Issue,Approved,19998.0,Central,COD
+RET200936,ORD100936,CUST62504,Home & Kitchen,Bedsheet,Bedsheet Model W,2025-07-19,2025-08-01,1,799,799,Missing Part,Refunded,579.13,North,COD
+RET200937,ORD100937,CUST67850,Electronics,Smartwatch,Smartwatch,2023-11-25,2024-02-19,2,299,598,Not as Described,Refunded,598.0,Central,COD
+RET200938,ORD100938,CUST53752,Clothing,Dress,Dress Model L,2025-02-09,2025-04-03,3,1499,4497,Damaged,Pending,3332.97,East,Credit Card
+RET200939,ORD100939,CUST66632,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model I,2024-09-01,2024-10-25,3,2599,7797,Missing Part,Approved,7797.0,North,UPI
+RET200940,ORD100940,CUST50861,Clothing,Kurta,Kurta Model Q,2025-06-28,2025-08-08,2,4999,9998,Missing Part,Approved,9998.0,South,Net Banking
+RET200941,ORD100941,CUST62825,Clothing,Jacket,Jacket Model B,2025-06-05,2025-07-30,1,2599,2599,Size Issue,Refunded,2599.0,West,Debit Card
+RET200942,ORD100942,CUST66951,Clothing,Dress,Dress,2025-10-19,2025-10-18,1,299,299,Late Delivery,Pending,234.5,Central,Credit Card
+RET200943,ORD100943,CUST60565,Clothing,T-Shirt,T-Shirt,2025-01-12,2025-01-14,3,799,2397,Wrong Item,Refunded,2397.0,Central,COD
+RET200944,ORD100944,CUST50829,Books,Non-Fiction,Non-Fiction Model U,2025-07-30,2025-09-14,1,1299,1299,Late Delivery,Approved,1299.0,South,Net Banking
+RET200945,ORD100945,CUST58037,Books,Children Book,Children Book Model V,2023-12-14,2024-01-19,1,1299,1299,Wrong Item,Refunded,1299.0,North,COD
+RET200946,ORD100946,CUST69527,Electronics,Smartphone,Smartphone,2024-07-17,2024-08-10,1,999,999,Changed Mind,Approved,999.0,West,UPI
+RET200947,ORD100947,CUST66091,Electronics,Smartwatch,Smartwatch,2025-07-24,2025-08-03,1,2599,2599,Defective,Pending,975.29,North-East,COD
+RET200948,ORD100948,CUST55280,Clothing,Kurta,Kurta,2024-04-22,2024-07-16,3,299,897,Wrong Item,Pending,766.76,East,Debit Card
+RET200949,ORD100949,CUST65857,Sports,Cycle Helmet,Cycle Helmet,2024-04-02,2024-06-08,3,299,897,Damaged,Approved,897.0,Central,UPI
+RET200950,ORD100950,CUST66974,Sports,Dumbbells,Dumbbells,2024-10-30,2024-11-14,1,3499,3499,Wrong Item,Approved,3499.0,North-East,Wallet
+RET200951,ORD100951,CUST54148,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner,2024-01-25,2024-03-10,3,499,1497,Late Delivery,Rejected,0.0,West,Wallet
+RET200952,ORD100952,CUST66247,Beauty,Sunscreen,Sunscreen Model G,2024-07-05,2024-07-28,1,499,499,Late Delivery,Pending,442.77,West,UPI
+RET200953,ORD100953,CUST69125,Sports,Cricket Bat,Cricket Bat,2024-05-20,2024-07-22,2,3499,6998,Late Delivery,Refunded,6998.0,East,Net Banking
+RET200954,ORD100954,CUST53525,Sports,Running Shoes,Running Shoes,2025-05-25,2025-07-10,2,2499,4998,Not as Described,Refunded,4998.0,South,UPI
+RET200955,ORD100955,CUST66757,Home & Kitchen,Dining Set,Dining Set,2025-07-02,2025-09-23,3,9999,29997,Defective,Approved,14697.09,West,Credit Card
+RET200956,ORD100956,CUST61723,Clothing,T-Shirt,T-Shirt,2024-11-06,2024-12-24,1,9999,9999,Defective,Refunded,9999.0,North-East,UPI
+RET200957,ORD100957,CUST60777,Clothing,Dress,Dress,2024-09-16,2024-10-16,3,499,1497,Changed Mind,Approved,1497.0,Central,Credit Card
+RET200958,ORD100958,CUST53373,Sports,Cricket Bat,Cricket Bat Model Z,2025-09-09,2025-09-19,3,1999,5997,Missing Part,Refunded,5997.0,East,Debit Card
+RET200959,ORD100959,CUST56493,Clothing,T-Shirt,T-Shirt Model P,2023-12-09,2024-01-14,2,1999,3998,Defective,Approved,3998.0,Central,COD
+RET200960,ORD100960,CUST57748,Sports,Yoga Mat,Yoga Mat,2025-08-12,2025-10-22,2,799,1598,Missing Part,Approved,1598.0,North,Net Banking
+RET200961,ORD100961,CUST67286,Electronics,Headphones,Headphones Model C,2025-02-15,2025-02-28,2,19999,39998,Defective,Pending,10986.39,West,UPI
+RET200962,ORD100962,CUST68234,Home & Kitchen,Bedsheet,Bedsheet Model M,2024-08-23,2024-11-21,2,499,998,Wrong Item,Rejected,0.0,East,Net Banking
+RET200963,ORD100963,CUST53367,Electronics,Laptop,Laptop,2023-11-02,2023-11-20,1,499,499,Missing Part,Exchanged,0.0,South,Credit Card
+RET200964,ORD100964,CUST52885,Clothing,Kurta,Kurta Model R,2023-10-28,2024-01-25,1,299,299,Wrong Item,Approved,299.0,North,Debit Card
+RET200965,ORD100965,CUST52459,Home & Kitchen,Vacuum Cleaner,Vacuum Cleaner Model Z,2024-11-14,2024-12-19,3,1999,5997,Not as Described,Approved,5997.0,North,Credit Card
+RET200966,ORD100966,CUST60464,Clothing,Jacket,Jacket Model N,2025-08-05,2025-10-02,3,499,1497,Not as Described,Approved,1497.0,North-East,COD
+RET200967,ORD100967,CUST59193,Home & Kitchen,Bedsheet,Bedsheet,2024-07-19,2024-08-26,3,1499,4497,Changed Mind,Approved,4497.0,North-East,Wallet
+RET200968,ORD100968,CUST56747,Books,Fiction,Fiction,2025-03-12,2025-03-20,1,2599,2599,Missing Part,Approved,2599.0,South,COD
+RET200969,ORD100969,CUST53426,Home & Kitchen,Mixer Grinder,Mixer Grinder Model Y,2025-04-15,2025-06-20,2,2599,5198,Not as Described,Refunded,5198.0,North-East,Credit Card
+RET200970,ORD100970,CUST66532,Electronics,Laptop,Laptop,2024-10-29,2024-12-18,2,19999,39998,Missing Part,Refunded,39998.0,South,UPI
+RET200971,ORD100971,CUST59105,Beauty,Shampoo,Shampoo Model S,2025-08-16,2025-08-30,1,4999,4999,Wrong Item,Rejected,0.0,North-East,UPI
+RET200972,ORD100972,CUST57883,Electronics,Smartwatch,Smartwatch,2023-11-21,2024-01-21,3,299,897,Defective,Rejected,0.0,East,UPI
+RET200973,ORD100973,CUST68033,Electronics,Headphones,Headphones,2024-03-25,2024-05-15,3,2499,7497,Not as Described,Approved,7497.0,East,Debit Card
+RET200974,ORD100974,CUST53206,Electronics,Smartwatch,Smartwatch Model N,2024-05-08,2024-06-15,1,1499,1499,Not as Described,Approved,1499.0,Central,COD
+RET200975,ORD100975,CUST53578,Books,Fiction,Fiction Model D,2024-06-03,2024-06-18,1,1499,1499,Changed Mind,Refunded,1499.0,North,Net Banking
+RET200976,ORD100976,CUST53311,Home & Kitchen,Mixer Grinder,Mixer Grinder Model W,2024-12-10,2025-01-30,2,2599,5198,Late Delivery,Approved,5198.0,West,Credit Card
+RET200977,ORD100977,CUST55605,Clothing,Kurta,Kurta Model W,2025-06-24,2025-07-31,3,499,1497,Not as Described,Approved,1497.0,North-East,Debit Card
+RET200978,ORD100978,CUST57820,Clothing,Kurta,Kurta Model F,2024-05-01,2024-06-13,2,19999,39998,Defective,Approved,25490.74,North,Credit Card
+RET200979,ORD100979,CUST58646,Electronics,Laptop,Laptop Model A,2025-06-22,2025-08-07,2,799,1598,Not as Described,Rejected,0.0,South,COD
+RET200980,ORD100980,CUST53585,Electronics,Smartphone,Smartphone,2024-08-15,2024-09-14,3,2499,7497,Size Issue,Rejected,0.0,North,UPI
+RET200981,ORD100981,CUST59982,Books,Textbook,Textbook,2024-10-16,2024-12-25,2,1999,3998,Not as Described,Pending,1013.64,North,Debit Card
+RET200982,ORD100982,CUST59868,Books,Textbook,Textbook Model Y,2025-09-01,2025-10-19,1,499,499,Damaged,Approved,499.0,South,COD
+RET200983,ORD100983,CUST57218,Books,Non-Fiction,Non-Fiction,2023-11-23,2023-12-25,3,499,1497,Defective,Pending,1457.02,South,Wallet
+RET200984,ORD100984,CUST52926,Clothing,Dress,Dress Model I,2025-07-25,2025-10-20,3,1999,5997,Size Issue,Refunded,5997.0,East,Wallet
+RET200985,ORD100985,CUST61431,Home & Kitchen,Bedsheet,Bedsheet,2024-07-31,2024-09-09,1,499,499,Defective,Approved,499.0,Central,UPI
+RET200986,ORD100986,CUST64204,Beauty,Sunscreen,Sunscreen Model Z,2024-10-12,2024-11-18,1,499,499,Not as Described,Exchanged,0.0,North-East,Credit Card
+RET200987,ORD100987,CUST65281,Books,Non-Fiction,Non-Fiction,2024-08-14,2024-11-02,3,499,1497,Late Delivery,Pending,454.56,North,Debit Card
+RET200988,ORD100988,CUST50511,Beauty,Face Cream,Face Cream,2025-06-21,2025-07-07,1,2599,2599,Damaged,Rejected,0.0,West,Debit Card
+RET200989,ORD100989,CUST50022,Electronics,Headphones,Headphones,2024-08-08,2024-10-12,3,19999,59997,Size Issue,Exchanged,0.0,North,Wallet
+RET200990,ORD100990,CUST58870,Clothing,Jeans,Jeans,2024-01-13,2024-02-20,1,799,799,Changed Mind,Approved,799.0,North-East,Wallet
+RET200991,ORD100991,CUST62657,Beauty,Lipstick,Lipstick Model D,2024-07-16,2024-08-24,3,499,1497,Defective,Approved,1497.0,Central,Credit Card
+RET200992,ORD100992,CUST56538,Home & Kitchen,Mixer Grinder,Mixer Grinder,2024-05-14,2024-06-22,2,999,1998,Not as Described,Approved,1998.0,Central,Credit Card
+RET200993,ORD100993,CUST62320,Beauty,Face Cream,Face Cream,2025-01-17,2025-04-16,2,4999,9998,Defective,Rejected,0.0,West,Debit Card
+RET200994,ORD100994,CUST64014,Beauty,Lipstick,Lipstick Model O,2023-11-20,2024-01-31,1,1999,1999,Missing Part,Exchanged,0.0,North,Credit Card
+RET200995,ORD100995,CUST59909,Clothing,Jacket,Jacket,2024-03-01,2024-05-20,3,299,897,Damaged,Refunded,897.0,West,Credit Card
+RET200996,ORD100996,CUST63204,Books,Fiction,Fiction,2025-04-05,2025-06-03,1,3499,3499,Wrong Item,Approved,3499.0,East,Net Banking
+RET200997,ORD100997,CUST53192,Home & Kitchen,Dining Set,Dining Set,2024-09-26,2024-10-04,1,499,499,Damaged,Pending,336.53,North-East,Credit Card
+RET200998,ORD100998,CUST66917,Clothing,Jacket,Jacket Model P,2024-03-10,2024-04-08,3,2599,7797,Late Delivery,Pending,1206.78,North-East,UPI
+RET200999,ORD100999,CUST65892,Sports,Dumbbells,Dumbbells,2023-10-23,2023-11-12,3,2499,7497,Changed Mind,Refunded,7497.0,South,UPI
+RET201000,ORD101000,CUST65524,Electronics,Camera,Camera,2023-12-18,2024-01-03,2,9999,19998,Changed Mind,Approved,19998.0,Central,Debit Card
