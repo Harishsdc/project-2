@@ -1,0 +1,1831 @@
+SALES_DATE,PRODUCT_ID,PRODUCT_NAME,OPENING_STOCK,UNITS_SOLD,CLOSING_STOCK,UNIT_PRICE,REVENUE,CATEGORY,SUB_CATEGORY,Region,Season
+2024-04-08 00:00:00.000,103,Bread Loaf,278,64,214,40,2560,Food,Bakery,Central,Spring
+2024-04-08 00:00:00.000,104,Eggs (12 pack),131,130,1,60,7800,Food,Eggs,North,Autumn
+2024-04-08 00:00:00.000,105,Soap Bar,497,237,260,25,5925,Household,Soap,North,Summer
+2024-04-09 00:00:00.000,101,Rice 5kg Bag,491,356,135,500,178000,Food,Rice,Central,Winter
+2024-04-09 00:00:00.000,102,Milk 1L,402,349,53,50,17450,Beverages,Milk,West,Summer
+2024-04-09 00:00:00.000,103,Bread Loaf,390,202,188,40,8080,Food,Bakery,South,Spring
+2024-04-09 00:00:00.000,104,Eggs (12 pack),325,267,58,60,16020,Food,Eggs,South,Winter
+2024-04-09 00:00:00.000,105,Soap Bar,179,159,20,25,3975,Household,Soap,South,Winter
+2024-04-10 00:00:00.000,101,Rice 5kg Bag,336,124,212,500,62000,Food,Rice,East,Autumn
+2024-04-10 00:00:00.000,102,Milk 1L,464,158,306,50,7900,Beverages,Milk,North,Summer
+2024-04-10 00:00:00.000,103,Bread Loaf,491,475,16,40,19000,Food,Bakery,East,Autumn
+2024-04-10 00:00:00.000,104,Eggs (12 pack),446,327,119,60,19620,Food,Eggs,North,Spring
+2024-04-10 00:00:00.000,105,Soap Bar,335,73,262,25,1825,Household,Soap,East,Spring
+2024-04-11 00:00:00.000,101,Rice 5kg Bag,179,91,88,500,45500,Food,Rice,Central,Autumn
+2024-04-11 00:00:00.000,102,Milk 1L,145,39,106,50,1950,Beverages,Milk,Central,Spring
+2024-04-11 00:00:00.000,103,Bread Loaf,146,61,85,40,2440,Food,Bakery,South,Autumn
+2024-04-11 00:00:00.000,104,Eggs (12 pack),121,18,103,60,1080,Food,Eggs,West,Autumn
+2024-04-11 00:00:00.000,105,Soap Bar,210,116,94,25,2900,Household,Soap,East,Spring
+2024-04-12 00:00:00.000,101,Rice 5kg Bag,139,77,62,500,38500,Food,Rice,North,Spring
+2024-04-12 00:00:00.000,102,Milk 1L,101,99,2,50,4950,Beverages,Milk,West,Autumn
+2024-04-12 00:00:00.000,103,Bread Loaf,401,294,107,40,11760,Food,Bakery,Central,Autumn
+2024-04-12 00:00:00.000,104,Eggs (12 pack),206,41,165,60,2460,Food,Eggs,North,Autumn
+2024-04-12 00:00:00.000,105,Soap Bar,389,233,156,25,5825,Household,Soap,West,Winter
+2024-04-13 00:00:00.000,101,Rice 5kg Bag,140,40,100,500,20000,Food,Rice,Central,Summer
+2024-04-13 00:00:00.000,102,Milk 1L,350,47,303,50,2350,Beverages,Milk,West,Summer
+2024-04-13 00:00:00.000,103,Bread Loaf,485,465,20,40,18600,Food,Bakery,North,Autumn
+2024-04-13 00:00:00.000,104,Eggs (12 pack),477,302,175,60,18120,Food,Eggs,West,Spring
+2024-04-13 00:00:00.000,105,Soap Bar,292,273,19,25,6825,Household,Soap,West,Winter
+2024-04-14 00:00:00.000,101,Rice 5kg Bag,162,2,160,500,1000,Food,Rice,East,Autumn
+2024-04-14 00:00:00.000,102,Milk 1L,486,229,257,50,11450,Beverages,Milk,West,Autumn
+2024-04-14 00:00:00.000,103,Bread Loaf,182,45,137,40,1800,Food,Bakery,West,Winter
+2024-04-14 00:00:00.000,104,Eggs (12 pack),216,43,173,60,2580,Food,Eggs,North,Summer
+2024-04-14 00:00:00.000,105,Soap Bar,187,160,27,25,4000,Household,Soap,West,Winter
+2024-04-15 00:00:00.000,101,Rice 5kg Bag,497,42,455,500,21000,Food,Rice,Central,Autumn
+2024-04-15 00:00:00.000,102,Milk 1L,260,4,256,50,200,Beverages,Milk,North,Summer
+2024-04-15 00:00:00.000,103,Bread Loaf,127,115,12,40,4600,Food,Bakery,North,Summer
+2024-04-15 00:00:00.000,104,Eggs (12 pack),389,256,133,60,15360,Food,Eggs,North,Summer
+2024-04-15 00:00:00.000,105,Soap Bar,263,208,55,25,5200,Household,Soap,West,Winter
+2024-04-16 00:00:00.000,101,Rice 5kg Bag,443,1,442,500,500,Food,Rice,Central,Spring
+2024-04-16 00:00:00.000,102,Milk 1L,285,76,209,50,3800,Beverages,Milk,South,Spring
+2024-04-16 00:00:00.000,103,Bread Loaf,107,42,65,40,1680,Food,Bakery,East,Spring
+2024-04-16 00:00:00.000,104,Eggs (12 pack),319,265,54,60,15900,Food,Eggs,West,Autumn
+2024-04-16 00:00:00.000,105,Soap Bar,110,90,20,25,2250,Household,Soap,North,Winter
+2024-04-17 00:00:00.000,101,Rice 5kg Bag,177,129,48,500,64500,Food,Rice,South,Winter
+2024-04-17 00:00:00.000,102,Milk 1L,210,129,81,50,6450,Beverages,Milk,North,Autumn
+2024-04-17 00:00:00.000,103,Bread Loaf,107,9,98,40,360,Food,Bakery,South,Autumn
+2024-04-17 00:00:00.000,104,Eggs (12 pack),398,216,182,60,12960,Food,Eggs,South,Summer
+2024-04-17 00:00:00.000,105,Soap Bar,316,52,264,25,1300,Household,Soap,Central,Autumn
+2024-04-18 00:00:00.000,101,Rice 5kg Bag,294,203,91,500,101500,Food,Rice,Central,Winter
+2024-04-18 00:00:00.000,102,Milk 1L,154,64,90,50,3200,Beverages,Milk,Central,Spring
+2024-04-18 00:00:00.000,103,Bread Loaf,166,148,18,40,5920,Food,Bakery,North,Winter
+2024-04-18 00:00:00.000,104,Eggs (12 pack),476,150,326,60,9000,Food,Eggs,Central,Summer
+2024-04-18 00:00:00.000,105,Soap Bar,254,49,205,25,1225,Household,Soap,South,Winter
+2024-04-19 00:00:00.000,101,Rice 5kg Bag,333,255,78,500,127500,Food,Rice,West,Summer
+2024-04-19 00:00:00.000,102,Milk 1L,477,138,339,50,6900,Beverages,Milk,Central,Winter
+2024-04-19 00:00:00.000,103,Bread Loaf,480,66,414,40,2640,Food,Bakery,West,Summer
+2024-04-19 00:00:00.000,104,Eggs (12 pack),103,7,96,60,420,Food,Eggs,West,Summer
+2024-04-19 00:00:00.000,105,Soap Bar,242,200,42,25,5000,Household,Soap,North,Summer
+2024-04-20 00:00:00.000,101,Rice 5kg Bag,117,23,94,500,11500,Food,Rice,West,Summer
+2024-04-20 00:00:00.000,102,Milk 1L,388,323,65,50,16150,Beverages,Milk,Central,Spring
+2024-04-20 00:00:00.000,103,Bread Loaf,282,62,220,40,2480,Food,Bakery,East,Summer
+2024-04-20 00:00:00.000,104,Eggs (12 pack),449,235,214,60,14100,Food,Eggs,East,Winter
+2024-04-20 00:00:00.000,105,Soap Bar,336,25,311,25,625,Household,Soap,South,Winter
+2024-04-21 00:00:00.000,101,Rice 5kg Bag,444,335,109,500,167500,Food,Rice,Central,Summer
+2024-04-21 00:00:00.000,102,Milk 1L,155,54,101,50,2700,Beverages,Milk,Central,Autumn
+2024-04-21 00:00:00.000,103,Bread Loaf,161,80,81,40,3200,Food,Bakery,North,Autumn
+2024-04-21 00:00:00.000,104,Eggs (12 pack),339,69,270,60,4140,Food,Eggs,West,Winter
+2024-04-21 00:00:00.000,105,Soap Bar,347,177,170,25,4425,Household,Soap,West,Autumn
+2024-04-22 00:00:00.000,101,Rice 5kg Bag,492,369,123,500,184500,Food,Rice,Central,Autumn
+2024-04-22 00:00:00.000,102,Milk 1L,225,12,213,50,600,Beverages,Milk,Central,Summer
+2024-04-22 00:00:00.000,103,Bread Loaf,474,394,80,40,15760,Food,Bakery,North,Winter
+2024-04-22 00:00:00.000,104,Eggs (12 pack),277,78,199,60,4680,Food,Eggs,Central,Winter
+2024-04-22 00:00:00.000,105,Soap Bar,468,239,229,25,5975,Household,Soap,South,Summer
+2024-04-23 00:00:00.000,101,Rice 5kg Bag,413,366,47,500,183000,Food,Rice,West,Winter
+2024-04-23 00:00:00.000,102,Milk 1L,355,19,336,50,950,Beverages,Milk,Central,Autumn
+2024-04-23 00:00:00.000,103,Bread Loaf,329,292,37,40,11680,Food,Bakery,South,Autumn
+2024-04-23 00:00:00.000,104,Eggs (12 pack),299,163,136,60,9780,Food,Eggs,West,Summer
+2024-04-23 00:00:00.000,105,Soap Bar,463,149,314,25,3725,Household,Soap,East,Spring
+2024-04-24 00:00:00.000,101,Rice 5kg Bag,114,24,90,500,12000,Food,Rice,North,Spring
+2024-04-24 00:00:00.000,102,Milk 1L,433,123,310,50,6150,Beverages,Milk,North,Winter
+2024-04-24 00:00:00.000,103,Bread Loaf,154,139,15,40,5560,Food,Bakery,North,Winter
+2024-04-24 00:00:00.000,104,Eggs (12 pack),349,275,74,60,16500,Food,Eggs,Central,Spring
+2024-04-24 00:00:00.000,105,Soap Bar,394,101,293,25,2525,Household,Soap,Central,Winter
+2024-04-25 00:00:00.000,101,Rice 5kg Bag,466,237,229,500,118500,Food,Rice,West,Winter
+2024-04-25 00:00:00.000,102,Milk 1L,344,92,252,50,4600,Beverages,Milk,Central,Autumn
+2024-04-25 00:00:00.000,103,Bread Loaf,337,130,207,40,5200,Food,Bakery,West,Summer
+2024-04-25 00:00:00.000,104,Eggs (12 pack),384,162,222,60,9720,Food,Eggs,Central,Autumn
+2024-04-25 00:00:00.000,105,Soap Bar,405,184,221,25,4600,Household,Soap,North,Summer
+2024-04-26 00:00:00.000,101,Rice 5kg Bag,306,122,184,500,61000,Food,Rice,West,Spring
+2024-04-26 00:00:00.000,102,Milk 1L,223,33,190,50,1650,Beverages,Milk,Central,Autumn
+2024-04-26 00:00:00.000,103,Bread Loaf,485,320,165,40,12800,Food,Bakery,Central,Winter
+2024-04-26 00:00:00.000,104,Eggs (12 pack),247,202,45,60,12120,Food,Eggs,East,Spring
+2024-04-26 00:00:00.000,105,Soap Bar,348,232,116,25,5800,Household,Soap,East,Winter
+2024-04-27 00:00:00.000,101,Rice 5kg Bag,461,120,341,500,60000,Food,Rice,West,Winter
+2024-04-27 00:00:00.000,102,Milk 1L,133,8,125,50,400,Beverages,Milk,South,Winter
+2024-04-27 00:00:00.000,103,Bread Loaf,213,205,8,40,8200,Food,Bakery,South,Spring
+2024-04-27 00:00:00.000,104,Eggs (12 pack),241,60,181,60,3600,Food,Eggs,East,Winter
+2024-04-27 00:00:00.000,105,Soap Bar,124,64,60,25,1600,Household,Soap,South,Autumn
+2024-04-28 00:00:00.000,101,Rice 5kg Bag,247,87,160,500,43500,Food,Rice,East,Summer
+2024-04-28 00:00:00.000,102,Milk 1L,260,115,145,50,5750,Beverages,Milk,East,Autumn
+2024-04-28 00:00:00.000,103,Bread Loaf,163,30,133,40,1200,Food,Bakery,Central,Summer
+2024-04-28 00:00:00.000,104,Eggs (12 pack),159,86,73,60,5160,Food,Eggs,East,Spring
+2024-04-28 00:00:00.000,105,Soap Bar,363,102,261,25,2550,Household,Soap,North,Winter
+2024-04-29 00:00:00.000,101,Rice 5kg Bag,319,83,236,500,41500,Food,Rice,West,Summer
+2024-04-29 00:00:00.000,102,Milk 1L,242,185,57,50,9250,Beverages,Milk,East,Autumn
+2024-04-29 00:00:00.000,103,Bread Loaf,405,223,182,40,8920,Food,Bakery,North,Spring
+2024-04-29 00:00:00.000,104,Eggs (12 pack),390,163,227,60,9780,Food,Eggs,West,Summer
+2024-04-29 00:00:00.000,105,Soap Bar,256,206,50,25,5150,Household,Soap,East,Autumn
+2024-04-30 00:00:00.000,101,Rice 5kg Bag,304,95,209,500,47500,Food,Rice,East,Summer
+2024-04-30 00:00:00.000,102,Milk 1L,154,153,1,50,7650,Beverages,Milk,West,Winter
+2024-04-30 00:00:00.000,103,Bread Loaf,159,157,2,40,6280,Food,Bakery,West,Summer
+2024-04-30 00:00:00.000,104,Eggs (12 pack),143,131,12,60,7860,Food,Eggs,Central,Winter
+2024-04-30 00:00:00.000,105,Soap Bar,153,54,99,25,1350,Household,Soap,Central,Winter
+2024-05-01 00:00:00.000,101,Rice 5kg Bag,177,59,118,500,29500,Food,Rice,North,Winter
+2024-05-01 00:00:00.000,102,Milk 1L,274,93,181,50,4650,Beverages,Milk,East,Summer
+2024-05-01 00:00:00.000,103,Bread Loaf,192,1,191,40,40,Food,Bakery,West,Autumn
+2024-05-01 00:00:00.000,104,Eggs (12 pack),270,49,221,60,2940,Food,Eggs,East,Summer
+2024-05-01 00:00:00.000,105,Soap Bar,423,55,368,25,1375,Household,Soap,North,Spring
+2024-05-02 00:00:00.000,101,Rice 5kg Bag,442,282,160,500,141000,Food,Rice,North,Spring
+2024-05-02 00:00:00.000,102,Milk 1L,396,98,298,50,4900,Beverages,Milk,South,Summer
+2024-05-02 00:00:00.000,103,Bread Loaf,225,84,141,40,3360,Food,Bakery,South,Summer
+2024-05-02 00:00:00.000,104,Eggs (12 pack),207,63,144,60,3780,Food,Eggs,North,Autumn
+2024-05-02 00:00:00.000,105,Soap Bar,386,74,312,25,1850,Household,Soap,West,Autumn
+2024-01-01 00:00:00.000,101,Rice 5kg Bag,109,69,40,500,34500,Food,Rice,South,Winter
+2024-01-01 00:00:00.000,102,Milk 1L,202,194,8,50,9700,Beverages,Milk,South,Spring
+2024-01-01 00:00:00.000,103,Bread Loaf,198,119,79,40,4760,Food,Bakery,Central,Winter
+2024-01-01 00:00:00.000,104,Eggs (12 pack),243,214,29,60,12840,Food,Eggs,Central,Spring
+2024-01-01 00:00:00.000,105,Soap Bar,362,178,184,25,4450,Household,Soap,West,Autumn
+2024-01-02 00:00:00.000,101,Rice 5kg Bag,473,406,67,500,203000,Food,Rice,Central,Winter
+2024-01-02 00:00:00.000,102,Milk 1L,213,170,43,50,8500,Beverages,Milk,North,Summer
+2024-01-02 00:00:00.000,103,Bread Loaf,462,139,323,40,5560,Food,Bakery,South,Autumn
+2024-01-02 00:00:00.000,104,Eggs (12 pack),304,249,55,60,14940,Food,Eggs,North,Winter
+2024-01-02 00:00:00.000,105,Soap Bar,434,179,255,25,4475,Household,Soap,West,Summer
+2024-01-03 00:00:00.000,101,Rice 5kg Bag,321,299,22,500,149500,Food,Rice,Central,Winter
+2024-01-03 00:00:00.000,102,Milk 1L,263,36,227,50,1800,Beverages,Milk,East,Winter
+2024-01-03 00:00:00.000,103,Bread Loaf,291,135,156,40,5400,Food,Bakery,Central,Spring
+2024-01-03 00:00:00.000,104,Eggs (12 pack),411,48,363,60,2880,Food,Eggs,East,Autumn
+2024-01-03 00:00:00.000,105,Soap Bar,353,41,312,25,1025,Household,Soap,North,Winter
+2024-01-04 00:00:00.000,101,Rice 5kg Bag,446,155,291,500,77500,Food,Rice,North,Winter
+2024-01-04 00:00:00.000,102,Milk 1L,479,343,136,50,17150,Beverages,Milk,Central,Summer
+2024-01-04 00:00:00.000,103,Bread Loaf,160,156,4,40,6240,Food,Bakery,East,Winter
+2024-01-04 00:00:00.000,104,Eggs (12 pack),416,32,384,60,1920,Food,Eggs,South,Summer
+2024-01-04 00:00:00.000,105,Soap Bar,333,169,164,25,4225,Household,Soap,East,Autumn
+2024-01-05 00:00:00.000,101,Rice 5kg Bag,471,41,430,500,20500,Food,Rice,East,Spring
+2024-01-05 00:00:00.000,102,Milk 1L,286,99,187,50,4950,Beverages,Milk,South,Spring
+2024-01-05 00:00:00.000,103,Bread Loaf,123,116,7,40,4640,Food,Bakery,Central,Autumn
+2024-01-05 00:00:00.000,104,Eggs (12 pack),164,62,102,60,3720,Food,Eggs,North,Winter
+2024-01-05 00:00:00.000,105,Soap Bar,291,186,105,25,4650,Household,Soap,East,Autumn
+2024-01-06 00:00:00.000,101,Rice 5kg Bag,316,302,14,500,151000,Food,Rice,East,Autumn
+2024-01-06 00:00:00.000,102,Milk 1L,318,303,15,50,15150,Beverages,Milk,South,Winter
+2024-01-06 00:00:00.000,103,Bread Loaf,241,193,48,40,7720,Food,Bakery,West,Autumn
+2024-01-06 00:00:00.000,104,Eggs (12 pack),345,223,122,60,13380,Food,Eggs,North,Summer
+2024-01-06 00:00:00.000,105,Soap Bar,382,327,55,25,8175,Household,Soap,West,Autumn
+2024-01-07 00:00:00.000,101,Rice 5kg Bag,189,102,87,500,51000,Food,Rice,South,Winter
+2024-01-07 00:00:00.000,102,Milk 1L,251,83,168,50,4150,Beverages,Milk,North,Spring
+2024-01-07 00:00:00.000,103,Bread Loaf,367,148,219,40,5920,Food,Bakery,West,Summer
+2024-01-07 00:00:00.000,104,Eggs (12 pack),139,81,58,60,4860,Food,Eggs,South,Spring
+2024-01-07 00:00:00.000,105,Soap Bar,339,125,214,25,3125,Household,Soap,West,Summer
+2024-01-08 00:00:00.000,101,Rice 5kg Bag,346,46,300,500,23000,Food,Rice,West,Summer
+2024-01-08 00:00:00.000,102,Milk 1L,286,135,151,50,6750,Beverages,Milk,Central,Winter
+2024-01-08 00:00:00.000,103,Bread Loaf,441,0,441,40,0,Food,Bakery,East,Summer
+2024-01-08 00:00:00.000,104,Eggs (12 pack),262,209,53,60,12540,Food,Eggs,East,Winter
+2024-01-08 00:00:00.000,105,Soap Bar,171,72,99,25,1800,Household,Soap,East,Winter
+2024-01-09 00:00:00.000,101,Rice 5kg Bag,365,76,289,500,38000,Food,Rice,West,Summer
+2024-01-09 00:00:00.000,102,Milk 1L,296,16,280,50,800,Beverages,Milk,East,Spring
+2024-01-09 00:00:00.000,103,Bread Loaf,358,267,91,40,10680,Food,Bakery,North,Winter
+2024-01-09 00:00:00.000,104,Eggs (12 pack),172,8,164,60,480,Food,Eggs,North,Summer
+2024-01-09 00:00:00.000,105,Soap Bar,102,51,51,25,1275,Household,Soap,Central,Winter
+2024-01-10 00:00:00.000,101,Rice 5kg Bag,430,354,76,500,177000,Food,Rice,West,Spring
+2024-01-10 00:00:00.000,102,Milk 1L,491,285,206,50,14250,Beverages,Milk,East,Spring
+2024-01-10 00:00:00.000,103,Bread Loaf,290,289,1,40,11560,Food,Bakery,West,Summer
+2024-01-10 00:00:00.000,104,Eggs (12 pack),197,89,108,60,5340,Food,Eggs,South,Summer
+2024-01-10 00:00:00.000,105,Soap Bar,161,47,114,25,1175,Household,Soap,West,Summer
+2024-01-11 00:00:00.000,101,Rice 5kg Bag,275,24,251,500,12000,Food,Rice,East,Winter
+2024-01-11 00:00:00.000,102,Milk 1L,232,64,168,50,3200,Beverages,Milk,Central,Spring
+2024-01-11 00:00:00.000,103,Bread Loaf,331,9,322,40,360,Food,Bakery,North,Winter
+2024-01-11 00:00:00.000,104,Eggs (12 pack),437,276,161,60,16560,Food,Eggs,West,Autumn
+2024-01-11 00:00:00.000,105,Soap Bar,478,367,111,25,9175,Household,Soap,East,Summer
+2024-01-12 00:00:00.000,101,Rice 5kg Bag,151,80,71,500,40000,Food,Rice,West,Autumn
+2024-01-12 00:00:00.000,102,Milk 1L,326,311,15,50,15550,Beverages,Milk,Central,Summer
+2024-01-12 00:00:00.000,103,Bread Loaf,338,48,290,40,1920,Food,Bakery,Central,Autumn
+2024-01-12 00:00:00.000,104,Eggs (12 pack),389,215,174,60,12900,Food,Eggs,South,Spring
+2024-01-12 00:00:00.000,105,Soap Bar,397,385,12,25,9625,Household,Soap,West,Spring
+2024-01-13 00:00:00.000,101,Rice 5kg Bag,367,196,171,500,98000,Food,Rice,North,Winter
+2024-01-13 00:00:00.000,102,Milk 1L,322,164,158,50,8200,Beverages,Milk,West,Autumn
+2024-01-13 00:00:00.000,103,Bread Loaf,458,376,82,40,15040,Food,Bakery,South,Summer
+2024-01-13 00:00:00.000,104,Eggs (12 pack),321,161,160,60,9660,Food,Eggs,East,Winter
+2024-01-13 00:00:00.000,105,Soap Bar,481,204,277,25,5100,Household,Soap,South,Summer
+2024-01-14 00:00:00.000,101,Rice 5kg Bag,308,293,15,500,146500,Food,Rice,South,Spring
+2024-01-14 00:00:00.000,102,Milk 1L,467,364,103,50,18200,Beverages,Milk,South,Winter
+2024-01-14 00:00:00.000,103,Bread Loaf,315,146,169,40,5840,Food,Bakery,South,Winter
+2024-01-14 00:00:00.000,104,Eggs (12 pack),401,53,348,60,3180,Food,Eggs,North,Autumn
+2024-01-14 00:00:00.000,105,Soap Bar,368,48,320,25,1200,Household,Soap,East,Summer
+2024-01-15 00:00:00.000,101,Rice 5kg Bag,368,67,301,500,33500,Food,Rice,East,Spring
+2024-01-15 00:00:00.000,102,Milk 1L,106,98,8,50,4900,Beverages,Milk,Central,Spring
+2024-01-15 00:00:00.000,103,Bread Loaf,207,142,65,40,5680,Food,Bakery,West,Autumn
+2024-01-15 00:00:00.000,104,Eggs (12 pack),279,137,142,60,8220,Food,Eggs,South,Winter
+2024-01-15 00:00:00.000,105,Soap Bar,217,168,49,25,4200,Household,Soap,Central,Spring
+2024-01-16 00:00:00.000,101,Rice 5kg Bag,431,99,332,500,49500,Food,Rice,Central,Summer
+2024-01-16 00:00:00.000,102,Milk 1L,496,365,131,50,18250,Beverages,Milk,East,Spring
+2024-01-16 00:00:00.000,103,Bread Loaf,357,310,47,40,12400,Food,Bakery,East,Autumn
+2024-01-16 00:00:00.000,104,Eggs (12 pack),262,110,152,60,6600,Food,Eggs,East,Winter
+2024-01-16 00:00:00.000,105,Soap Bar,208,131,77,25,3275,Household,Soap,Central,Autumn
+2024-01-17 00:00:00.000,101,Rice 5kg Bag,249,4,245,500,2000,Food,Rice,North,Spring
+2024-01-17 00:00:00.000,102,Milk 1L,393,76,317,50,3800,Beverages,Milk,East,Spring
+2024-01-17 00:00:00.000,103,Bread Loaf,175,73,102,40,2920,Food,Bakery,West,Autumn
+2024-01-17 00:00:00.000,104,Eggs (12 pack),494,19,475,60,1140,Food,Eggs,West,Summer
+2024-01-17 00:00:00.000,105,Soap Bar,380,119,261,25,2975,Household,Soap,South,Summer
+2024-01-18 00:00:00.000,101,Rice 5kg Bag,495,208,287,500,104000,Food,Rice,East,Winter
+2024-01-18 00:00:00.000,102,Milk 1L,248,60,188,50,3000,Beverages,Milk,East,Winter
+2024-01-18 00:00:00.000,103,Bread Loaf,485,187,298,40,7480,Food,Bakery,East,Autumn
+2024-01-18 00:00:00.000,104,Eggs (12 pack),213,76,137,60,4560,Food,Eggs,South,Summer
+2024-01-18 00:00:00.000,105,Soap Bar,247,234,13,25,5850,Household,Soap,Central,Winter
+2024-01-19 00:00:00.000,101,Rice 5kg Bag,354,264,90,500,132000,Food,Rice,South,Winter
+2024-01-19 00:00:00.000,102,Milk 1L,343,176,167,50,8800,Beverages,Milk,West,Spring
+2024-01-19 00:00:00.000,103,Bread Loaf,127,61,66,40,2440,Food,Bakery,West,Autumn
+2024-01-19 00:00:00.000,104,Eggs (12 pack),162,108,54,60,6480,Food,Eggs,South,Spring
+2024-01-19 00:00:00.000,105,Soap Bar,120,89,31,25,2225,Household,Soap,West,Summer
+2024-01-20 00:00:00.000,101,Rice 5kg Bag,414,405,9,500,202500,Food,Rice,West,Spring
+2024-01-20 00:00:00.000,102,Milk 1L,119,18,101,50,900,Beverages,Milk,East,Summer
+2024-01-20 00:00:00.000,103,Bread Loaf,339,41,298,40,1640,Food,Bakery,East,Autumn
+2024-01-20 00:00:00.000,104,Eggs (12 pack),124,79,45,60,4740,Food,Eggs,Central,Winter
+2024-01-20 00:00:00.000,105,Soap Bar,486,162,324,25,4050,Household,Soap,West,Spring
+2024-01-21 00:00:00.000,101,Rice 5kg Bag,433,59,374,500,29500,Food,Rice,North,Winter
+2024-01-21 00:00:00.000,102,Milk 1L,316,269,47,50,13450,Beverages,Milk,North,Summer
+2024-01-21 00:00:00.000,103,Bread Loaf,378,200,178,40,8000,Food,Bakery,North,Spring
+2024-01-21 00:00:00.000,104,Eggs (12 pack),130,88,42,60,5280,Food,Eggs,West,Autumn
+2024-01-21 00:00:00.000,105,Soap Bar,378,169,209,25,4225,Household,Soap,East,Winter
+2024-01-22 00:00:00.000,101,Rice 5kg Bag,377,33,344,500,16500,Food,Rice,West,Winter
+2024-01-22 00:00:00.000,102,Milk 1L,459,311,148,50,15550,Beverages,Milk,Central,Autumn
+2024-01-22 00:00:00.000,103,Bread Loaf,245,225,20,40,9000,Food,Bakery,Central,Autumn
+2024-01-22 00:00:00.000,104,Eggs (12 pack),492,462,30,60,27720,Food,Eggs,Central,Autumn
+2024-01-22 00:00:00.000,105,Soap Bar,429,119,310,25,2975,Household,Soap,South,Spring
+2024-01-23 00:00:00.000,101,Rice 5kg Bag,253,71,182,500,35500,Food,Rice,West,Autumn
+2024-01-23 00:00:00.000,102,Milk 1L,420,324,96,50,16200,Beverages,Milk,North,Spring
+2024-01-23 00:00:00.000,103,Bread Loaf,189,133,56,40,5320,Food,Bakery,Central,Spring
+2024-01-23 00:00:00.000,104,Eggs (12 pack),116,48,68,60,2880,Food,Eggs,West,Winter
+2024-01-23 00:00:00.000,105,Soap Bar,383,356,27,25,8900,Household,Soap,East,Winter
+2024-01-24 00:00:00.000,101,Rice 5kg Bag,109,80,29,500,40000,Food,Rice,West,Spring
+2024-01-24 00:00:00.000,102,Milk 1L,408,46,362,50,2300,Beverages,Milk,Central,Summer
+2024-01-24 00:00:00.000,103,Bread Loaf,104,96,8,40,3840,Food,Bakery,East,Winter
+2024-01-24 00:00:00.000,104,Eggs (12 pack),288,162,126,60,9720,Food,Eggs,Central,Spring
+2024-01-24 00:00:00.000,105,Soap Bar,151,102,49,25,2550,Household,Soap,Central,Spring
+2024-01-25 00:00:00.000,101,Rice 5kg Bag,149,69,80,500,34500,Food,Rice,Central,Spring
+2024-01-25 00:00:00.000,102,Milk 1L,454,46,408,50,2300,Beverages,Milk,Central,Winter
+2024-01-25 00:00:00.000,103,Bread Loaf,134,32,102,40,1280,Food,Bakery,South,Autumn
+2024-01-25 00:00:00.000,104,Eggs (12 pack),478,403,75,60,24180,Food,Eggs,South,Summer
+2024-01-25 00:00:00.000,105,Soap Bar,264,64,200,25,1600,Household,Soap,West,Autumn
+2024-01-26 00:00:00.000,101,Rice 5kg Bag,298,15,283,500,7500,Food,Rice,North,Spring
+2024-01-26 00:00:00.000,102,Milk 1L,253,217,36,50,10850,Beverages,Milk,Central,Spring
+2024-01-26 00:00:00.000,103,Bread Loaf,257,177,80,40,7080,Food,Bakery,East,Autumn
+2024-01-26 00:00:00.000,104,Eggs (12 pack),110,93,17,60,5580,Food,Eggs,Central,Spring
+2024-01-26 00:00:00.000,105,Soap Bar,431,79,352,25,1975,Household,Soap,North,Summer
+2024-01-27 00:00:00.000,101,Rice 5kg Bag,436,300,136,500,150000,Food,Rice,Central,Summer
+2024-01-27 00:00:00.000,102,Milk 1L,403,80,323,50,4000,Beverages,Milk,East,Summer
+2024-01-27 00:00:00.000,103,Bread Loaf,275,224,51,40,8960,Food,Bakery,East,Spring
+2024-01-27 00:00:00.000,104,Eggs (12 pack),162,48,114,60,2880,Food,Eggs,Central,Autumn
+2024-01-27 00:00:00.000,105,Soap Bar,279,137,142,25,3425,Household,Soap,East,Autumn
+2024-01-28 00:00:00.000,101,Rice 5kg Bag,338,2,336,500,1000,Food,Rice,West,Summer
+2024-01-28 00:00:00.000,102,Milk 1L,481,396,85,50,19800,Beverages,Milk,North,Winter
+2024-01-28 00:00:00.000,103,Bread Loaf,395,10,385,40,400,Food,Bakery,Central,Summer
+2024-01-28 00:00:00.000,104,Eggs (12 pack),467,8,459,60,480,Food,Eggs,West,Autumn
+2024-01-28 00:00:00.000,105,Soap Bar,316,120,196,25,3000,Household,Soap,South,Summer
+2024-01-29 00:00:00.000,101,Rice 5kg Bag,350,96,254,500,48000,Food,Rice,East,Winter
+2024-01-29 00:00:00.000,102,Milk 1L,245,227,18,50,11350,Beverages,Milk,West,Winter
+2024-01-29 00:00:00.000,103,Bread Loaf,463,295,168,40,11800,Food,Bakery,East,Winter
+2024-01-29 00:00:00.000,104,Eggs (12 pack),371,359,12,60,21540,Food,Eggs,East,Summer
+2024-01-29 00:00:00.000,105,Soap Bar,314,282,32,25,7050,Household,Soap,East,Spring
+2024-01-30 00:00:00.000,101,Rice 5kg Bag,137,39,98,500,19500,Food,Rice,Central,Summer
+2024-01-30 00:00:00.000,102,Milk 1L,408,237,171,50,11850,Beverages,Milk,North,Autumn
+2024-01-30 00:00:00.000,103,Bread Loaf,300,60,240,40,2400,Food,Bakery,West,Summer
+2024-01-30 00:00:00.000,104,Eggs (12 pack),153,75,78,60,4500,Food,Eggs,West,Spring
+2024-01-30 00:00:00.000,105,Soap Bar,175,123,52,25,3075,Household,Soap,South,Spring
+2024-01-31 00:00:00.000,101,Rice 5kg Bag,368,341,27,500,170500,Food,Rice,South,Autumn
+2024-01-31 00:00:00.000,102,Milk 1L,172,31,141,50,1550,Beverages,Milk,South,Summer
+2024-01-31 00:00:00.000,103,Bread Loaf,263,172,91,40,6880,Food,Bakery,West,Spring
+2024-01-31 00:00:00.000,104,Eggs (12 pack),404,369,35,60,22140,Food,Eggs,Central,Spring
+2024-01-31 00:00:00.000,105,Soap Bar,304,171,133,25,4275,Household,Soap,East,Autumn
+2024-02-01 00:00:00.000,101,Rice 5kg Bag,234,153,81,500,76500,Food,Rice,West,Winter
+2024-02-01 00:00:00.000,102,Milk 1L,332,113,219,50,5650,Beverages,Milk,West,Autumn
+2024-02-01 00:00:00.000,103,Bread Loaf,290,280,10,40,11200,Food,Bakery,North,Winter
+2024-02-01 00:00:00.000,104,Eggs (12 pack),144,137,7,60,8220,Food,Eggs,North,Autumn
+2024-02-01 00:00:00.000,105,Soap Bar,314,140,174,25,3500,Household,Soap,Central,Spring
+2024-02-02 00:00:00.000,101,Rice 5kg Bag,437,405,32,500,202500,Food,Rice,South,Spring
+2024-02-02 00:00:00.000,102,Milk 1L,167,109,58,50,5450,Beverages,Milk,East,Summer
+2024-02-02 00:00:00.000,103,Bread Loaf,222,57,165,40,2280,Food,Bakery,West,Winter
+2024-02-02 00:00:00.000,104,Eggs (12 pack),284,268,16,60,16080,Food,Eggs,South,Spring
+2024-02-02 00:00:00.000,105,Soap Bar,237,158,79,25,3950,Household,Soap,North,Spring
+2024-02-03 00:00:00.000,101,Rice 5kg Bag,475,444,31,500,222000,Food,Rice,Central,Summer
+2024-02-03 00:00:00.000,102,Milk 1L,125,48,77,50,2400,Beverages,Milk,West,Summer
+2024-02-03 00:00:00.000,103,Bread Loaf,230,115,115,40,4600,Food,Bakery,North,Spring
+2024-02-03 00:00:00.000,104,Eggs (12 pack),152,65,87,60,3900,Food,Eggs,North,Winter
+2024-02-03 00:00:00.000,105,Soap Bar,284,122,162,25,3050,Household,Soap,West,Spring
+2024-02-04 00:00:00.000,101,Rice 5kg Bag,380,216,164,500,108000,Food,Rice,South,Winter
+2024-02-04 00:00:00.000,102,Milk 1L,191,86,105,50,4300,Beverages,Milk,North,Autumn
+2024-02-04 00:00:00.000,103,Bread Loaf,195,13,182,40,520,Food,Bakery,Central,Summer
+2024-02-04 00:00:00.000,104,Eggs (12 pack),229,108,121,60,6480,Food,Eggs,North,Spring
+2024-02-04 00:00:00.000,105,Soap Bar,195,189,6,25,4725,Household,Soap,Central,Spring
+2024-02-05 00:00:00.000,101,Rice 5kg Bag,141,43,98,500,21500,Food,Rice,West,Winter
+2024-02-05 00:00:00.000,102,Milk 1L,194,51,143,50,2550,Beverages,Milk,Central,Winter
+2024-02-05 00:00:00.000,103,Bread Loaf,176,91,85,40,3640,Food,Bakery,North,Winter
+2024-02-05 00:00:00.000,104,Eggs (12 pack),456,216,240,60,12960,Food,Eggs,West,Autumn
+2024-02-05 00:00:00.000,105,Soap Bar,128,127,1,25,3175,Household,Soap,West,Autumn
+2024-02-06 00:00:00.000,101,Rice 5kg Bag,455,444,11,500,222000,Food,Rice,East,Winter
+2024-02-06 00:00:00.000,102,Milk 1L,402,329,73,50,16450,Beverages,Milk,West,Summer
+2024-02-06 00:00:00.000,103,Bread Loaf,120,50,70,40,2000,Food,Bakery,South,Summer
+2024-02-06 00:00:00.000,104,Eggs (12 pack),220,194,26,60,11640,Food,Eggs,West,Winter
+2024-02-06 00:00:00.000,105,Soap Bar,239,11,228,25,275,Household,Soap,Central,Autumn
+2024-02-07 00:00:00.000,101,Rice 5kg Bag,391,377,14,500,188500,Food,Rice,Central,Winter
+2024-02-07 00:00:00.000,102,Milk 1L,441,352,89,50,17600,Beverages,Milk,South,Winter
+2024-02-07 00:00:00.000,103,Bread Loaf,214,131,83,40,5240,Food,Bakery,West,Spring
+2024-02-07 00:00:00.000,104,Eggs (12 pack),409,199,210,60,11940,Food,Eggs,North,Summer
+2024-02-07 00:00:00.000,105,Soap Bar,348,124,224,25,3100,Household,Soap,North,Summer
+2024-02-08 00:00:00.000,101,Rice 5kg Bag,226,19,207,500,9500,Food,Rice,Central,Winter
+2024-02-08 00:00:00.000,102,Milk 1L,129,115,14,50,5750,Beverages,Milk,Central,Spring
+2024-02-08 00:00:00.000,103,Bread Loaf,455,304,151,40,12160,Food,Bakery,South,Spring
+2024-02-08 00:00:00.000,104,Eggs (12 pack),108,97,11,60,5820,Food,Eggs,Central,Summer
+2024-02-08 00:00:00.000,105,Soap Bar,479,349,130,25,8725,Household,Soap,North,Winter
+2024-02-09 00:00:00.000,101,Rice 5kg Bag,297,191,106,500,95500,Food,Rice,West,Winter
+2024-02-09 00:00:00.000,102,Milk 1L,451,283,168,50,14150,Beverages,Milk,North,Summer
+2024-02-09 00:00:00.000,103,Bread Loaf,499,312,187,40,12480,Food,Bakery,South,Autumn
+2024-02-09 00:00:00.000,104,Eggs (12 pack),423,371,52,60,22260,Food,Eggs,West,Autumn
+2024-02-09 00:00:00.000,105,Soap Bar,188,57,131,25,1425,Household,Soap,Central,Winter
+2024-02-10 00:00:00.000,101,Rice 5kg Bag,315,39,276,500,19500,Food,Rice,East,Summer
+2024-02-10 00:00:00.000,102,Milk 1L,351,151,200,50,7550,Beverages,Milk,North,Spring
+2024-02-10 00:00:00.000,103,Bread Loaf,193,178,15,40,7120,Food,Bakery,North,Autumn
+2024-02-10 00:00:00.000,104,Eggs (12 pack),383,172,211,60,10320,Food,Eggs,South,Autumn
+2024-02-10 00:00:00.000,105,Soap Bar,414,19,395,25,475,Household,Soap,Central,Summer
+2024-02-11 00:00:00.000,101,Rice 5kg Bag,191,4,187,500,2000,Food,Rice,East,Summer
+2024-02-11 00:00:00.000,102,Milk 1L,476,250,226,50,12500,Beverages,Milk,South,Autumn
+2024-02-11 00:00:00.000,103,Bread Loaf,122,96,26,40,3840,Food,Bakery,Central,Winter
+2024-02-11 00:00:00.000,104,Eggs (12 pack),396,47,349,60,2820,Food,Eggs,Central,Autumn
+2024-02-11 00:00:00.000,105,Soap Bar,342,75,267,25,1875,Household,Soap,South,Spring
+2024-02-12 00:00:00.000,101,Rice 5kg Bag,173,117,56,500,58500,Food,Rice,Central,Spring
+2024-02-12 00:00:00.000,102,Milk 1L,289,266,23,50,13300,Beverages,Milk,East,Autumn
+2024-02-12 00:00:00.000,103,Bread Loaf,210,119,91,40,4760,Food,Bakery,West,Autumn
+2024-02-12 00:00:00.000,104,Eggs (12 pack),440,155,285,60,9300,Food,Eggs,South,Autumn
+2024-02-12 00:00:00.000,105,Soap Bar,277,52,225,25,1300,Household,Soap,North,Summer
+2024-02-13 00:00:00.000,101,Rice 5kg Bag,352,63,289,500,31500,Food,Rice,North,Winter
+2024-02-13 00:00:00.000,102,Milk 1L,224,104,120,50,5200,Beverages,Milk,East,Autumn
+2024-02-13 00:00:00.000,103,Bread Loaf,155,148,7,40,5920,Food,Bakery,West,Summer
+2024-02-13 00:00:00.000,104,Eggs (12 pack),151,44,107,60,2640,Food,Eggs,Central,Spring
+2024-02-13 00:00:00.000,105,Soap Bar,225,211,14,25,5275,Household,Soap,East,Spring
+2024-02-14 00:00:00.000,101,Rice 5kg Bag,354,205,149,500,102500,Food,Rice,West,Winter
+2024-02-14 00:00:00.000,102,Milk 1L,289,45,244,50,2250,Beverages,Milk,North,Summer
+2024-02-14 00:00:00.000,103,Bread Loaf,383,226,157,40,9040,Food,Bakery,North,Spring
+2024-02-14 00:00:00.000,104,Eggs (12 pack),104,39,65,60,2340,Food,Eggs,North,Autumn
+2024-02-14 00:00:00.000,105,Soap Bar,208,169,39,25,4225,Household,Soap,North,Autumn
+2024-02-15 00:00:00.000,101,Rice 5kg Bag,244,60,184,500,30000,Food,Rice,East,Winter
+2024-02-15 00:00:00.000,102,Milk 1L,390,46,344,50,2300,Beverages,Milk,Central,Summer
+2024-02-15 00:00:00.000,103,Bread Loaf,308,99,209,40,3960,Food,Bakery,West,Autumn
+2024-02-15 00:00:00.000,104,Eggs (12 pack),297,138,159,60,8280,Food,Eggs,North,Spring
+2024-02-15 00:00:00.000,105,Soap Bar,332,223,109,25,5575,Household,Soap,Central,Winter
+2024-02-16 00:00:00.000,101,Rice 5kg Bag,433,0,433,500,0,Food,Rice,West,Summer
+2024-02-16 00:00:00.000,102,Milk 1L,422,36,386,50,1800,Beverages,Milk,East,Autumn
+2024-02-16 00:00:00.000,103,Bread Loaf,337,298,39,40,11920,Food,Bakery,South,Summer
+2024-02-16 00:00:00.000,104,Eggs (12 pack),412,390,22,60,23400,Food,Eggs,East,Winter
+2024-02-16 00:00:00.000,105,Soap Bar,368,35,333,25,875,Household,Soap,Central,Winter
+2024-02-17 00:00:00.000,101,Rice 5kg Bag,197,118,79,500,59000,Food,Rice,Central,Spring
+2024-02-17 00:00:00.000,102,Milk 1L,331,53,278,50,2650,Beverages,Milk,Central,Winter
+2024-02-17 00:00:00.000,103,Bread Loaf,435,93,342,40,3720,Food,Bakery,North,Summer
+2024-02-17 00:00:00.000,104,Eggs (12 pack),192,38,154,60,2280,Food,Eggs,South,Winter
+2024-02-17 00:00:00.000,105,Soap Bar,203,110,93,25,2750,Household,Soap,West,Summer
+2024-02-18 00:00:00.000,101,Rice 5kg Bag,482,353,129,500,176500,Food,Rice,West,Autumn
+2024-02-18 00:00:00.000,102,Milk 1L,472,329,143,50,16450,Beverages,Milk,North,Winter
+2024-02-18 00:00:00.000,103,Bread Loaf,189,29,160,40,1160,Food,Bakery,North,Winter
+2024-02-18 00:00:00.000,104,Eggs (12 pack),194,104,90,60,6240,Food,Eggs,West,Autumn
+2024-02-18 00:00:00.000,105,Soap Bar,320,68,252,25,1700,Household,Soap,South,Spring
+2024-02-19 00:00:00.000,101,Rice 5kg Bag,451,435,16,500,217500,Food,Rice,East,Spring
+2024-02-19 00:00:00.000,102,Milk 1L,400,180,220,50,9000,Beverages,Milk,West,Autumn
+2024-02-19 00:00:00.000,103,Bread Loaf,266,113,153,40,4520,Food,Bakery,South,Winter
+2024-02-19 00:00:00.000,104,Eggs (12 pack),340,127,213,60,7620,Food,Eggs,West,Autumn
+2024-02-19 00:00:00.000,105,Soap Bar,395,17,378,25,425,Household,Soap,South,Winter
+2024-02-20 00:00:00.000,101,Rice 5kg Bag,158,145,13,500,72500,Food,Rice,South,Spring
+2024-02-20 00:00:00.000,102,Milk 1L,409,10,399,50,500,Beverages,Milk,Central,Autumn
+2024-02-20 00:00:00.000,103,Bread Loaf,313,223,90,40,8920,Food,Bakery,West,Autumn
+2024-02-20 00:00:00.000,104,Eggs (12 pack),263,155,108,60,9300,Food,Eggs,North,Autumn
+2024-02-20 00:00:00.000,105,Soap Bar,174,121,53,25,3025,Household,Soap,South,Summer
+2024-02-21 00:00:00.000,101,Rice 5kg Bag,340,35,305,500,17500,Food,Rice,South,Autumn
+2024-02-21 00:00:00.000,102,Milk 1L,426,421,5,50,21050,Beverages,Milk,Central,Winter
+2024-02-21 00:00:00.000,103,Bread Loaf,241,25,216,40,1000,Food,Bakery,South,Winter
+2024-02-21 00:00:00.000,104,Eggs (12 pack),235,21,214,60,1260,Food,Eggs,North,Spring
+2024-02-21 00:00:00.000,105,Soap Bar,223,153,70,25,3825,Household,Soap,West,Spring
+2024-02-22 00:00:00.000,101,Rice 5kg Bag,230,57,173,500,28500,Food,Rice,South,Summer
+2024-02-22 00:00:00.000,102,Milk 1L,299,139,160,50,6950,Beverages,Milk,North,Spring
+2024-02-22 00:00:00.000,103,Bread Loaf,494,161,333,40,6440,Food,Bakery,South,Winter
+2024-02-22 00:00:00.000,104,Eggs (12 pack),308,220,88,60,13200,Food,Eggs,North,Spring
+2024-02-22 00:00:00.000,105,Soap Bar,117,66,51,25,1650,Household,Soap,Central,Summer
+2024-02-23 00:00:00.000,101,Rice 5kg Bag,458,229,229,500,114500,Food,Rice,West,Winter
+2024-02-23 00:00:00.000,102,Milk 1L,441,146,295,50,7300,Beverages,Milk,West,Autumn
+2024-02-23 00:00:00.000,103,Bread Loaf,459,248,211,40,9920,Food,Bakery,North,Autumn
+2024-02-23 00:00:00.000,104,Eggs (12 pack),142,100,42,60,6000,Food,Eggs,North,Autumn
+2024-02-23 00:00:00.000,105,Soap Bar,267,249,18,25,6225,Household,Soap,North,Spring
+2024-02-24 00:00:00.000,101,Rice 5kg Bag,221,179,42,500,89500,Food,Rice,North,Autumn
+2024-02-24 00:00:00.000,102,Milk 1L,229,77,152,50,3850,Beverages,Milk,South,Spring
+2024-02-24 00:00:00.000,103,Bread Loaf,292,81,211,40,3240,Food,Bakery,West,Spring
+2024-02-24 00:00:00.000,104,Eggs (12 pack),272,133,139,60,7980,Food,Eggs,East,Summer
+2024-02-24 00:00:00.000,105,Soap Bar,461,414,47,25,10350,Household,Soap,Central,Winter
+2024-02-25 00:00:00.000,101,Rice 5kg Bag,221,168,53,500,84000,Food,Rice,North,Spring
+2024-02-25 00:00:00.000,102,Milk 1L,372,68,304,50,3400,Beverages,Milk,Central,Spring
+2024-02-25 00:00:00.000,103,Bread Loaf,460,156,304,40,6240,Food,Bakery,North,Summer
+2024-02-25 00:00:00.000,104,Eggs (12 pack),362,192,170,60,11520,Food,Eggs,West,Spring
+2024-02-25 00:00:00.000,105,Soap Bar,306,16,290,25,400,Household,Soap,Central,Summer
+2024-02-26 00:00:00.000,101,Rice 5kg Bag,498,408,90,500,204000,Food,Rice,West,Winter
+2024-02-26 00:00:00.000,102,Milk 1L,453,336,117,50,16800,Beverages,Milk,Central,Autumn
+2024-02-26 00:00:00.000,103,Bread Loaf,317,6,311,40,240,Food,Bakery,Central,Spring
+2024-02-26 00:00:00.000,104,Eggs (12 pack),366,88,278,60,5280,Food,Eggs,Central,Winter
+2024-02-26 00:00:00.000,105,Soap Bar,157,101,56,25,2525,Household,Soap,South,Winter
+2024-02-27 00:00:00.000,101,Rice 5kg Bag,497,397,100,500,198500,Food,Rice,North,Summer
+2024-02-27 00:00:00.000,102,Milk 1L,214,36,178,50,1800,Beverages,Milk,South,Summer
+2024-02-27 00:00:00.000,103,Bread Loaf,294,184,110,40,7360,Food,Bakery,South,Autumn
+2024-02-27 00:00:00.000,104,Eggs (12 pack),382,63,319,60,3780,Food,Eggs,Central,Spring
+2024-02-27 00:00:00.000,105,Soap Bar,256,171,85,25,4275,Household,Soap,South,Summer
+2024-02-28 00:00:00.000,101,Rice 5kg Bag,413,186,227,500,93000,Food,Rice,North,Spring
+2024-02-28 00:00:00.000,102,Milk 1L,429,73,356,50,3650,Beverages,Milk,South,Spring
+2024-02-28 00:00:00.000,103,Bread Loaf,375,95,280,40,3800,Food,Bakery,West,Summer
+2024-02-28 00:00:00.000,104,Eggs (12 pack),499,189,310,60,11340,Food,Eggs,West,Winter
+2024-02-28 00:00:00.000,105,Soap Bar,208,4,204,25,100,Household,Soap,East,Winter
+2024-02-29 00:00:00.000,101,Rice 5kg Bag,465,207,258,500,103500,Food,Rice,North,Autumn
+2024-02-29 00:00:00.000,102,Milk 1L,396,303,93,50,15150,Beverages,Milk,South,Winter
+2024-02-29 00:00:00.000,103,Bread Loaf,349,270,79,40,10800,Food,Bakery,West,Autumn
+2024-02-29 00:00:00.000,104,Eggs (12 pack),479,344,135,60,20640,Food,Eggs,East,Summer
+2024-02-29 00:00:00.000,105,Soap Bar,455,80,375,25,2000,Household,Soap,East,Spring
+2024-03-01 00:00:00.000,101,Rice 5kg Bag,466,75,391,500,37500,Food,Rice,West,Winter
+2024-03-01 00:00:00.000,102,Milk 1L,130,49,81,50,2450,Beverages,Milk,East,Summer
+2024-03-01 00:00:00.000,103,Bread Loaf,104,98,6,40,3920,Food,Bakery,East,Summer
+2024-03-01 00:00:00.000,104,Eggs (12 pack),494,490,4,60,29400,Food,Eggs,North,Winter
+2024-03-01 00:00:00.000,105,Soap Bar,236,54,182,25,1350,Household,Soap,East,Winter
+2024-03-02 00:00:00.000,101,Rice 5kg Bag,246,139,107,500,69500,Food,Rice,North,Autumn
+2024-03-02 00:00:00.000,102,Milk 1L,307,14,293,50,700,Beverages,Milk,Central,Autumn
+2024-03-02 00:00:00.000,103,Bread Loaf,190,168,22,40,6720,Food,Bakery,Central,Autumn
+2024-03-02 00:00:00.000,104,Eggs (12 pack),386,309,77,60,18540,Food,Eggs,West,Winter
+2024-03-02 00:00:00.000,105,Soap Bar,317,98,219,25,2450,Household,Soap,West,Winter
+2024-03-03 00:00:00.000,101,Rice 5kg Bag,182,55,127,500,27500,Food,Rice,East,Autumn
+2024-03-03 00:00:00.000,102,Milk 1L,457,181,276,50,9050,Beverages,Milk,West,Spring
+2024-03-03 00:00:00.000,103,Bread Loaf,213,198,15,40,7920,Food,Bakery,East,Summer
+2024-03-03 00:00:00.000,104,Eggs (12 pack),249,101,148,60,6060,Food,Eggs,West,Autumn
+2024-03-03 00:00:00.000,105,Soap Bar,342,38,304,25,950,Household,Soap,Central,Summer
+2024-03-04 00:00:00.000,101,Rice 5kg Bag,157,17,140,500,8500,Food,Rice,South,Winter
+2024-03-04 00:00:00.000,102,Milk 1L,393,261,132,50,13050,Beverages,Milk,Central,Summer
+2024-03-04 00:00:00.000,103,Bread Loaf,185,58,127,40,2320,Food,Bakery,North,Winter
+2024-03-04 00:00:00.000,104,Eggs (12 pack),431,238,193,60,14280,Food,Eggs,Central,Summer
+2024-03-04 00:00:00.000,105,Soap Bar,207,28,179,25,700,Household,Soap,East,Autumn
+2024-03-05 00:00:00.000,101,Rice 5kg Bag,106,3,103,500,1500,Food,Rice,Central,Autumn
+2024-03-05 00:00:00.000,102,Milk 1L,271,20,251,50,1000,Beverages,Milk,North,Autumn
+2024-03-05 00:00:00.000,103,Bread Loaf,178,3,175,40,120,Food,Bakery,West,Summer
+2024-03-05 00:00:00.000,104,Eggs (12 pack),123,24,99,60,1440,Food,Eggs,North,Autumn
+2024-03-05 00:00:00.000,105,Soap Bar,291,247,44,25,6175,Household,Soap,South,Summer
+2024-03-06 00:00:00.000,101,Rice 5kg Bag,395,32,363,500,16000,Food,Rice,North,Winter
+2024-03-06 00:00:00.000,102,Milk 1L,384,16,368,50,800,Beverages,Milk,Central,Spring
+2024-03-06 00:00:00.000,103,Bread Loaf,495,112,383,40,4480,Food,Bakery,South,Winter
+2024-03-06 00:00:00.000,104,Eggs (12 pack),149,22,127,60,1320,Food,Eggs,Central,Spring
+2024-03-06 00:00:00.000,105,Soap Bar,303,247,56,25,6175,Household,Soap,Central,Spring
+2024-03-07 00:00:00.000,101,Rice 5kg Bag,359,247,112,500,123500,Food,Rice,North,Winter
+2024-03-07 00:00:00.000,102,Milk 1L,457,293,164,50,14650,Beverages,Milk,North,Autumn
+2024-03-07 00:00:00.000,103,Bread Loaf,469,41,428,40,1640,Food,Bakery,West,Spring
+2024-03-07 00:00:00.000,104,Eggs (12 pack),199,71,128,60,4260,Food,Eggs,West,Summer
+2024-03-07 00:00:00.000,105,Soap Bar,422,267,155,25,6675,Household,Soap,South,Spring
+2024-03-08 00:00:00.000,101,Rice 5kg Bag,445,158,287,500,79000,Food,Rice,North,Spring
+2024-03-08 00:00:00.000,102,Milk 1L,280,236,44,50,11800,Beverages,Milk,Central,Spring
+2024-03-08 00:00:00.000,103,Bread Loaf,141,139,2,40,5560,Food,Bakery,East,Winter
+2024-03-08 00:00:00.000,104,Eggs (12 pack),269,257,12,60,15420,Food,Eggs,North,Winter
+2024-03-08 00:00:00.000,105,Soap Bar,222,61,161,25,1525,Household,Soap,North,Spring
+2024-03-09 00:00:00.000,101,Rice 5kg Bag,488,270,218,500,135000,Food,Rice,East,Spring
+2024-03-09 00:00:00.000,102,Milk 1L,497,462,35,50,23100,Beverages,Milk,South,Spring
+2024-03-09 00:00:00.000,103,Bread Loaf,381,98,283,40,3920,Food,Bakery,South,Autumn
+2024-03-09 00:00:00.000,104,Eggs (12 pack),385,0,385,60,0,Food,Eggs,East,Spring
+2024-03-09 00:00:00.000,105,Soap Bar,218,89,129,25,2225,Household,Soap,South,Autumn
+2024-03-10 00:00:00.000,101,Rice 5kg Bag,395,386,9,500,193000,Food,Rice,East,Autumn
+2024-03-10 00:00:00.000,102,Milk 1L,186,45,141,50,2250,Beverages,Milk,Central,Winter
+2024-03-10 00:00:00.000,103,Bread Loaf,145,113,32,40,4520,Food,Bakery,East,Winter
+2024-03-10 00:00:00.000,104,Eggs (12 pack),130,46,84,60,2760,Food,Eggs,West,Spring
+2024-03-10 00:00:00.000,105,Soap Bar,324,248,76,25,6200,Household,Soap,South,Autumn
+2024-03-11 00:00:00.000,101,Rice 5kg Bag,443,261,182,500,130500,Food,Rice,West,Spring
+2024-03-11 00:00:00.000,102,Milk 1L,375,222,153,50,11100,Beverages,Milk,Central,Spring
+2024-03-11 00:00:00.000,103,Bread Loaf,298,286,12,40,11440,Food,Bakery,West,Summer
+2024-03-11 00:00:00.000,104,Eggs (12 pack),456,351,105,60,21060,Food,Eggs,South,Winter
+2024-03-11 00:00:00.000,105,Soap Bar,403,363,40,25,9075,Household,Soap,Central,Winter
+2024-03-12 00:00:00.000,101,Rice 5kg Bag,239,46,193,500,23000,Food,Rice,West,Summer
+2024-03-12 00:00:00.000,102,Milk 1L,159,54,105,50,2700,Beverages,Milk,South,Summer
+2024-03-12 00:00:00.000,103,Bread Loaf,450,421,29,40,16840,Food,Bakery,West,Winter
+2024-03-12 00:00:00.000,104,Eggs (12 pack),464,93,371,60,5580,Food,Eggs,West,Autumn
+2024-03-12 00:00:00.000,105,Soap Bar,307,255,52,25,6375,Household,Soap,North,Autumn
+2024-03-13 00:00:00.000,101,Rice 5kg Bag,493,68,425,500,34000,Food,Rice,North,Winter
+2024-03-13 00:00:00.000,102,Milk 1L,249,135,114,50,6750,Beverages,Milk,West,Spring
+2024-03-13 00:00:00.000,103,Bread Loaf,353,252,101,40,10080,Food,Bakery,North,Winter
+2024-03-13 00:00:00.000,104,Eggs (12 pack),369,109,260,60,6540,Food,Eggs,West,Winter
+2024-03-13 00:00:00.000,105,Soap Bar,471,265,206,25,6625,Household,Soap,Central,Spring
+2024-03-14 00:00:00.000,101,Rice 5kg Bag,344,226,118,500,113000,Food,Rice,West,Autumn
+2024-03-14 00:00:00.000,102,Milk 1L,182,35,147,50,1750,Beverages,Milk,South,Spring
+2024-03-14 00:00:00.000,103,Bread Loaf,118,16,102,40,640,Food,Bakery,South,Winter
+2024-03-14 00:00:00.000,104,Eggs (12 pack),144,40,104,60,2400,Food,Eggs,West,Summer
+2024-03-14 00:00:00.000,105,Soap Bar,475,68,407,25,1700,Household,Soap,South,Winter
+2024-03-15 00:00:00.000,101,Rice 5kg Bag,267,128,139,500,64000,Food,Rice,South,Autumn
+2024-03-15 00:00:00.000,102,Milk 1L,487,121,366,50,6050,Beverages,Milk,West,Summer
+2024-03-15 00:00:00.000,103,Bread Loaf,114,79,35,40,3160,Food,Bakery,South,Spring
+2024-03-15 00:00:00.000,104,Eggs (12 pack),345,26,319,60,1560,Food,Eggs,South,Autumn
+2024-03-15 00:00:00.000,105,Soap Bar,212,49,163,25,1225,Household,Soap,West,Winter
+2024-03-16 00:00:00.000,101,Rice 5kg Bag,286,241,45,500,120500,Food,Rice,West,Winter
+2024-03-16 00:00:00.000,102,Milk 1L,378,71,307,50,3550,Beverages,Milk,East,Autumn
+2024-03-16 00:00:00.000,103,Bread Loaf,248,1,247,40,40,Food,Bakery,East,Winter
+2024-03-16 00:00:00.000,104,Eggs (12 pack),124,35,89,60,2100,Food,Eggs,Central,Winter
+2024-03-16 00:00:00.000,105,Soap Bar,153,125,28,25,3125,Household,Soap,North,Winter
+2024-03-17 00:00:00.000,101,Rice 5kg Bag,375,102,273,500,51000,Food,Rice,South,Winter
+2024-03-17 00:00:00.000,102,Milk 1L,276,47,229,50,2350,Beverages,Milk,East,Spring
+2024-03-17 00:00:00.000,103,Bread Loaf,286,233,53,40,9320,Food,Bakery,Central,Spring
+2024-03-17 00:00:00.000,104,Eggs (12 pack),203,182,21,60,10920,Food,Eggs,South,Summer
+2024-03-17 00:00:00.000,105,Soap Bar,302,261,41,25,6525,Household,Soap,West,Summer
+2024-03-18 00:00:00.000,101,Rice 5kg Bag,300,264,36,500,132000,Food,Rice,West,Autumn
+2024-03-18 00:00:00.000,102,Milk 1L,482,40,442,50,2000,Beverages,Milk,Central,Winter
+2024-03-18 00:00:00.000,103,Bread Loaf,361,304,57,40,12160,Food,Bakery,South,Autumn
+2024-03-18 00:00:00.000,104,Eggs (12 pack),245,172,73,60,10320,Food,Eggs,South,Winter
+2024-03-18 00:00:00.000,105,Soap Bar,148,110,38,25,2750,Household,Soap,North,Summer
+2024-03-19 00:00:00.000,101,Rice 5kg Bag,189,152,37,500,76000,Food,Rice,West,Spring
+2024-03-19 00:00:00.000,102,Milk 1L,324,24,300,50,1200,Beverages,Milk,East,Spring
+2024-03-19 00:00:00.000,103,Bread Loaf,131,128,3,40,5120,Food,Bakery,South,Autumn
+2024-03-19 00:00:00.000,104,Eggs (12 pack),213,123,90,60,7380,Food,Eggs,South,Summer
+2024-03-19 00:00:00.000,105,Soap Bar,452,252,200,25,6300,Household,Soap,East,Summer
+2024-03-20 00:00:00.000,101,Rice 5kg Bag,411,385,26,500,192500,Food,Rice,Central,Summer
+2024-03-20 00:00:00.000,102,Milk 1L,445,388,57,50,19400,Beverages,Milk,West,Winter
+2024-03-20 00:00:00.000,103,Bread Loaf,130,52,78,40,2080,Food,Bakery,East,Autumn
+2024-03-20 00:00:00.000,104,Eggs (12 pack),236,178,58,60,10680,Food,Eggs,West,Winter
+2024-03-20 00:00:00.000,105,Soap Bar,365,160,205,25,4000,Household,Soap,South,Summer
+2024-03-21 00:00:00.000,101,Rice 5kg Bag,425,423,2,500,211500,Food,Rice,North,Autumn
+2024-03-21 00:00:00.000,102,Milk 1L,109,77,32,50,3850,Beverages,Milk,West,Autumn
+2024-03-21 00:00:00.000,103,Bread Loaf,312,115,197,40,4600,Food,Bakery,South,Autumn
+2024-03-21 00:00:00.000,104,Eggs (12 pack),129,62,67,60,3720,Food,Eggs,East,Spring
+2024-03-21 00:00:00.000,105,Soap Bar,180,148,32,25,3700,Household,Soap,West,Summer
+2024-03-22 00:00:00.000,101,Rice 5kg Bag,404,277,127,500,138500,Food,Rice,Central,Autumn
+2024-03-22 00:00:00.000,102,Milk 1L,479,18,461,50,900,Beverages,Milk,South,Spring
+2024-03-22 00:00:00.000,103,Bread Loaf,410,183,227,40,7320,Food,Bakery,North,Winter
+2024-03-22 00:00:00.000,104,Eggs (12 pack),464,227,237,60,13620,Food,Eggs,West,Winter
+2024-03-22 00:00:00.000,105,Soap Bar,189,80,109,25,2000,Household,Soap,East,Spring
+2024-03-23 00:00:00.000,101,Rice 5kg Bag,447,315,132,500,157500,Food,Rice,East,Winter
+2024-03-23 00:00:00.000,102,Milk 1L,172,111,61,50,5550,Beverages,Milk,East,Winter
+2024-03-23 00:00:00.000,103,Bread Loaf,302,138,164,40,5520,Food,Bakery,North,Winter
+2024-03-23 00:00:00.000,104,Eggs (12 pack),150,72,78,60,4320,Food,Eggs,Central,Winter
+2024-03-23 00:00:00.000,105,Soap Bar,301,28,273,25,700,Household,Soap,South,Summer
+2024-03-24 00:00:00.000,101,Rice 5kg Bag,472,324,148,500,162000,Food,Rice,North,Winter
+2024-03-24 00:00:00.000,102,Milk 1L,260,103,157,50,5150,Beverages,Milk,West,Winter
+2024-03-24 00:00:00.000,103,Bread Loaf,293,99,194,40,3960,Food,Bakery,North,Winter
+2024-03-24 00:00:00.000,104,Eggs (12 pack),394,144,250,60,8640,Food,Eggs,South,Autumn
+2024-03-24 00:00:00.000,105,Soap Bar,398,156,242,25,3900,Household,Soap,Central,Spring
+2024-03-25 00:00:00.000,101,Rice 5kg Bag,134,111,23,500,55500,Food,Rice,North,Autumn
+2024-03-25 00:00:00.000,102,Milk 1L,105,100,5,50,5000,Beverages,Milk,South,Spring
+2024-03-25 00:00:00.000,103,Bread Loaf,188,123,65,40,4920,Food,Bakery,South,Autumn
+2024-03-25 00:00:00.000,104,Eggs (12 pack),212,7,205,60,420,Food,Eggs,Central,Summer
+2024-03-25 00:00:00.000,105,Soap Bar,278,200,78,25,5000,Household,Soap,East,Summer
+2024-03-26 00:00:00.000,101,Rice 5kg Bag,284,258,26,500,129000,Food,Rice,South,Spring
+2024-03-26 00:00:00.000,102,Milk 1L,192,155,37,50,7750,Beverages,Milk,North,Autumn
+2024-03-26 00:00:00.000,103,Bread Loaf,116,42,74,40,1680,Food,Bakery,West,Spring
+2024-03-26 00:00:00.000,104,Eggs (12 pack),105,84,21,60,5040,Food,Eggs,North,Winter
+2024-03-26 00:00:00.000,105,Soap Bar,256,135,121,25,3375,Household,Soap,South,Summer
+2024-03-27 00:00:00.000,101,Rice 5kg Bag,434,173,261,500,86500,Food,Rice,Central,Summer
+2024-03-27 00:00:00.000,102,Milk 1L,121,39,82,50,1950,Beverages,Milk,North,Spring
+2024-03-27 00:00:00.000,103,Bread Loaf,417,38,379,40,1520,Food,Bakery,North,Summer
+2024-03-27 00:00:00.000,104,Eggs (12 pack),230,29,201,60,1740,Food,Eggs,North,Summer
+2024-03-27 00:00:00.000,105,Soap Bar,211,155,56,25,3875,Household,Soap,South,Summer
+2024-03-28 00:00:00.000,101,Rice 5kg Bag,450,234,216,500,117000,Food,Rice,South,Autumn
+2024-03-28 00:00:00.000,102,Milk 1L,170,66,104,50,3300,Beverages,Milk,East,Autumn
+2024-03-28 00:00:00.000,103,Bread Loaf,461,310,151,40,12400,Food,Bakery,West,Summer
+2024-03-28 00:00:00.000,104,Eggs (12 pack),207,102,105,60,6120,Food,Eggs,West,Summer
+2024-03-28 00:00:00.000,105,Soap Bar,344,40,304,25,1000,Household,Soap,South,Summer
+2024-03-29 00:00:00.000,101,Rice 5kg Bag,135,82,53,500,41000,Food,Rice,North,Summer
+2024-03-29 00:00:00.000,102,Milk 1L,448,308,140,50,15400,Beverages,Milk,North,Summer
+2024-03-29 00:00:00.000,103,Bread Loaf,229,10,219,40,400,Food,Bakery,South,Winter
+2024-03-29 00:00:00.000,104,Eggs (12 pack),497,461,36,60,27660,Food,Eggs,South,Autumn
+2024-03-29 00:00:00.000,105,Soap Bar,460,48,412,25,1200,Household,Soap,East,Winter
+2024-03-30 00:00:00.000,101,Rice 5kg Bag,448,233,215,500,116500,Food,Rice,Central,Spring
+2024-03-30 00:00:00.000,102,Milk 1L,211,51,160,50,2550,Beverages,Milk,South,Autumn
+2024-03-30 00:00:00.000,103,Bread Loaf,355,78,277,40,3120,Food,Bakery,West,Winter
+2024-03-30 00:00:00.000,104,Eggs (12 pack),309,6,303,60,360,Food,Eggs,Central,Summer
+2024-03-30 00:00:00.000,105,Soap Bar,465,126,339,25,3150,Household,Soap,North,Summer
+2024-03-31 00:00:00.000,101,Rice 5kg Bag,339,142,197,500,71000,Food,Rice,East,Winter
+2024-03-31 00:00:00.000,102,Milk 1L,394,196,198,50,9800,Beverages,Milk,West,Summer
+2024-03-31 00:00:00.000,103,Bread Loaf,144,117,27,40,4680,Food,Bakery,South,Autumn
+2024-03-31 00:00:00.000,104,Eggs (12 pack),102,28,74,60,1680,Food,Eggs,East,Winter
+2024-03-31 00:00:00.000,105,Soap Bar,110,87,23,25,2175,Household,Soap,North,Winter
+2024-04-01 00:00:00.000,101,Rice 5kg Bag,155,33,122,500,16500,Food,Rice,West,Spring
+2024-04-01 00:00:00.000,102,Milk 1L,224,95,129,50,4750,Beverages,Milk,East,Summer
+2024-04-01 00:00:00.000,103,Bread Loaf,304,48,256,40,1920,Food,Bakery,Central,Winter
+2024-04-01 00:00:00.000,104,Eggs (12 pack),312,172,140,60,10320,Food,Eggs,West,Summer
+2024-04-01 00:00:00.000,105,Soap Bar,464,109,355,25,2725,Household,Soap,North,Spring
+2024-04-02 00:00:00.000,101,Rice 5kg Bag,245,77,168,500,38500,Food,Rice,Central,Summer
+2024-04-02 00:00:00.000,102,Milk 1L,320,204,116,50,10200,Beverages,Milk,Central,Summer
+2024-04-02 00:00:00.000,103,Bread Loaf,496,192,304,40,7680,Food,Bakery,West,Summer
+2024-04-02 00:00:00.000,104,Eggs (12 pack),280,260,20,60,15600,Food,Eggs,North,Winter
+2024-04-02 00:00:00.000,105,Soap Bar,367,104,263,25,2600,Household,Soap,East,Summer
+2024-04-03 00:00:00.000,101,Rice 5kg Bag,293,164,129,500,82000,Food,Rice,South,Autumn
+2024-04-03 00:00:00.000,102,Milk 1L,157,69,88,50,3450,Beverages,Milk,South,Summer
+2024-04-03 00:00:00.000,103,Bread Loaf,451,426,25,40,17040,Food,Bakery,North,Spring
+2024-04-03 00:00:00.000,104,Eggs (12 pack),244,47,197,60,2820,Food,Eggs,West,Autumn
+2024-04-03 00:00:00.000,105,Soap Bar,284,2,282,25,50,Household,Soap,West,Autumn
+2024-04-04 00:00:00.000,101,Rice 5kg Bag,150,84,66,500,42000,Food,Rice,East,Summer
+2024-04-04 00:00:00.000,102,Milk 1L,336,144,192,50,7200,Beverages,Milk,East,Summer
+2024-04-04 00:00:00.000,103,Bread Loaf,110,98,12,40,3920,Food,Bakery,South,Spring
+2024-04-04 00:00:00.000,104,Eggs (12 pack),440,127,313,60,7620,Food,Eggs,East,Spring
+2024-04-04 00:00:00.000,105,Soap Bar,354,44,310,25,1100,Household,Soap,North,Winter
+2024-04-05 00:00:00.000,101,Rice 5kg Bag,454,283,171,500,141500,Food,Rice,Central,Autumn
+2024-04-05 00:00:00.000,102,Milk 1L,150,148,2,50,7400,Beverages,Milk,Central,Summer
+2024-04-05 00:00:00.000,103,Bread Loaf,310,254,56,40,10160,Food,Bakery,West,Spring
+2024-04-05 00:00:00.000,104,Eggs (12 pack),186,37,149,60,2220,Food,Eggs,North,Autumn
+2024-04-05 00:00:00.000,105,Soap Bar,303,17,286,25,425,Household,Soap,West,Spring
+2024-04-06 00:00:00.000,101,Rice 5kg Bag,363,40,323,500,20000,Food,Rice,East,Autumn
+2024-04-06 00:00:00.000,102,Milk 1L,134,131,3,50,6550,Beverages,Milk,North,Winter
+2024-04-06 00:00:00.000,103,Bread Loaf,197,114,83,40,4560,Food,Bakery,West,Winter
+2024-04-06 00:00:00.000,104,Eggs (12 pack),161,158,3,60,9480,Food,Eggs,East,Winter
+2024-04-06 00:00:00.000,105,Soap Bar,172,151,21,25,3775,Household,Soap,South,Autumn
+2024-04-07 00:00:00.000,101,Rice 5kg Bag,337,205,132,500,102500,Food,Rice,South,Summer
+2024-04-07 00:00:00.000,102,Milk 1L,130,118,12,50,5900,Beverages,Milk,Central,Autumn
+2024-04-07 00:00:00.000,103,Bread Loaf,284,240,44,40,9600,Food,Bakery,East,Summer
+2024-04-07 00:00:00.000,104,Eggs (12 pack),320,168,152,60,10080,Food,Eggs,Central,Autumn
+2024-04-07 00:00:00.000,105,Soap Bar,194,164,30,25,4100,Household,Soap,Central,Autumn
+2024-04-08 00:00:00.000,101,Rice 5kg Bag,456,347,109,500,173500,Food,Rice,South,Autumn
+2024-04-08 00:00:00.000,102,Milk 1L,306,199,107,50,9950,Beverages,Milk,Central,Spring
+2024-09-03 00:00:00.000,101,Rice 5kg Bag,499,47,452,500,23500,Food,Rice,South,Winter
+2024-09-03 00:00:00.000,102,Milk 1L,149,22,127,50,1100,Beverages,Milk,Central,Winter
+2024-09-03 00:00:00.000,103,Bread Loaf,282,98,184,40,3920,Food,Bakery,Central,Autumn
+2024-09-03 00:00:00.000,104,Eggs (12 pack),423,301,122,60,18060,Food,Eggs,South,Winter
+2024-09-03 00:00:00.000,105,Soap Bar,463,185,278,25,4625,Household,Soap,Central,Autumn
+2024-09-04 00:00:00.000,101,Rice 5kg Bag,203,120,83,500,60000,Food,Rice,South,Spring
+2024-09-04 00:00:00.000,102,Milk 1L,418,91,327,50,4550,Beverages,Milk,South,Spring
+2024-09-04 00:00:00.000,103,Bread Loaf,291,110,181,40,4400,Food,Bakery,North,Spring
+2024-09-04 00:00:00.000,104,Eggs (12 pack),488,25,463,60,1500,Food,Eggs,North,Summer
+2024-09-04 00:00:00.000,105,Soap Bar,185,13,172,25,325,Household,Soap,South,Spring
+2024-09-05 00:00:00.000,101,Rice 5kg Bag,142,132,10,500,66000,Food,Rice,West,Winter
+2024-09-05 00:00:00.000,102,Milk 1L,425,262,163,50,13100,Beverages,Milk,West,Summer
+2024-09-05 00:00:00.000,103,Bread Loaf,318,229,89,40,9160,Food,Bakery,Central,Spring
+2024-09-05 00:00:00.000,104,Eggs (12 pack),229,66,163,60,3960,Food,Eggs,West,Winter
+2024-09-05 00:00:00.000,105,Soap Bar,278,124,154,25,3100,Household,Soap,West,Spring
+2024-09-06 00:00:00.000,101,Rice 5kg Bag,134,5,129,500,2500,Food,Rice,West,Winter
+2024-09-06 00:00:00.000,102,Milk 1L,440,433,7,50,21650,Beverages,Milk,Central,Summer
+2024-09-06 00:00:00.000,103,Bread Loaf,104,61,43,40,2440,Food,Bakery,South,Autumn
+2024-09-06 00:00:00.000,104,Eggs (12 pack),238,110,128,60,6600,Food,Eggs,East,Autumn
+2024-09-06 00:00:00.000,105,Soap Bar,191,21,170,25,525,Household,Soap,Central,Spring
+2024-09-07 00:00:00.000,101,Rice 5kg Bag,106,31,75,500,15500,Food,Rice,North,Winter
+2024-09-07 00:00:00.000,102,Milk 1L,181,112,69,50,5600,Beverages,Milk,West,Autumn
+2024-09-07 00:00:00.000,103,Bread Loaf,252,164,88,40,6560,Food,Bakery,North,Winter
+2024-09-07 00:00:00.000,104,Eggs (12 pack),254,21,233,60,1260,Food,Eggs,North,Winter
+2024-09-07 00:00:00.000,105,Soap Bar,409,84,325,25,2100,Household,Soap,Central,Winter
+2024-09-08 00:00:00.000,101,Rice 5kg Bag,312,119,193,500,59500,Food,Rice,Central,Autumn
+2024-09-08 00:00:00.000,102,Milk 1L,241,65,176,50,3250,Beverages,Milk,West,Summer
+2024-09-08 00:00:00.000,103,Bread Loaf,228,135,93,40,5400,Food,Bakery,East,Autumn
+2024-09-08 00:00:00.000,104,Eggs (12 pack),440,146,294,60,8760,Food,Eggs,West,Spring
+2024-09-08 00:00:00.000,105,Soap Bar,377,102,275,25,2550,Household,Soap,South,Winter
+2024-09-09 00:00:00.000,101,Rice 5kg Bag,487,274,213,500,137000,Food,Rice,Central,Spring
+2024-09-09 00:00:00.000,102,Milk 1L,346,69,277,50,3450,Beverages,Milk,North,Summer
+2024-09-09 00:00:00.000,103,Bread Loaf,302,238,64,40,9520,Food,Bakery,South,Spring
+2024-09-09 00:00:00.000,104,Eggs (12 pack),437,434,3,60,26040,Food,Eggs,East,Autumn
+2024-09-09 00:00:00.000,105,Soap Bar,154,68,86,25,1700,Household,Soap,East,Autumn
+2024-09-10 00:00:00.000,101,Rice 5kg Bag,112,82,30,500,41000,Food,Rice,South,Winter
+2024-09-10 00:00:00.000,102,Milk 1L,457,275,182,50,13750,Beverages,Milk,Central,Autumn
+2024-09-10 00:00:00.000,103,Bread Loaf,330,309,21,40,12360,Food,Bakery,South,Autumn
+2024-09-10 00:00:00.000,104,Eggs (12 pack),291,53,238,60,3180,Food,Eggs,South,Spring
+2024-09-10 00:00:00.000,105,Soap Bar,315,53,262,25,1325,Household,Soap,Central,Winter
+2024-09-11 00:00:00.000,101,Rice 5kg Bag,452,21,431,500,10500,Food,Rice,South,Summer
+2024-09-11 00:00:00.000,102,Milk 1L,188,67,121,50,3350,Beverages,Milk,South,Spring
+2024-09-11 00:00:00.000,103,Bread Loaf,110,55,55,40,2200,Food,Bakery,East,Summer
+2024-09-11 00:00:00.000,104,Eggs (12 pack),379,168,211,60,10080,Food,Eggs,Central,Winter
+2024-09-11 00:00:00.000,105,Soap Bar,207,145,62,25,3625,Household,Soap,East,Autumn
+2024-09-12 00:00:00.000,101,Rice 5kg Bag,106,81,25,500,40500,Food,Rice,East,Spring
+2024-09-12 00:00:00.000,102,Milk 1L,434,235,199,50,11750,Beverages,Milk,North,Winter
+2024-09-12 00:00:00.000,103,Bread Loaf,128,58,70,40,2320,Food,Bakery,Central,Spring
+2024-09-12 00:00:00.000,104,Eggs (12 pack),401,358,43,60,21480,Food,Eggs,North,Autumn
+2024-09-12 00:00:00.000,105,Soap Bar,200,59,141,25,1475,Household,Soap,South,Spring
+2024-09-13 00:00:00.000,101,Rice 5kg Bag,427,37,390,500,18500,Food,Rice,South,Winter
+2024-09-13 00:00:00.000,102,Milk 1L,272,105,167,50,5250,Beverages,Milk,East,Autumn
+2024-09-13 00:00:00.000,103,Bread Loaf,217,68,149,40,2720,Food,Bakery,South,Autumn
+2024-09-13 00:00:00.000,104,Eggs (12 pack),401,316,85,60,18960,Food,Eggs,North,Winter
+2024-09-13 00:00:00.000,105,Soap Bar,331,324,7,25,8100,Household,Soap,Central,Autumn
+2024-09-14 00:00:00.000,101,Rice 5kg Bag,184,29,155,500,14500,Food,Rice,East,Summer
+2024-09-14 00:00:00.000,102,Milk 1L,148,70,78,50,3500,Beverages,Milk,North,Winter
+2024-09-14 00:00:00.000,103,Bread Loaf,339,65,274,40,2600,Food,Bakery,North,Autumn
+2024-09-14 00:00:00.000,104,Eggs (12 pack),175,90,85,60,5400,Food,Eggs,North,Winter
+2024-09-14 00:00:00.000,105,Soap Bar,364,277,87,25,6925,Household,Soap,East,Summer
+2024-09-15 00:00:00.000,101,Rice 5kg Bag,436,357,79,500,178500,Food,Rice,East,Spring
+2024-09-15 00:00:00.000,102,Milk 1L,255,102,153,50,5100,Beverages,Milk,West,Spring
+2024-09-15 00:00:00.000,103,Bread Loaf,220,145,75,40,5800,Food,Bakery,West,Summer
+2024-09-15 00:00:00.000,104,Eggs (12 pack),390,127,263,60,7620,Food,Eggs,Central,Winter
+2024-09-15 00:00:00.000,105,Soap Bar,376,180,196,25,4500,Household,Soap,East,Spring
+2024-09-16 00:00:00.000,101,Rice 5kg Bag,236,143,93,500,71500,Food,Rice,Central,Winter
+2024-09-16 00:00:00.000,102,Milk 1L,371,46,325,50,2300,Beverages,Milk,East,Summer
+2024-09-16 00:00:00.000,103,Bread Loaf,363,109,254,40,4360,Food,Bakery,South,Autumn
+2024-09-16 00:00:00.000,104,Eggs (12 pack),465,106,359,60,6360,Food,Eggs,West,Summer
+2024-09-16 00:00:00.000,105,Soap Bar,399,110,289,25,2750,Household,Soap,North,Spring
+2024-09-17 00:00:00.000,101,Rice 5kg Bag,141,56,85,500,28000,Food,Rice,West,Spring
+2024-09-17 00:00:00.000,102,Milk 1L,296,285,11,50,14250,Beverages,Milk,West,Autumn
+2024-09-17 00:00:00.000,103,Bread Loaf,475,25,450,40,1000,Food,Bakery,South,Autumn
+2024-09-17 00:00:00.000,104,Eggs (12 pack),263,168,95,60,10080,Food,Eggs,South,Spring
+2024-09-17 00:00:00.000,105,Soap Bar,236,80,156,25,2000,Household,Soap,North,Spring
+2024-09-18 00:00:00.000,101,Rice 5kg Bag,364,268,96,500,134000,Food,Rice,East,Summer
+2024-09-18 00:00:00.000,102,Milk 1L,274,159,115,50,7950,Beverages,Milk,West,Spring
+2024-09-18 00:00:00.000,103,Bread Loaf,145,89,56,40,3560,Food,Bakery,Central,Summer
+2024-09-18 00:00:00.000,104,Eggs (12 pack),370,164,206,60,9840,Food,Eggs,West,Autumn
+2024-09-18 00:00:00.000,105,Soap Bar,319,161,158,25,4025,Household,Soap,Central,Autumn
+2024-09-19 00:00:00.000,101,Rice 5kg Bag,447,284,163,500,142000,Food,Rice,Central,Spring
+2024-09-19 00:00:00.000,102,Milk 1L,291,134,157,50,6700,Beverages,Milk,West,Spring
+2024-09-19 00:00:00.000,103,Bread Loaf,118,117,1,40,4680,Food,Bakery,Central,Spring
+2024-09-19 00:00:00.000,104,Eggs (12 pack),307,185,122,60,11100,Food,Eggs,East,Summer
+2024-09-19 00:00:00.000,105,Soap Bar,499,337,162,25,8425,Household,Soap,East,Autumn
+2024-09-20 00:00:00.000,101,Rice 5kg Bag,368,187,181,500,93500,Food,Rice,East,Summer
+2024-09-20 00:00:00.000,102,Milk 1L,423,35,388,50,1750,Beverages,Milk,South,Winter
+2024-09-20 00:00:00.000,103,Bread Loaf,184,95,89,40,3800,Food,Bakery,North,Autumn
+2024-09-20 00:00:00.000,104,Eggs (12 pack),270,42,228,60,2520,Food,Eggs,West,Winter
+2024-09-20 00:00:00.000,105,Soap Bar,439,249,190,25,6225,Household,Soap,North,Spring
+2024-09-21 00:00:00.000,101,Rice 5kg Bag,202,40,162,500,20000,Food,Rice,West,Autumn
+2024-09-21 00:00:00.000,102,Milk 1L,441,257,184,50,12850,Beverages,Milk,West,Summer
+2024-09-21 00:00:00.000,103,Bread Loaf,392,387,5,40,15480,Food,Bakery,Central,Spring
+2024-09-21 00:00:00.000,104,Eggs (12 pack),130,55,75,60,3300,Food,Eggs,Central,Summer
+2024-09-21 00:00:00.000,105,Soap Bar,499,293,206,25,7325,Household,Soap,Central,Summer
+2024-09-22 00:00:00.000,101,Rice 5kg Bag,316,234,82,500,117000,Food,Rice,Central,Winter
+2024-09-22 00:00:00.000,102,Milk 1L,384,54,330,50,2700,Beverages,Milk,East,Summer
+2024-09-22 00:00:00.000,103,Bread Loaf,109,83,26,40,3320,Food,Bakery,North,Summer
+2024-09-22 00:00:00.000,104,Eggs (12 pack),305,53,252,60,3180,Food,Eggs,Central,Autumn
+2024-09-22 00:00:00.000,105,Soap Bar,414,339,75,25,8475,Household,Soap,South,Summer
+2024-09-23 00:00:00.000,101,Rice 5kg Bag,343,232,111,500,116000,Food,Rice,North,Autumn
+2024-09-23 00:00:00.000,102,Milk 1L,496,336,160,50,16800,Beverages,Milk,East,Spring
+2024-09-23 00:00:00.000,103,Bread Loaf,264,47,217,40,1880,Food,Bakery,North,Summer
+2024-09-23 00:00:00.000,104,Eggs (12 pack),422,177,245,60,10620,Food,Eggs,Central,Winter
+2024-09-23 00:00:00.000,105,Soap Bar,378,100,278,25,2500,Household,Soap,Central,Spring
+2024-09-24 00:00:00.000,101,Rice 5kg Bag,451,265,186,500,132500,Food,Rice,North,Summer
+2024-09-24 00:00:00.000,102,Milk 1L,211,42,169,50,2100,Beverages,Milk,North,Spring
+2024-09-24 00:00:00.000,103,Bread Loaf,168,63,105,40,2520,Food,Bakery,Central,Spring
+2024-09-24 00:00:00.000,104,Eggs (12 pack),462,449,13,60,26940,Food,Eggs,South,Autumn
+2024-09-24 00:00:00.000,105,Soap Bar,291,39,252,25,975,Household,Soap,North,Winter
+2024-09-25 00:00:00.000,101,Rice 5kg Bag,445,228,217,500,114000,Food,Rice,West,Summer
+2024-09-25 00:00:00.000,102,Milk 1L,416,196,220,50,9800,Beverages,Milk,South,Summer
+2024-09-25 00:00:00.000,103,Bread Loaf,277,227,50,40,9080,Food,Bakery,South,Autumn
+2024-09-25 00:00:00.000,104,Eggs (12 pack),477,197,280,60,11820,Food,Eggs,Central,Winter
+2024-09-25 00:00:00.000,105,Soap Bar,475,368,107,25,9200,Household,Soap,East,Spring
+2024-09-26 00:00:00.000,101,Rice 5kg Bag,482,355,127,500,177500,Food,Rice,East,Summer
+2024-09-26 00:00:00.000,102,Milk 1L,109,107,2,50,5350,Beverages,Milk,North,Winter
+2024-09-26 00:00:00.000,103,Bread Loaf,430,52,378,40,2080,Food,Bakery,North,Summer
+2024-09-26 00:00:00.000,104,Eggs (12 pack),436,88,348,60,5280,Food,Eggs,West,Spring
+2024-09-26 00:00:00.000,105,Soap Bar,233,102,131,25,2550,Household,Soap,West,Summer
+2024-09-27 00:00:00.000,101,Rice 5kg Bag,256,35,221,500,17500,Food,Rice,South,Autumn
+2024-09-27 00:00:00.000,102,Milk 1L,276,155,121,50,7750,Beverages,Milk,Central,Summer
+2024-09-27 00:00:00.000,103,Bread Loaf,419,328,91,40,13120,Food,Bakery,Central,Summer
+2024-09-27 00:00:00.000,104,Eggs (12 pack),360,253,107,60,15180,Food,Eggs,North,Winter
+2024-09-27 00:00:00.000,105,Soap Bar,408,363,45,25,9075,Household,Soap,East,Spring
+2024-09-28 00:00:00.000,101,Rice 5kg Bag,233,198,35,500,99000,Food,Rice,North,Summer
+2024-09-28 00:00:00.000,102,Milk 1L,290,82,208,50,4100,Beverages,Milk,North,Autumn
+2024-09-28 00:00:00.000,103,Bread Loaf,460,117,343,40,4680,Food,Bakery,North,Autumn
+2024-09-28 00:00:00.000,104,Eggs (12 pack),217,153,64,60,9180,Food,Eggs,Central,Summer
+2024-09-28 00:00:00.000,105,Soap Bar,315,44,271,25,1100,Household,Soap,South,Winter
+2024-09-29 00:00:00.000,101,Rice 5kg Bag,374,149,225,500,74500,Food,Rice,West,Summer
+2024-09-29 00:00:00.000,102,Milk 1L,413,220,193,50,11000,Beverages,Milk,East,Winter
+2024-09-29 00:00:00.000,103,Bread Loaf,379,198,181,40,7920,Food,Bakery,West,Autumn
+2024-09-29 00:00:00.000,104,Eggs (12 pack),406,77,329,60,4620,Food,Eggs,Central,Spring
+2024-09-29 00:00:00.000,105,Soap Bar,190,47,143,25,1175,Household,Soap,North,Autumn
+2024-09-30 00:00:00.000,101,Rice 5kg Bag,105,97,8,500,48500,Food,Rice,Central,Autumn
+2024-09-30 00:00:00.000,102,Milk 1L,159,125,34,50,6250,Beverages,Milk,West,Spring
+2024-09-30 00:00:00.000,103,Bread Loaf,370,199,171,40,7960,Food,Bakery,East,Spring
+2024-09-30 00:00:00.000,104,Eggs (12 pack),488,16,472,60,960,Food,Eggs,Central,Summer
+2024-09-30 00:00:00.000,105,Soap Bar,102,11,91,25,275,Household,Soap,North,Summer
+2024-10-01 00:00:00.000,101,Rice 5kg Bag,291,192,99,500,96000,Food,Rice,South,Spring
+2024-10-01 00:00:00.000,102,Milk 1L,474,59,415,50,2950,Beverages,Milk,West,Summer
+2024-10-01 00:00:00.000,103,Bread Loaf,395,114,281,40,4560,Food,Bakery,West,Winter
+2024-10-01 00:00:00.000,104,Eggs (12 pack),285,112,173,60,6720,Food,Eggs,West,Winter
+2024-10-01 00:00:00.000,105,Soap Bar,269,187,82,25,4675,Household,Soap,North,Winter
+2024-10-02 00:00:00.000,101,Rice 5kg Bag,332,120,212,500,60000,Food,Rice,East,Spring
+2024-10-02 00:00:00.000,102,Milk 1L,352,11,341,50,550,Beverages,Milk,South,Winter
+2024-10-02 00:00:00.000,103,Bread Loaf,383,183,200,40,7320,Food,Bakery,Central,Autumn
+2024-10-02 00:00:00.000,104,Eggs (12 pack),159,32,127,60,1920,Food,Eggs,Central,Winter
+2024-10-02 00:00:00.000,105,Soap Bar,217,129,88,25,3225,Household,Soap,West,Spring
+2024-10-03 00:00:00.000,101,Rice 5kg Bag,361,112,249,500,56000,Food,Rice,East,Autumn
+2024-10-03 00:00:00.000,102,Milk 1L,191,22,169,50,1100,Beverages,Milk,Central,Autumn
+2024-10-03 00:00:00.000,103,Bread Loaf,493,464,29,40,18560,Food,Bakery,North,Spring
+2024-10-03 00:00:00.000,104,Eggs (12 pack),340,50,290,60,3000,Food,Eggs,North,Spring
+2024-10-03 00:00:00.000,105,Soap Bar,369,172,197,25,4300,Household,Soap,East,Winter
+2024-10-04 00:00:00.000,101,Rice 5kg Bag,431,375,56,500,187500,Food,Rice,Central,Autumn
+2024-10-04 00:00:00.000,102,Milk 1L,176,148,28,50,7400,Beverages,Milk,South,Winter
+2024-10-04 00:00:00.000,103,Bread Loaf,106,54,52,40,2160,Food,Bakery,North,Winter
+2024-10-04 00:00:00.000,104,Eggs (12 pack),143,110,33,60,6600,Food,Eggs,South,Summer
+2024-10-04 00:00:00.000,105,Soap Bar,399,118,281,25,2950,Household,Soap,East,Spring
+2024-10-05 00:00:00.000,101,Rice 5kg Bag,213,181,32,500,90500,Food,Rice,South,Autumn
+2024-10-05 00:00:00.000,102,Milk 1L,253,136,117,50,6800,Beverages,Milk,West,Summer
+2024-10-05 00:00:00.000,103,Bread Loaf,461,254,207,40,10160,Food,Bakery,West,Summer
+2024-10-05 00:00:00.000,104,Eggs (12 pack),487,223,264,60,13380,Food,Eggs,West,Winter
+2024-10-05 00:00:00.000,105,Soap Bar,313,67,246,25,1675,Household,Soap,South,Spring
+2024-10-06 00:00:00.000,101,Rice 5kg Bag,414,158,256,500,79000,Food,Rice,South,Autumn
+2024-10-06 00:00:00.000,102,Milk 1L,163,44,119,50,2200,Beverages,Milk,Central,Spring
+2024-10-06 00:00:00.000,103,Bread Loaf,411,290,121,40,11600,Food,Bakery,East,Spring
+2024-10-06 00:00:00.000,104,Eggs (12 pack),259,172,87,60,10320,Food,Eggs,South,Summer
+2024-10-06 00:00:00.000,105,Soap Bar,354,47,307,25,1175,Household,Soap,East,Summer
+2024-10-07 00:00:00.000,101,Rice 5kg Bag,144,66,78,500,33000,Food,Rice,Central,Autumn
+2024-10-07 00:00:00.000,102,Milk 1L,115,0,115,50,0,Beverages,Milk,South,Summer
+2024-10-07 00:00:00.000,103,Bread Loaf,178,57,121,40,2280,Food,Bakery,South,Summer
+2024-10-07 00:00:00.000,104,Eggs (12 pack),363,339,24,60,20340,Food,Eggs,North,Autumn
+2024-10-07 00:00:00.000,105,Soap Bar,331,206,125,25,5150,Household,Soap,Central,Spring
+2024-10-08 00:00:00.000,101,Rice 5kg Bag,160,23,137,500,11500,Food,Rice,North,Winter
+2024-10-08 00:00:00.000,102,Milk 1L,494,213,281,50,10650,Beverages,Milk,North,Spring
+2024-10-08 00:00:00.000,103,Bread Loaf,259,167,92,40,6680,Food,Bakery,Central,Summer
+2024-10-08 00:00:00.000,104,Eggs (12 pack),261,245,16,60,14700,Food,Eggs,Central,Summer
+2024-10-08 00:00:00.000,105,Soap Bar,379,3,376,25,75,Household,Soap,South,Autumn
+2024-10-09 00:00:00.000,101,Rice 5kg Bag,326,137,189,500,68500,Food,Rice,South,Summer
+2024-10-09 00:00:00.000,102,Milk 1L,157,50,107,50,2500,Beverages,Milk,North,Spring
+2024-10-09 00:00:00.000,103,Bread Loaf,152,97,55,40,3880,Food,Bakery,West,Autumn
+2024-10-09 00:00:00.000,104,Eggs (12 pack),127,33,94,60,1980,Food,Eggs,Central,Spring
+2024-10-09 00:00:00.000,105,Soap Bar,122,82,40,25,2050,Household,Soap,West,Winter
+2024-10-10 00:00:00.000,101,Rice 5kg Bag,454,221,233,500,110500,Food,Rice,East,Spring
+2024-10-10 00:00:00.000,102,Milk 1L,356,232,124,50,11600,Beverages,Milk,East,Winter
+2024-10-10 00:00:00.000,103,Bread Loaf,314,63,251,40,2520,Food,Bakery,West,Summer
+2024-10-10 00:00:00.000,104,Eggs (12 pack),312,15,297,60,900,Food,Eggs,East,Autumn
+2024-10-10 00:00:00.000,105,Soap Bar,385,223,162,25,5575,Household,Soap,West,Spring
+2024-10-11 00:00:00.000,101,Rice 5kg Bag,270,154,116,500,77000,Food,Rice,West,Autumn
+2024-10-11 00:00:00.000,102,Milk 1L,134,67,67,50,3350,Beverages,Milk,West,Summer
+2024-10-11 00:00:00.000,103,Bread Loaf,187,161,26,40,6440,Food,Bakery,West,Winter
+2024-10-11 00:00:00.000,104,Eggs (12 pack),317,20,297,60,1200,Food,Eggs,Central,Winter
+2024-10-11 00:00:00.000,105,Soap Bar,408,292,116,25,7300,Household,Soap,West,Autumn
+2024-10-12 00:00:00.000,101,Rice 5kg Bag,346,341,5,500,170500,Food,Rice,West,Spring
+2024-10-12 00:00:00.000,102,Milk 1L,347,211,136,50,10550,Beverages,Milk,South,Autumn
+2024-10-12 00:00:00.000,103,Bread Loaf,246,154,92,40,6160,Food,Bakery,North,Spring
+2024-10-12 00:00:00.000,104,Eggs (12 pack),303,147,156,60,8820,Food,Eggs,East,Autumn
+2024-10-12 00:00:00.000,105,Soap Bar,419,341,78,25,8525,Household,Soap,North,Winter
+2024-10-13 00:00:00.000,101,Rice 5kg Bag,434,431,3,500,215500,Food,Rice,Central,Spring
+2024-10-13 00:00:00.000,102,Milk 1L,395,123,272,50,6150,Beverages,Milk,Central,Spring
+2024-10-13 00:00:00.000,103,Bread Loaf,245,0,245,40,0,Food,Bakery,North,Summer
+2024-10-13 00:00:00.000,104,Eggs (12 pack),280,204,76,60,12240,Food,Eggs,South,Winter
+2024-10-13 00:00:00.000,105,Soap Bar,363,151,212,25,3775,Household,Soap,East,Autumn
+2024-10-14 00:00:00.000,101,Rice 5kg Bag,141,49,92,500,24500,Food,Rice,West,Spring
+2024-10-14 00:00:00.000,102,Milk 1L,206,29,177,50,1450,Beverages,Milk,East,Winter
+2024-10-14 00:00:00.000,103,Bread Loaf,314,130,184,40,5200,Food,Bakery,West,Summer
+2024-10-14 00:00:00.000,104,Eggs (12 pack),328,86,242,60,5160,Food,Eggs,West,Autumn
+2024-10-14 00:00:00.000,105,Soap Bar,168,40,128,25,1000,Household,Soap,East,Summer
+2024-10-15 00:00:00.000,101,Rice 5kg Bag,430,127,303,500,63500,Food,Rice,West,Autumn
+2024-10-15 00:00:00.000,102,Milk 1L,402,23,379,50,1150,Beverages,Milk,East,Autumn
+2024-10-15 00:00:00.000,103,Bread Loaf,233,55,178,40,2200,Food,Bakery,Central,Spring
+2024-10-15 00:00:00.000,104,Eggs (12 pack),410,97,313,60,5820,Food,Eggs,Central,Autumn
+2024-10-15 00:00:00.000,105,Soap Bar,183,87,96,25,2175,Household,Soap,East,Winter
+2024-10-16 00:00:00.000,101,Rice 5kg Bag,457,114,343,500,57000,Food,Rice,Central,Summer
+2024-10-16 00:00:00.000,102,Milk 1L,379,126,253,50,6300,Beverages,Milk,South,Spring
+2024-10-16 00:00:00.000,103,Bread Loaf,208,51,157,40,2040,Food,Bakery,North,Spring
+2024-10-16 00:00:00.000,104,Eggs (12 pack),391,196,195,60,11760,Food,Eggs,West,Winter
+2024-10-16 00:00:00.000,105,Soap Bar,123,58,65,25,1450,Household,Soap,Central,Spring
+2024-10-17 00:00:00.000,101,Rice 5kg Bag,152,77,75,500,38500,Food,Rice,North,Autumn
+2024-10-17 00:00:00.000,102,Milk 1L,323,310,13,50,15500,Beverages,Milk,South,Winter
+2024-10-17 00:00:00.000,103,Bread Loaf,186,9,177,40,360,Food,Bakery,Central,Spring
+2024-10-17 00:00:00.000,104,Eggs (12 pack),114,86,28,60,5160,Food,Eggs,North,Summer
+2024-10-17 00:00:00.000,105,Soap Bar,389,197,192,25,4925,Household,Soap,North,Spring
+2024-10-18 00:00:00.000,101,Rice 5kg Bag,248,155,93,500,77500,Food,Rice,North,Winter
+2024-10-18 00:00:00.000,102,Milk 1L,362,94,268,50,4700,Beverages,Milk,West,Winter
+2024-10-18 00:00:00.000,103,Bread Loaf,303,179,124,40,7160,Food,Bakery,Central,Spring
+2024-10-18 00:00:00.000,104,Eggs (12 pack),419,351,68,60,21060,Food,Eggs,Central,Summer
+2024-10-18 00:00:00.000,105,Soap Bar,353,323,30,25,8075,Household,Soap,East,Summer
+2024-10-19 00:00:00.000,101,Rice 5kg Bag,169,49,120,500,24500,Food,Rice,North,Autumn
+2024-10-19 00:00:00.000,102,Milk 1L,228,121,107,50,6050,Beverages,Milk,North,Summer
+2024-10-19 00:00:00.000,103,Bread Loaf,421,345,76,40,13800,Food,Bakery,Central,Spring
+2024-10-19 00:00:00.000,104,Eggs (12 pack),238,50,188,60,3000,Food,Eggs,North,Winter
+2024-10-19 00:00:00.000,105,Soap Bar,112,99,13,25,2475,Household,Soap,Central,Summer
+2024-10-20 00:00:00.000,101,Rice 5kg Bag,365,213,152,500,106500,Food,Rice,West,Autumn
+2024-10-20 00:00:00.000,102,Milk 1L,217,53,164,50,2650,Beverages,Milk,Central,Spring
+2024-10-20 00:00:00.000,103,Bread Loaf,320,297,23,40,11880,Food,Bakery,Central,Winter
+2024-10-20 00:00:00.000,104,Eggs (12 pack),309,279,30,60,16740,Food,Eggs,Central,Summer
+2024-10-20 00:00:00.000,105,Soap Bar,136,125,11,25,3125,Household,Soap,West,Autumn
+2024-10-21 00:00:00.000,101,Rice 5kg Bag,322,262,60,500,131000,Food,Rice,East,Summer
+2024-10-21 00:00:00.000,102,Milk 1L,292,282,10,50,14100,Beverages,Milk,South,Autumn
+2024-10-21 00:00:00.000,103,Bread Loaf,427,186,241,40,7440,Food,Bakery,North,Autumn
+2024-10-21 00:00:00.000,104,Eggs (12 pack),321,170,151,60,10200,Food,Eggs,South,Spring
+2024-10-21 00:00:00.000,105,Soap Bar,124,76,48,25,1900,Household,Soap,South,Autumn
+2024-10-22 00:00:00.000,101,Rice 5kg Bag,241,128,113,500,64000,Food,Rice,West,Winter
+2024-10-22 00:00:00.000,102,Milk 1L,300,141,159,50,7050,Beverages,Milk,East,Autumn
+2024-10-22 00:00:00.000,103,Bread Loaf,172,114,58,40,4560,Food,Bakery,South,Autumn
+2024-10-22 00:00:00.000,104,Eggs (12 pack),481,423,58,60,25380,Food,Eggs,South,Summer
+2024-10-22 00:00:00.000,105,Soap Bar,237,24,213,25,600,Household,Soap,South,Winter
+2024-10-23 00:00:00.000,101,Rice 5kg Bag,310,98,212,500,49000,Food,Rice,South,Autumn
+2024-10-23 00:00:00.000,102,Milk 1L,303,277,26,50,13850,Beverages,Milk,South,Summer
+2024-10-23 00:00:00.000,103,Bread Loaf,211,170,41,40,6800,Food,Bakery,North,Winter
+2024-10-23 00:00:00.000,104,Eggs (12 pack),386,56,330,60,3360,Food,Eggs,East,Autumn
+2024-10-23 00:00:00.000,105,Soap Bar,162,113,49,25,2825,Household,Soap,East,Summer
+2024-10-24 00:00:00.000,101,Rice 5kg Bag,111,15,96,500,7500,Food,Rice,East,Autumn
+2024-10-24 00:00:00.000,102,Milk 1L,389,7,382,50,350,Beverages,Milk,Central,Winter
+2024-10-24 00:00:00.000,103,Bread Loaf,446,354,92,40,14160,Food,Bakery,Central,Winter
+2024-10-24 00:00:00.000,104,Eggs (12 pack),319,114,205,60,6840,Food,Eggs,South,Spring
+2024-10-24 00:00:00.000,105,Soap Bar,255,215,40,25,5375,Household,Soap,West,Autumn
+2024-10-25 00:00:00.000,101,Rice 5kg Bag,108,15,93,500,7500,Food,Rice,North,Spring
+2024-10-25 00:00:00.000,102,Milk 1L,122,29,93,50,1450,Beverages,Milk,North,Winter
+2024-10-25 00:00:00.000,103,Bread Loaf,154,43,111,40,1720,Food,Bakery,North,Summer
+2024-10-25 00:00:00.000,104,Eggs (12 pack),198,59,139,60,3540,Food,Eggs,West,Spring
+2024-10-25 00:00:00.000,105,Soap Bar,313,274,39,25,6850,Household,Soap,North,Autumn
+2024-10-26 00:00:00.000,101,Rice 5kg Bag,143,87,56,500,43500,Food,Rice,South,Autumn
+2024-10-26 00:00:00.000,102,Milk 1L,229,2,227,50,100,Beverages,Milk,North,Summer
+2024-10-26 00:00:00.000,103,Bread Loaf,482,74,408,40,2960,Food,Bakery,West,Winter
+2024-10-26 00:00:00.000,104,Eggs (12 pack),179,88,91,60,5280,Food,Eggs,West,Spring
+2024-10-26 00:00:00.000,105,Soap Bar,391,339,52,25,8475,Household,Soap,East,Autumn
+2024-10-27 00:00:00.000,101,Rice 5kg Bag,331,29,302,500,14500,Food,Rice,North,Autumn
+2024-10-27 00:00:00.000,102,Milk 1L,105,41,64,50,2050,Beverages,Milk,South,Winter
+2024-10-27 00:00:00.000,103,Bread Loaf,386,315,71,40,12600,Food,Bakery,North,Autumn
+2024-10-27 00:00:00.000,104,Eggs (12 pack),258,21,237,60,1260,Food,Eggs,North,Summer
+2024-10-27 00:00:00.000,105,Soap Bar,383,185,198,25,4625,Household,Soap,Central,Winter
+2024-10-28 00:00:00.000,101,Rice 5kg Bag,303,200,103,500,100000,Food,Rice,West,Spring
+2024-10-28 00:00:00.000,102,Milk 1L,385,184,201,50,9200,Beverages,Milk,South,Winter
+2024-10-28 00:00:00.000,103,Bread Loaf,499,437,62,40,17480,Food,Bakery,East,Winter
+2024-10-28 00:00:00.000,104,Eggs (12 pack),128,36,92,60,2160,Food,Eggs,South,Winter
+2024-10-28 00:00:00.000,105,Soap Bar,273,100,173,25,2500,Household,Soap,North,Winter
+2024-10-29 00:00:00.000,101,Rice 5kg Bag,358,180,178,500,90000,Food,Rice,North,Winter
+2024-10-29 00:00:00.000,102,Milk 1L,492,84,408,50,4200,Beverages,Milk,Central,Winter
+2024-10-29 00:00:00.000,103,Bread Loaf,288,196,92,40,7840,Food,Bakery,Central,Autumn
+2024-10-29 00:00:00.000,104,Eggs (12 pack),490,191,299,60,11460,Food,Eggs,West,Summer
+2024-10-29 00:00:00.000,105,Soap Bar,399,354,45,25,8850,Household,Soap,South,Spring
+2024-10-30 00:00:00.000,101,Rice 5kg Bag,423,401,22,500,200500,Food,Rice,South,Winter
+2024-10-30 00:00:00.000,102,Milk 1L,211,59,152,50,2950,Beverages,Milk,South,Winter
+2024-10-30 00:00:00.000,103,Bread Loaf,407,363,44,40,14520,Food,Bakery,Central,Summer
+2024-10-30 00:00:00.000,104,Eggs (12 pack),118,97,21,60,5820,Food,Eggs,West,Autumn
+2024-10-30 00:00:00.000,105,Soap Bar,112,31,81,25,775,Household,Soap,West,Summer
+2024-10-31 00:00:00.000,101,Rice 5kg Bag,332,105,227,500,52500,Food,Rice,North,Autumn
+2024-10-31 00:00:00.000,102,Milk 1L,250,43,207,50,2150,Beverages,Milk,South,Summer
+2024-10-31 00:00:00.000,103,Bread Loaf,198,151,47,40,6040,Food,Bakery,East,Summer
+2024-10-31 00:00:00.000,104,Eggs (12 pack),111,18,93,60,1080,Food,Eggs,East,Winter
+2024-10-31 00:00:00.000,105,Soap Bar,433,334,99,25,8350,Household,Soap,East,Summer
+2024-11-01 00:00:00.000,101,Rice 5kg Bag,424,303,121,500,151500,Food,Rice,West,Autumn
+2024-11-01 00:00:00.000,102,Milk 1L,132,91,41,50,4550,Beverages,Milk,Central,Winter
+2024-11-01 00:00:00.000,103,Bread Loaf,174,3,171,40,120,Food,Bakery,South,Spring
+2024-11-01 00:00:00.000,104,Eggs (12 pack),467,248,219,60,14880,Food,Eggs,South,Autumn
+2024-11-01 00:00:00.000,105,Soap Bar,447,209,238,25,5225,Household,Soap,West,Winter
+2024-11-02 00:00:00.000,101,Rice 5kg Bag,343,341,2,500,170500,Food,Rice,Central,Autumn
+2024-11-02 00:00:00.000,102,Milk 1L,356,42,314,50,2100,Beverages,Milk,North,Winter
+2024-11-02 00:00:00.000,103,Bread Loaf,417,13,404,40,520,Food,Bakery,South,Spring
+2024-11-02 00:00:00.000,104,Eggs (12 pack),366,330,36,60,19800,Food,Eggs,South,Autumn
+2024-11-02 00:00:00.000,105,Soap Bar,214,101,113,25,2525,Household,Soap,South,Winter
+2024-11-03 00:00:00.000,101,Rice 5kg Bag,469,80,389,500,40000,Food,Rice,East,Winter
+2024-11-03 00:00:00.000,102,Milk 1L,494,283,211,50,14150,Beverages,Milk,West,Spring
+2024-11-03 00:00:00.000,103,Bread Loaf,362,263,99,40,10520,Food,Bakery,North,Winter
+2024-11-03 00:00:00.000,104,Eggs (12 pack),237,13,224,60,780,Food,Eggs,Central,Spring
+2024-11-03 00:00:00.000,105,Soap Bar,153,93,60,25,2325,Household,Soap,East,Autumn
+2024-11-04 00:00:00.000,101,Rice 5kg Bag,211,208,3,500,104000,Food,Rice,East,Winter
+2024-11-04 00:00:00.000,102,Milk 1L,284,189,95,50,9450,Beverages,Milk,East,Autumn
+2024-11-04 00:00:00.000,103,Bread Loaf,213,102,111,40,4080,Food,Bakery,Central,Autumn
+2024-11-04 00:00:00.000,104,Eggs (12 pack),277,230,47,60,13800,Food,Eggs,South,Summer
+2024-11-04 00:00:00.000,105,Soap Bar,198,165,33,25,4125,Household,Soap,North,Winter
+2024-11-05 00:00:00.000,101,Rice 5kg Bag,368,280,88,500,140000,Food,Rice,East,Autumn
+2024-11-05 00:00:00.000,102,Milk 1L,299,182,117,50,9100,Beverages,Milk,North,Summer
+2024-11-05 00:00:00.000,103,Bread Loaf,402,203,199,40,8120,Food,Bakery,West,Summer
+2024-11-05 00:00:00.000,104,Eggs (12 pack),301,294,7,60,17640,Food,Eggs,East,Autumn
+2024-11-05 00:00:00.000,105,Soap Bar,393,320,73,25,8000,Household,Soap,Central,Spring
+2024-11-06 00:00:00.000,101,Rice 5kg Bag,274,168,106,500,84000,Food,Rice,Central,Spring
+2024-11-06 00:00:00.000,102,Milk 1L,343,22,321,50,1100,Beverages,Milk,South,Summer
+2024-11-06 00:00:00.000,103,Bread Loaf,114,99,15,40,3960,Food,Bakery,North,Winter
+2024-11-06 00:00:00.000,104,Eggs (12 pack),168,40,128,60,2400,Food,Eggs,South,Spring
+2024-11-06 00:00:00.000,105,Soap Bar,104,14,90,25,350,Household,Soap,East,Summer
+2024-11-07 00:00:00.000,101,Rice 5kg Bag,478,469,9,500,234500,Food,Rice,North,Summer
+2024-11-07 00:00:00.000,102,Milk 1L,257,131,126,50,6550,Beverages,Milk,South,Summer
+2024-11-07 00:00:00.000,103,Bread Loaf,129,12,117,40,480,Food,Bakery,West,Spring
+2024-11-07 00:00:00.000,104,Eggs (12 pack),455,130,325,60,7800,Food,Eggs,North,Winter
+2024-11-07 00:00:00.000,105,Soap Bar,352,150,202,25,3750,Household,Soap,South,Spring
+2024-11-08 00:00:00.000,101,Rice 5kg Bag,153,119,34,500,59500,Food,Rice,West,Winter
+2024-11-08 00:00:00.000,102,Milk 1L,171,60,111,50,3000,Beverages,Milk,East,Autumn
+2024-11-08 00:00:00.000,103,Bread Loaf,260,133,127,40,5320,Food,Bakery,South,Autumn
+2024-11-08 00:00:00.000,104,Eggs (12 pack),280,186,94,60,11160,Food,Eggs,South,Winter
+2024-11-08 00:00:00.000,105,Soap Bar,360,204,156,25,5100,Household,Soap,West,Autumn
+2024-11-09 00:00:00.000,101,Rice 5kg Bag,444,165,279,500,82500,Food,Rice,South,Autumn
+2024-11-09 00:00:00.000,102,Milk 1L,395,207,188,50,10350,Beverages,Milk,East,Autumn
+2024-11-09 00:00:00.000,103,Bread Loaf,384,72,312,40,2880,Food,Bakery,North,Autumn
+2024-11-09 00:00:00.000,104,Eggs (12 pack),116,85,31,60,5100,Food,Eggs,North,Winter
+2024-11-09 00:00:00.000,105,Soap Bar,315,88,227,25,2200,Household,Soap,West,Autumn
+2024-11-10 00:00:00.000,101,Rice 5kg Bag,348,319,29,500,159500,Food,Rice,North,Summer
+2024-11-10 00:00:00.000,102,Milk 1L,441,250,191,50,12500,Beverages,Milk,East,Summer
+2024-11-10 00:00:00.000,103,Bread Loaf,164,85,79,40,3400,Food,Bakery,South,Summer
+2024-11-10 00:00:00.000,104,Eggs (12 pack),285,105,180,60,6300,Food,Eggs,East,Winter
+2024-11-10 00:00:00.000,105,Soap Bar,229,105,124,25,2625,Household,Soap,East,Autumn
+2024-11-11 00:00:00.000,101,Rice 5kg Bag,349,267,82,500,133500,Food,Rice,North,Winter
+2024-11-11 00:00:00.000,102,Milk 1L,207,52,155,50,2600,Beverages,Milk,West,Spring
+2024-11-11 00:00:00.000,103,Bread Loaf,458,380,78,40,15200,Food,Bakery,North,Spring
+2024-11-11 00:00:00.000,104,Eggs (12 pack),274,262,12,60,15720,Food,Eggs,North,Autumn
+2024-11-11 00:00:00.000,105,Soap Bar,442,186,256,25,4650,Household,Soap,South,Spring
+2024-11-12 00:00:00.000,101,Rice 5kg Bag,106,81,25,500,40500,Food,Rice,East,Spring
+2024-11-12 00:00:00.000,102,Milk 1L,248,115,133,50,5750,Beverages,Milk,East,Summer
+2024-11-12 00:00:00.000,103,Bread Loaf,188,148,40,40,5920,Food,Bakery,West,Summer
+2024-11-12 00:00:00.000,104,Eggs (12 pack),316,149,167,60,8940,Food,Eggs,Central,Summer
+2024-11-12 00:00:00.000,105,Soap Bar,337,326,11,25,8150,Household,Soap,East,Autumn
+2024-11-13 00:00:00.000,101,Rice 5kg Bag,447,192,255,500,96000,Food,Rice,South,Spring
+2024-11-13 00:00:00.000,102,Milk 1L,198,22,176,50,1100,Beverages,Milk,West,Winter
+2024-11-13 00:00:00.000,103,Bread Loaf,206,149,57,40,5960,Food,Bakery,East,Spring
+2024-11-13 00:00:00.000,104,Eggs (12 pack),312,56,256,60,3360,Food,Eggs,West,Autumn
+2024-11-13 00:00:00.000,105,Soap Bar,342,179,163,25,4475,Household,Soap,Central,Spring
+2024-11-14 00:00:00.000,101,Rice 5kg Bag,457,24,433,500,12000,Food,Rice,South,Winter
+2024-11-14 00:00:00.000,102,Milk 1L,187,22,165,50,1100,Beverages,Milk,East,Spring
+2024-11-14 00:00:00.000,103,Bread Loaf,442,428,14,40,17120,Food,Bakery,South,Summer
+2024-11-14 00:00:00.000,104,Eggs (12 pack),166,30,136,60,1800,Food,Eggs,Central,Spring
+2024-11-14 00:00:00.000,105,Soap Bar,343,287,56,25,7175,Household,Soap,West,Winter
+2024-11-15 00:00:00.000,101,Rice 5kg Bag,457,334,123,500,167000,Food,Rice,East,Spring
+2024-11-15 00:00:00.000,102,Milk 1L,465,188,277,50,9400,Beverages,Milk,South,Winter
+2024-11-15 00:00:00.000,103,Bread Loaf,258,51,207,40,2040,Food,Bakery,Central,Spring
+2024-11-15 00:00:00.000,104,Eggs (12 pack),211,96,115,60,5760,Food,Eggs,West,Winter
+2024-05-03 00:00:00.000,101,Rice 5kg Bag,315,106,209,500,53000,Food,Rice,West,Summer
+2024-05-03 00:00:00.000,102,Milk 1L,100,98,2,50,4900,Beverages,Milk,East,Summer
+2024-05-03 00:00:00.000,103,Bread Loaf,290,71,219,40,2840,Food,Bakery,West,Spring
+2024-05-03 00:00:00.000,104,Eggs (12 pack),242,63,179,60,3780,Food,Eggs,West,Autumn
+2024-05-03 00:00:00.000,105,Soap Bar,395,320,75,25,8000,Household,Soap,South,Spring
+2024-05-04 00:00:00.000,101,Rice 5kg Bag,323,81,242,500,40500,Food,Rice,Central,Summer
+2024-05-04 00:00:00.000,102,Milk 1L,365,309,56,50,15450,Beverages,Milk,South,Spring
+2024-05-04 00:00:00.000,103,Bread Loaf,334,200,134,40,8000,Food,Bakery,Central,Autumn
+2024-05-04 00:00:00.000,104,Eggs (12 pack),436,335,101,60,20100,Food,Eggs,Central,Summer
+2024-05-04 00:00:00.000,105,Soap Bar,410,90,320,25,2250,Household,Soap,South,Spring
+2024-05-05 00:00:00.000,101,Rice 5kg Bag,174,52,122,500,26000,Food,Rice,West,Spring
+2024-05-05 00:00:00.000,102,Milk 1L,117,47,70,50,2350,Beverages,Milk,East,Autumn
+2024-05-05 00:00:00.000,103,Bread Loaf,238,138,100,40,5520,Food,Bakery,West,Summer
+2024-05-05 00:00:00.000,104,Eggs (12 pack),271,10,261,60,600,Food,Eggs,West,Spring
+2024-05-05 00:00:00.000,105,Soap Bar,475,172,303,25,4300,Household,Soap,North,Autumn
+2024-05-06 00:00:00.000,101,Rice 5kg Bag,343,285,58,500,142500,Food,Rice,South,Spring
+2024-05-06 00:00:00.000,102,Milk 1L,443,187,256,50,9350,Beverages,Milk,East,Autumn
+2024-05-06 00:00:00.000,103,Bread Loaf,422,334,88,40,13360,Food,Bakery,North,Summer
+2024-05-06 00:00:00.000,104,Eggs (12 pack),372,256,116,60,15360,Food,Eggs,South,Autumn
+2024-05-06 00:00:00.000,105,Soap Bar,420,141,279,25,3525,Household,Soap,North,Summer
+2024-05-07 00:00:00.000,101,Rice 5kg Bag,437,389,48,500,194500,Food,Rice,North,Spring
+2024-05-07 00:00:00.000,102,Milk 1L,262,89,173,50,4450,Beverages,Milk,Central,Summer
+2024-05-07 00:00:00.000,103,Bread Loaf,153,93,60,40,3720,Food,Bakery,West,Summer
+2024-05-07 00:00:00.000,104,Eggs (12 pack),350,19,331,60,1140,Food,Eggs,West,Autumn
+2024-05-07 00:00:00.000,105,Soap Bar,129,98,31,25,2450,Household,Soap,West,Autumn
+2024-05-08 00:00:00.000,101,Rice 5kg Bag,374,53,321,500,26500,Food,Rice,North,Autumn
+2024-05-08 00:00:00.000,102,Milk 1L,132,121,11,50,6050,Beverages,Milk,South,Autumn
+2024-05-08 00:00:00.000,103,Bread Loaf,358,17,341,40,680,Food,Bakery,West,Summer
+2024-05-08 00:00:00.000,104,Eggs (12 pack),382,58,324,60,3480,Food,Eggs,Central,Winter
+2024-05-08 00:00:00.000,105,Soap Bar,411,382,29,25,9550,Household,Soap,Central,Summer
+2024-05-09 00:00:00.000,101,Rice 5kg Bag,448,272,176,500,136000,Food,Rice,West,Winter
+2024-05-09 00:00:00.000,102,Milk 1L,356,51,305,50,2550,Beverages,Milk,West,Autumn
+2024-05-09 00:00:00.000,103,Bread Loaf,309,122,187,40,4880,Food,Bakery,East,Spring
+2024-05-09 00:00:00.000,104,Eggs (12 pack),429,178,251,60,10680,Food,Eggs,South,Summer
+2024-05-09 00:00:00.000,105,Soap Bar,141,23,118,25,575,Household,Soap,South,Summer
+2024-05-10 00:00:00.000,101,Rice 5kg Bag,207,71,136,500,35500,Food,Rice,Central,Winter
+2024-05-10 00:00:00.000,102,Milk 1L,377,102,275,50,5100,Beverages,Milk,North,Summer
+2024-05-10 00:00:00.000,103,Bread Loaf,247,173,74,40,6920,Food,Bakery,West,Autumn
+2024-05-10 00:00:00.000,104,Eggs (12 pack),366,269,97,60,16140,Food,Eggs,West,Summer
+2024-05-10 00:00:00.000,105,Soap Bar,323,75,248,25,1875,Household,Soap,Central,Winter
+2024-05-11 00:00:00.000,101,Rice 5kg Bag,167,18,149,500,9000,Food,Rice,East,Summer
+2024-05-11 00:00:00.000,102,Milk 1L,376,52,324,50,2600,Beverages,Milk,North,Spring
+2024-05-11 00:00:00.000,103,Bread Loaf,171,70,101,40,2800,Food,Bakery,West,Summer
+2024-05-11 00:00:00.000,104,Eggs (12 pack),242,121,121,60,7260,Food,Eggs,Central,Summer
+2024-05-11 00:00:00.000,105,Soap Bar,192,179,13,25,4475,Household,Soap,East,Summer
+2024-05-12 00:00:00.000,101,Rice 5kg Bag,325,30,295,500,15000,Food,Rice,West,Summer
+2024-05-12 00:00:00.000,102,Milk 1L,240,1,239,50,50,Beverages,Milk,North,Winter
+2024-05-12 00:00:00.000,103,Bread Loaf,329,97,232,40,3880,Food,Bakery,East,Summer
+2024-05-12 00:00:00.000,104,Eggs (12 pack),399,217,182,60,13020,Food,Eggs,Central,Summer
+2024-05-12 00:00:00.000,105,Soap Bar,262,202,60,25,5050,Household,Soap,West,Autumn
+2024-05-13 00:00:00.000,101,Rice 5kg Bag,152,62,90,500,31000,Food,Rice,West,Winter
+2024-05-13 00:00:00.000,102,Milk 1L,106,56,50,50,2800,Beverages,Milk,Central,Summer
+2024-05-13 00:00:00.000,103,Bread Loaf,286,150,136,40,6000,Food,Bakery,Central,Autumn
+2024-05-13 00:00:00.000,104,Eggs (12 pack),212,210,2,60,12600,Food,Eggs,East,Autumn
+2024-05-13 00:00:00.000,105,Soap Bar,393,119,274,25,2975,Household,Soap,South,Spring
+2024-05-14 00:00:00.000,101,Rice 5kg Bag,438,423,15,500,211500,Food,Rice,West,Summer
+2024-05-14 00:00:00.000,102,Milk 1L,157,72,85,50,3600,Beverages,Milk,North,Autumn
+2024-05-14 00:00:00.000,103,Bread Loaf,350,316,34,40,12640,Food,Bakery,West,Winter
+2024-05-14 00:00:00.000,104,Eggs (12 pack),313,221,92,60,13260,Food,Eggs,North,Autumn
+2024-05-14 00:00:00.000,105,Soap Bar,101,30,71,25,750,Household,Soap,South,Summer
+2024-05-15 00:00:00.000,101,Rice 5kg Bag,325,155,170,500,77500,Food,Rice,South,Spring
+2024-05-15 00:00:00.000,102,Milk 1L,256,86,170,50,4300,Beverages,Milk,West,Summer
+2024-05-15 00:00:00.000,103,Bread Loaf,347,121,226,40,4840,Food,Bakery,Central,Autumn
+2024-05-15 00:00:00.000,104,Eggs (12 pack),369,125,244,60,7500,Food,Eggs,East,Summer
+2024-05-15 00:00:00.000,105,Soap Bar,105,24,81,25,600,Household,Soap,North,Autumn
+2024-05-16 00:00:00.000,101,Rice 5kg Bag,332,252,80,500,126000,Food,Rice,West,Summer
+2024-05-16 00:00:00.000,102,Milk 1L,373,102,271,50,5100,Beverages,Milk,West,Autumn
+2024-05-16 00:00:00.000,103,Bread Loaf,286,140,146,40,5600,Food,Bakery,South,Spring
+2024-05-16 00:00:00.000,104,Eggs (12 pack),305,286,19,60,17160,Food,Eggs,Central,Summer
+2024-05-16 00:00:00.000,105,Soap Bar,405,293,112,25,7325,Household,Soap,West,Winter
+2024-05-17 00:00:00.000,101,Rice 5kg Bag,473,278,195,500,139000,Food,Rice,East,Winter
+2024-05-17 00:00:00.000,102,Milk 1L,310,192,118,50,9600,Beverages,Milk,North,Spring
+2024-05-17 00:00:00.000,103,Bread Loaf,225,149,76,40,5960,Food,Bakery,South,Summer
+2024-05-17 00:00:00.000,104,Eggs (12 pack),347,137,210,60,8220,Food,Eggs,North,Winter
+2024-05-17 00:00:00.000,105,Soap Bar,231,210,21,25,5250,Household,Soap,Central,Summer
+2024-05-18 00:00:00.000,101,Rice 5kg Bag,376,267,109,500,133500,Food,Rice,East,Autumn
+2024-05-18 00:00:00.000,102,Milk 1L,395,28,367,50,1400,Beverages,Milk,East,Autumn
+2024-05-18 00:00:00.000,103,Bread Loaf,111,58,53,40,2320,Food,Bakery,East,Spring
+2024-05-18 00:00:00.000,104,Eggs (12 pack),446,84,362,60,5040,Food,Eggs,North,Summer
+2024-05-18 00:00:00.000,105,Soap Bar,277,219,58,25,5475,Household,Soap,East,Autumn
+2024-05-19 00:00:00.000,101,Rice 5kg Bag,258,83,175,500,41500,Food,Rice,Central,Summer
+2024-05-19 00:00:00.000,102,Milk 1L,255,11,244,50,550,Beverages,Milk,South,Spring
+2024-05-19 00:00:00.000,103,Bread Loaf,105,8,97,40,320,Food,Bakery,East,Winter
+2024-05-19 00:00:00.000,104,Eggs (12 pack),315,198,117,60,11880,Food,Eggs,South,Autumn
+2024-05-19 00:00:00.000,105,Soap Bar,312,174,138,25,4350,Household,Soap,North,Spring
+2024-05-20 00:00:00.000,101,Rice 5kg Bag,108,97,11,500,48500,Food,Rice,North,Autumn
+2024-05-20 00:00:00.000,102,Milk 1L,499,121,378,50,6050,Beverages,Milk,Central,Spring
+2024-05-20 00:00:00.000,103,Bread Loaf,219,163,56,40,6520,Food,Bakery,East,Summer
+2024-05-20 00:00:00.000,104,Eggs (12 pack),334,195,139,60,11700,Food,Eggs,West,Spring
+2024-05-20 00:00:00.000,105,Soap Bar,394,205,189,25,5125,Household,Soap,South,Spring
+2024-05-21 00:00:00.000,101,Rice 5kg Bag,174,150,24,500,75000,Food,Rice,East,Spring
+2024-05-21 00:00:00.000,102,Milk 1L,360,311,49,50,15550,Beverages,Milk,East,Spring
+2024-05-21 00:00:00.000,103,Bread Loaf,493,298,195,40,11920,Food,Bakery,South,Spring
+2024-05-21 00:00:00.000,104,Eggs (12 pack),354,200,154,60,12000,Food,Eggs,South,Spring
+2024-05-21 00:00:00.000,105,Soap Bar,359,188,171,25,4700,Household,Soap,Central,Winter
+2024-05-22 00:00:00.000,101,Rice 5kg Bag,200,126,74,500,63000,Food,Rice,North,Autumn
+2024-05-22 00:00:00.000,102,Milk 1L,163,145,18,50,7250,Beverages,Milk,Central,Winter
+2024-05-22 00:00:00.000,103,Bread Loaf,165,111,54,40,4440,Food,Bakery,Central,Spring
+2024-05-22 00:00:00.000,104,Eggs (12 pack),228,216,12,60,12960,Food,Eggs,South,Spring
+2024-05-22 00:00:00.000,105,Soap Bar,316,157,159,25,3925,Household,Soap,East,Summer
+2024-05-23 00:00:00.000,101,Rice 5kg Bag,219,201,18,500,100500,Food,Rice,Central,Summer
+2024-05-23 00:00:00.000,102,Milk 1L,157,135,22,50,6750,Beverages,Milk,North,Winter
+2024-05-23 00:00:00.000,103,Bread Loaf,457,316,141,40,12640,Food,Bakery,North,Spring
+2024-05-23 00:00:00.000,104,Eggs (12 pack),325,133,192,60,7980,Food,Eggs,West,Autumn
+2024-05-23 00:00:00.000,105,Soap Bar,381,317,64,25,7925,Household,Soap,East,Spring
+2024-05-24 00:00:00.000,101,Rice 5kg Bag,230,83,147,500,41500,Food,Rice,South,Winter
+2024-05-24 00:00:00.000,102,Milk 1L,364,215,149,50,10750,Beverages,Milk,Central,Winter
+2024-05-24 00:00:00.000,103,Bread Loaf,489,304,185,40,12160,Food,Bakery,East,Winter
+2024-05-24 00:00:00.000,104,Eggs (12 pack),413,340,73,60,20400,Food,Eggs,North,Autumn
+2024-05-24 00:00:00.000,105,Soap Bar,244,54,190,25,1350,Household,Soap,North,Summer
+2024-05-25 00:00:00.000,101,Rice 5kg Bag,463,284,179,500,142000,Food,Rice,Central,Autumn
+2024-05-25 00:00:00.000,102,Milk 1L,304,152,152,50,7600,Beverages,Milk,Central,Summer
+2024-05-25 00:00:00.000,103,Bread Loaf,108,36,72,40,1440,Food,Bakery,South,Autumn
+2024-05-25 00:00:00.000,104,Eggs (12 pack),193,136,57,60,8160,Food,Eggs,West,Autumn
+2024-05-25 00:00:00.000,105,Soap Bar,242,172,70,25,4300,Household,Soap,West,Spring
+2024-05-26 00:00:00.000,101,Rice 5kg Bag,424,384,40,500,192000,Food,Rice,Central,Autumn
+2024-05-26 00:00:00.000,102,Milk 1L,440,304,136,50,15200,Beverages,Milk,East,Summer
+2024-05-26 00:00:00.000,103,Bread Loaf,202,112,90,40,4480,Food,Bakery,West,Autumn
+2024-05-26 00:00:00.000,104,Eggs (12 pack),165,110,55,60,6600,Food,Eggs,Central,Summer
+2024-05-26 00:00:00.000,105,Soap Bar,159,23,136,25,575,Household,Soap,South,Spring
+2024-05-27 00:00:00.000,101,Rice 5kg Bag,419,168,251,500,84000,Food,Rice,Central,Autumn
+2024-05-27 00:00:00.000,102,Milk 1L,393,72,321,50,3600,Beverages,Milk,South,Summer
+2024-05-27 00:00:00.000,103,Bread Loaf,314,4,310,40,160,Food,Bakery,East,Summer
+2024-05-27 00:00:00.000,104,Eggs (12 pack),191,153,38,60,9180,Food,Eggs,North,Spring
+2024-05-27 00:00:00.000,105,Soap Bar,410,100,310,25,2500,Household,Soap,West,Spring
+2024-05-28 00:00:00.000,101,Rice 5kg Bag,437,88,349,500,44000,Food,Rice,Central,Autumn
+2024-05-28 00:00:00.000,102,Milk 1L,226,178,48,50,8900,Beverages,Milk,East,Winter
+2024-05-28 00:00:00.000,103,Bread Loaf,329,286,43,40,11440,Food,Bakery,West,Spring
+2024-05-28 00:00:00.000,104,Eggs (12 pack),116,50,66,60,3000,Food,Eggs,South,Spring
+2024-05-28 00:00:00.000,105,Soap Bar,329,245,84,25,6125,Household,Soap,North,Autumn
+2024-05-29 00:00:00.000,101,Rice 5kg Bag,407,396,11,500,198000,Food,Rice,West,Autumn
+2024-05-29 00:00:00.000,102,Milk 1L,167,138,29,50,6900,Beverages,Milk,Central,Spring
+2024-05-29 00:00:00.000,103,Bread Loaf,325,20,305,40,800,Food,Bakery,West,Spring
+2024-05-29 00:00:00.000,104,Eggs (12 pack),386,62,324,60,3720,Food,Eggs,Central,Autumn
+2024-05-29 00:00:00.000,105,Soap Bar,279,265,14,25,6625,Household,Soap,East,Autumn
+2024-05-30 00:00:00.000,101,Rice 5kg Bag,116,22,94,500,11000,Food,Rice,East,Spring
+2024-05-30 00:00:00.000,102,Milk 1L,106,102,4,50,5100,Beverages,Milk,Central,Spring
+2024-05-30 00:00:00.000,103,Bread Loaf,395,329,66,40,13160,Food,Bakery,South,Autumn
+2024-05-30 00:00:00.000,104,Eggs (12 pack),454,239,215,60,14340,Food,Eggs,West,Autumn
+2024-05-30 00:00:00.000,105,Soap Bar,141,120,21,25,3000,Household,Soap,West,Winter
+2024-05-31 00:00:00.000,101,Rice 5kg Bag,437,212,225,500,106000,Food,Rice,South,Spring
+2024-05-31 00:00:00.000,102,Milk 1L,395,29,366,50,1450,Beverages,Milk,North,Summer
+2024-05-31 00:00:00.000,103,Bread Loaf,410,106,304,40,4240,Food,Bakery,East,Autumn
+2024-05-31 00:00:00.000,104,Eggs (12 pack),458,279,179,60,16740,Food,Eggs,Central,Summer
+2024-05-31 00:00:00.000,105,Soap Bar,343,183,160,25,4575,Household,Soap,Central,Autumn
+2024-06-01 00:00:00.000,101,Rice 5kg Bag,254,2,252,500,1000,Food,Rice,North,Autumn
+2024-06-01 00:00:00.000,102,Milk 1L,222,179,43,50,8950,Beverages,Milk,Central,Autumn
+2024-06-01 00:00:00.000,103,Bread Loaf,330,142,188,40,5680,Food,Bakery,East,Summer
+2024-06-01 00:00:00.000,104,Eggs (12 pack),134,102,32,60,6120,Food,Eggs,Central,Summer
+2024-06-01 00:00:00.000,105,Soap Bar,432,246,186,25,6150,Household,Soap,West,Winter
+2024-06-02 00:00:00.000,101,Rice 5kg Bag,338,40,298,500,20000,Food,Rice,West,Winter
+2024-06-02 00:00:00.000,102,Milk 1L,172,53,119,50,2650,Beverages,Milk,North,Spring
+2024-06-02 00:00:00.000,103,Bread Loaf,317,241,76,40,9640,Food,Bakery,South,Winter
+2024-06-02 00:00:00.000,104,Eggs (12 pack),169,136,33,60,8160,Food,Eggs,South,Summer
+2024-06-02 00:00:00.000,105,Soap Bar,272,23,249,25,575,Household,Soap,West,Summer
+2024-06-03 00:00:00.000,101,Rice 5kg Bag,127,14,113,500,7000,Food,Rice,East,Summer
+2024-06-03 00:00:00.000,102,Milk 1L,351,276,75,50,13800,Beverages,Milk,South,Summer
+2024-06-03 00:00:00.000,103,Bread Loaf,103,98,5,40,3920,Food,Bakery,Central,Autumn
+2024-06-03 00:00:00.000,104,Eggs (12 pack),367,67,300,60,4020,Food,Eggs,South,Spring
+2024-06-03 00:00:00.000,105,Soap Bar,234,219,15,25,5475,Household,Soap,Central,Summer
+2024-06-04 00:00:00.000,101,Rice 5kg Bag,479,21,458,500,10500,Food,Rice,South,Summer
+2024-06-04 00:00:00.000,102,Milk 1L,342,248,94,50,12400,Beverages,Milk,Central,Summer
+2024-06-04 00:00:00.000,103,Bread Loaf,346,324,22,40,12960,Food,Bakery,Central,Autumn
+2024-06-04 00:00:00.000,104,Eggs (12 pack),376,365,11,60,21900,Food,Eggs,South,Autumn
+2024-06-04 00:00:00.000,105,Soap Bar,167,83,84,25,2075,Household,Soap,Central,Autumn
+2024-06-05 00:00:00.000,101,Rice 5kg Bag,397,19,378,500,9500,Food,Rice,Central,Spring
+2024-06-05 00:00:00.000,102,Milk 1L,379,42,337,50,2100,Beverages,Milk,West,Winter
+2024-06-05 00:00:00.000,103,Bread Loaf,310,286,24,40,11440,Food,Bakery,South,Spring
+2024-06-05 00:00:00.000,104,Eggs (12 pack),319,1,318,60,60,Food,Eggs,East,Autumn
+2024-06-05 00:00:00.000,105,Soap Bar,167,68,99,25,1700,Household,Soap,North,Spring
+2024-06-06 00:00:00.000,101,Rice 5kg Bag,483,97,386,500,48500,Food,Rice,North,Spring
+2024-06-06 00:00:00.000,102,Milk 1L,263,165,98,50,8250,Beverages,Milk,Central,Winter
+2024-06-06 00:00:00.000,103,Bread Loaf,148,53,95,40,2120,Food,Bakery,South,Autumn
+2024-06-06 00:00:00.000,104,Eggs (12 pack),457,267,190,60,16020,Food,Eggs,East,Winter
+2024-06-06 00:00:00.000,105,Soap Bar,176,156,20,25,3900,Household,Soap,East,Spring
+2024-06-07 00:00:00.000,101,Rice 5kg Bag,247,166,81,500,83000,Food,Rice,Central,Autumn
+2024-06-07 00:00:00.000,102,Milk 1L,461,82,379,50,4100,Beverages,Milk,North,Summer
+2024-06-07 00:00:00.000,103,Bread Loaf,359,329,30,40,13160,Food,Bakery,East,Autumn
+2024-06-07 00:00:00.000,104,Eggs (12 pack),248,90,158,60,5400,Food,Eggs,South,Summer
+2024-06-07 00:00:00.000,105,Soap Bar,365,35,330,25,875,Household,Soap,East,Autumn
+2024-06-08 00:00:00.000,101,Rice 5kg Bag,332,233,99,500,116500,Food,Rice,South,Spring
+2024-06-08 00:00:00.000,102,Milk 1L,342,280,62,50,14000,Beverages,Milk,East,Winter
+2024-06-08 00:00:00.000,103,Bread Loaf,474,213,261,40,8520,Food,Bakery,Central,Winter
+2024-06-08 00:00:00.000,104,Eggs (12 pack),262,204,58,60,12240,Food,Eggs,East,Spring
+2024-06-08 00:00:00.000,105,Soap Bar,324,57,267,25,1425,Household,Soap,West,Autumn
+2024-06-09 00:00:00.000,101,Rice 5kg Bag,348,31,317,500,15500,Food,Rice,East,Spring
+2024-06-09 00:00:00.000,102,Milk 1L,109,95,14,50,4750,Beverages,Milk,South,Autumn
+2024-06-09 00:00:00.000,103,Bread Loaf,190,44,146,40,1760,Food,Bakery,North,Autumn
+2024-06-09 00:00:00.000,104,Eggs (12 pack),408,253,155,60,15180,Food,Eggs,West,Autumn
+2024-06-09 00:00:00.000,105,Soap Bar,432,245,187,25,6125,Household,Soap,West,Autumn
+2024-06-10 00:00:00.000,101,Rice 5kg Bag,390,118,272,500,59000,Food,Rice,South,Autumn
+2024-06-10 00:00:00.000,102,Milk 1L,364,129,235,50,6450,Beverages,Milk,West,Spring
+2024-06-10 00:00:00.000,103,Bread Loaf,441,407,34,40,16280,Food,Bakery,West,Spring
+2024-06-10 00:00:00.000,104,Eggs (12 pack),258,52,206,60,3120,Food,Eggs,North,Autumn
+2024-06-10 00:00:00.000,105,Soap Bar,426,179,247,25,4475,Household,Soap,South,Winter
+2024-06-11 00:00:00.000,101,Rice 5kg Bag,373,2,371,500,1000,Food,Rice,North,Summer
+2024-06-11 00:00:00.000,102,Milk 1L,469,133,336,50,6650,Beverages,Milk,Central,Autumn
+2024-06-11 00:00:00.000,103,Bread Loaf,221,172,49,40,6880,Food,Bakery,North,Spring
+2024-06-11 00:00:00.000,104,Eggs (12 pack),286,65,221,60,3900,Food,Eggs,West,Winter
+2024-06-11 00:00:00.000,105,Soap Bar,220,26,194,25,650,Household,Soap,South,Summer
+2024-06-12 00:00:00.000,101,Rice 5kg Bag,224,57,167,500,28500,Food,Rice,East,Winter
+2024-06-12 00:00:00.000,102,Milk 1L,131,4,127,50,200,Beverages,Milk,East,Winter
+2024-06-12 00:00:00.000,103,Bread Loaf,382,248,134,40,9920,Food,Bakery,East,Autumn
+2024-06-12 00:00:00.000,104,Eggs (12 pack),389,126,263,60,7560,Food,Eggs,South,Summer
+2024-06-12 00:00:00.000,105,Soap Bar,253,125,128,25,3125,Household,Soap,East,Autumn
+2024-06-13 00:00:00.000,101,Rice 5kg Bag,131,119,12,500,59500,Food,Rice,Central,Summer
+2024-06-13 00:00:00.000,102,Milk 1L,221,42,179,50,2100,Beverages,Milk,East,Winter
+2024-06-13 00:00:00.000,103,Bread Loaf,473,260,213,40,10400,Food,Bakery,East,Autumn
+2024-06-13 00:00:00.000,104,Eggs (12 pack),296,212,84,60,12720,Food,Eggs,East,Summer
+2024-06-13 00:00:00.000,105,Soap Bar,118,44,74,25,1100,Household,Soap,South,Summer
+2024-06-14 00:00:00.000,101,Rice 5kg Bag,175,58,117,500,29000,Food,Rice,West,Summer
+2024-06-14 00:00:00.000,102,Milk 1L,105,98,7,50,4900,Beverages,Milk,Central,Summer
+2024-06-14 00:00:00.000,103,Bread Loaf,288,258,30,40,10320,Food,Bakery,Central,Autumn
+2024-06-14 00:00:00.000,104,Eggs (12 pack),108,18,90,60,1080,Food,Eggs,North,Autumn
+2024-06-14 00:00:00.000,105,Soap Bar,326,150,176,25,3750,Household,Soap,West,Summer
+2024-06-15 00:00:00.000,101,Rice 5kg Bag,168,54,114,500,27000,Food,Rice,North,Autumn
+2024-06-15 00:00:00.000,102,Milk 1L,124,119,5,50,5950,Beverages,Milk,South,Spring
+2024-06-15 00:00:00.000,103,Bread Loaf,427,54,373,40,2160,Food,Bakery,South,Autumn
+2024-06-15 00:00:00.000,104,Eggs (12 pack),213,130,83,60,7800,Food,Eggs,East,Spring
+2024-06-15 00:00:00.000,105,Soap Bar,259,120,139,25,3000,Household,Soap,North,Summer
+2024-06-16 00:00:00.000,101,Rice 5kg Bag,439,372,67,500,186000,Food,Rice,East,Summer
+2024-06-16 00:00:00.000,102,Milk 1L,490,404,86,50,20200,Beverages,Milk,East,Spring
+2024-06-16 00:00:00.000,103,Bread Loaf,401,190,211,40,7600,Food,Bakery,West,Winter
+2024-06-16 00:00:00.000,104,Eggs (12 pack),494,51,443,60,3060,Food,Eggs,South,Autumn
+2024-06-16 00:00:00.000,105,Soap Bar,272,46,226,25,1150,Household,Soap,South,Spring
+2024-06-17 00:00:00.000,101,Rice 5kg Bag,104,50,54,500,25000,Food,Rice,North,Spring
+2024-06-17 00:00:00.000,102,Milk 1L,269,5,264,50,250,Beverages,Milk,East,Autumn
+2024-06-17 00:00:00.000,103,Bread Loaf,467,407,60,40,16280,Food,Bakery,West,Winter
+2024-06-17 00:00:00.000,104,Eggs (12 pack),267,247,20,60,14820,Food,Eggs,South,Winter
+2024-06-17 00:00:00.000,105,Soap Bar,139,52,87,25,1300,Household,Soap,South,Spring
+2024-06-18 00:00:00.000,101,Rice 5kg Bag,282,137,145,500,68500,Food,Rice,West,Winter
+2024-06-18 00:00:00.000,102,Milk 1L,340,160,180,50,8000,Beverages,Milk,North,Autumn
+2024-06-18 00:00:00.000,103,Bread Loaf,217,80,137,40,3200,Food,Bakery,West,Summer
+2024-06-18 00:00:00.000,104,Eggs (12 pack),467,295,172,60,17700,Food,Eggs,East,Spring
+2024-06-18 00:00:00.000,105,Soap Bar,282,183,99,25,4575,Household,Soap,South,Autumn
+2024-06-19 00:00:00.000,101,Rice 5kg Bag,233,105,128,500,52500,Food,Rice,East,Autumn
+2024-06-19 00:00:00.000,102,Milk 1L,301,127,174,50,6350,Beverages,Milk,East,Summer
+2024-06-19 00:00:00.000,103,Bread Loaf,222,181,41,40,7240,Food,Bakery,East,Autumn
+2024-06-19 00:00:00.000,104,Eggs (12 pack),103,12,91,60,720,Food,Eggs,East,Winter
+2024-06-19 00:00:00.000,105,Soap Bar,258,103,155,25,2575,Household,Soap,Central,Spring
+2024-06-20 00:00:00.000,101,Rice 5kg Bag,486,342,144,500,171000,Food,Rice,East,Summer
+2024-06-20 00:00:00.000,102,Milk 1L,457,58,399,50,2900,Beverages,Milk,Central,Autumn
+2024-06-20 00:00:00.000,103,Bread Loaf,166,147,19,40,5880,Food,Bakery,West,Spring
+2024-06-20 00:00:00.000,104,Eggs (12 pack),470,211,259,60,12660,Food,Eggs,South,Winter
+2024-06-20 00:00:00.000,105,Soap Bar,251,78,173,25,1950,Household,Soap,South,Winter
+2024-06-21 00:00:00.000,101,Rice 5kg Bag,488,39,449,500,19500,Food,Rice,East,Summer
+2024-06-21 00:00:00.000,102,Milk 1L,443,360,83,50,18000,Beverages,Milk,East,Spring
+2024-06-21 00:00:00.000,103,Bread Loaf,443,141,302,40,5640,Food,Bakery,North,Spring
+2024-06-21 00:00:00.000,104,Eggs (12 pack),485,116,369,60,6960,Food,Eggs,East,Autumn
+2024-06-21 00:00:00.000,105,Soap Bar,269,201,68,25,5025,Household,Soap,West,Spring
+2024-06-22 00:00:00.000,101,Rice 5kg Bag,215,19,196,500,9500,Food,Rice,East,Summer
+2024-06-22 00:00:00.000,102,Milk 1L,327,244,83,50,12200,Beverages,Milk,Central,Winter
+2024-06-22 00:00:00.000,103,Bread Loaf,303,302,1,40,12080,Food,Bakery,Central,Winter
+2024-06-22 00:00:00.000,104,Eggs (12 pack),296,42,254,60,2520,Food,Eggs,North,Winter
+2024-06-22 00:00:00.000,105,Soap Bar,268,239,29,25,5975,Household,Soap,South,Summer
+2024-06-23 00:00:00.000,101,Rice 5kg Bag,484,463,21,500,231500,Food,Rice,North,Spring
+2024-06-23 00:00:00.000,102,Milk 1L,430,128,302,50,6400,Beverages,Milk,East,Summer
+2024-06-23 00:00:00.000,103,Bread Loaf,470,16,454,40,640,Food,Bakery,East,Summer
+2024-06-23 00:00:00.000,104,Eggs (12 pack),194,117,77,60,7020,Food,Eggs,East,Spring
+2024-06-23 00:00:00.000,105,Soap Bar,252,223,29,25,5575,Household,Soap,South,Winter
+2024-06-24 00:00:00.000,101,Rice 5kg Bag,333,76,257,500,38000,Food,Rice,East,Summer
+2024-06-24 00:00:00.000,102,Milk 1L,246,39,207,50,1950,Beverages,Milk,South,Autumn
+2024-06-24 00:00:00.000,103,Bread Loaf,187,32,155,40,1280,Food,Bakery,East,Autumn
+2024-06-24 00:00:00.000,104,Eggs (12 pack),357,223,134,60,13380,Food,Eggs,North,Autumn
+2024-06-24 00:00:00.000,105,Soap Bar,233,114,119,25,2850,Household,Soap,West,Autumn
+2024-06-25 00:00:00.000,101,Rice 5kg Bag,251,101,150,500,50500,Food,Rice,East,Winter
+2024-06-25 00:00:00.000,102,Milk 1L,179,30,149,50,1500,Beverages,Milk,South,Summer
+2024-06-25 00:00:00.000,103,Bread Loaf,375,58,317,40,2320,Food,Bakery,West,Autumn
+2024-06-25 00:00:00.000,104,Eggs (12 pack),180,153,27,60,9180,Food,Eggs,West,Autumn
+2024-06-25 00:00:00.000,105,Soap Bar,315,95,220,25,2375,Household,Soap,West,Winter
+2024-06-26 00:00:00.000,101,Rice 5kg Bag,364,22,342,500,11000,Food,Rice,South,Summer
+2024-06-26 00:00:00.000,102,Milk 1L,475,269,206,50,13450,Beverages,Milk,Central,Spring
+2024-06-26 00:00:00.000,103,Bread Loaf,319,274,45,40,10960,Food,Bakery,East,Winter
+2024-06-26 00:00:00.000,104,Eggs (12 pack),474,59,415,60,3540,Food,Eggs,South,Summer
+2024-06-26 00:00:00.000,105,Soap Bar,200,128,72,25,3200,Household,Soap,Central,Autumn
+2024-06-27 00:00:00.000,101,Rice 5kg Bag,125,118,7,500,59000,Food,Rice,North,Summer
+2024-06-27 00:00:00.000,102,Milk 1L,172,86,86,50,4300,Beverages,Milk,Central,Winter
+2024-06-27 00:00:00.000,103,Bread Loaf,115,28,87,40,1120,Food,Bakery,Central,Spring
+2024-06-27 00:00:00.000,104,Eggs (12 pack),112,49,63,60,2940,Food,Eggs,West,Winter
+2024-06-27 00:00:00.000,105,Soap Bar,423,358,65,25,8950,Household,Soap,East,Winter
+2024-06-28 00:00:00.000,101,Rice 5kg Bag,134,130,4,500,65000,Food,Rice,Central,Summer
+2024-06-28 00:00:00.000,102,Milk 1L,204,141,63,50,7050,Beverages,Milk,East,Spring
+2024-06-28 00:00:00.000,103,Bread Loaf,123,122,1,40,4880,Food,Bakery,North,Spring
+2024-06-28 00:00:00.000,104,Eggs (12 pack),414,273,141,60,16380,Food,Eggs,West,Winter
+2024-06-28 00:00:00.000,105,Soap Bar,316,137,179,25,3425,Household,Soap,Central,Spring
+2024-06-29 00:00:00.000,101,Rice 5kg Bag,471,36,435,500,18000,Food,Rice,East,Spring
+2024-06-29 00:00:00.000,102,Milk 1L,247,69,178,50,3450,Beverages,Milk,East,Spring
+2024-06-29 00:00:00.000,103,Bread Loaf,245,130,115,40,5200,Food,Bakery,North,Spring
+2024-06-29 00:00:00.000,104,Eggs (12 pack),418,2,416,60,120,Food,Eggs,Central,Autumn
+2024-06-29 00:00:00.000,105,Soap Bar,480,335,145,25,8375,Household,Soap,East,Summer
+2024-06-30 00:00:00.000,101,Rice 5kg Bag,476,51,425,500,25500,Food,Rice,North,Spring
+2024-06-30 00:00:00.000,102,Milk 1L,148,90,58,50,4500,Beverages,Milk,South,Winter
+2024-06-30 00:00:00.000,103,Bread Loaf,371,31,340,40,1240,Food,Bakery,East,Summer
+2024-06-30 00:00:00.000,104,Eggs (12 pack),357,37,320,60,2220,Food,Eggs,East,Winter
+2024-06-30 00:00:00.000,105,Soap Bar,183,0,183,25,0,Household,Soap,South,Winter
+2024-07-01 00:00:00.000,101,Rice 5kg Bag,451,221,230,500,110500,Food,Rice,West,Autumn
+2024-07-01 00:00:00.000,102,Milk 1L,287,59,228,50,2950,Beverages,Milk,North,Summer
+2024-07-01 00:00:00.000,103,Bread Loaf,144,132,12,40,5280,Food,Bakery,South,Winter
+2024-07-01 00:00:00.000,104,Eggs (12 pack),458,321,137,60,19260,Food,Eggs,West,Spring
+2024-07-01 00:00:00.000,105,Soap Bar,299,225,74,25,5625,Household,Soap,West,Winter
+2024-07-02 00:00:00.000,101,Rice 5kg Bag,137,52,85,500,26000,Food,Rice,North,Winter
+2024-07-02 00:00:00.000,102,Milk 1L,232,20,212,50,1000,Beverages,Milk,Central,Summer
+2024-07-02 00:00:00.000,103,Bread Loaf,343,302,41,40,12080,Food,Bakery,East,Winter
+2024-07-02 00:00:00.000,104,Eggs (12 pack),165,42,123,60,2520,Food,Eggs,Central,Summer
+2024-07-02 00:00:00.000,105,Soap Bar,355,124,231,25,3100,Household,Soap,North,Summer
+2024-07-03 00:00:00.000,101,Rice 5kg Bag,329,260,69,500,130000,Food,Rice,Central,Winter
+2024-07-03 00:00:00.000,102,Milk 1L,244,69,175,50,3450,Beverages,Milk,South,Winter
+2024-07-03 00:00:00.000,103,Bread Loaf,493,141,352,40,5640,Food,Bakery,Central,Spring
+2024-07-03 00:00:00.000,104,Eggs (12 pack),372,66,306,60,3960,Food,Eggs,East,Winter
+2024-07-03 00:00:00.000,105,Soap Bar,228,79,149,25,1975,Household,Soap,North,Winter
+2024-07-04 00:00:00.000,101,Rice 5kg Bag,256,242,14,500,121000,Food,Rice,East,Autumn
+2024-07-04 00:00:00.000,102,Milk 1L,435,288,147,50,14400,Beverages,Milk,South,Winter
+2024-07-04 00:00:00.000,103,Bread Loaf,155,98,57,40,3920,Food,Bakery,Central,Autumn
+2024-07-04 00:00:00.000,104,Eggs (12 pack),498,384,114,60,23040,Food,Eggs,West,Summer
+2024-07-04 00:00:00.000,105,Soap Bar,486,410,76,25,10250,Household,Soap,North,Winter
+2024-07-05 00:00:00.000,101,Rice 5kg Bag,248,100,148,500,50000,Food,Rice,Central,Winter
+2024-07-05 00:00:00.000,102,Milk 1L,157,103,54,50,5150,Beverages,Milk,East,Spring
+2024-07-05 00:00:00.000,103,Bread Loaf,371,280,91,40,11200,Food,Bakery,East,Spring
+2024-07-05 00:00:00.000,104,Eggs (12 pack),287,234,53,60,14040,Food,Eggs,West,Winter
+2024-07-05 00:00:00.000,105,Soap Bar,277,86,191,25,2150,Household,Soap,Central,Spring
+2024-07-06 00:00:00.000,101,Rice 5kg Bag,278,185,93,500,92500,Food,Rice,South,Spring
+2024-07-06 00:00:00.000,102,Milk 1L,156,59,97,50,2950,Beverages,Milk,West,Summer
+2024-07-06 00:00:00.000,103,Bread Loaf,471,373,98,40,14920,Food,Bakery,North,Autumn
+2024-07-06 00:00:00.000,104,Eggs (12 pack),301,234,67,60,14040,Food,Eggs,North,Winter
+2024-07-06 00:00:00.000,105,Soap Bar,177,21,156,25,525,Household,Soap,South,Spring
+2024-07-07 00:00:00.000,101,Rice 5kg Bag,191,126,65,500,63000,Food,Rice,East,Autumn
+2024-07-07 00:00:00.000,102,Milk 1L,283,76,207,50,3800,Beverages,Milk,North,Autumn
+2024-07-07 00:00:00.000,103,Bread Loaf,362,175,187,40,7000,Food,Bakery,East,Autumn
+2024-07-07 00:00:00.000,104,Eggs (12 pack),242,3,239,60,180,Food,Eggs,North,Autumn
+2024-07-07 00:00:00.000,105,Soap Bar,489,7,482,25,175,Household,Soap,Central,Winter
+2024-07-08 00:00:00.000,101,Rice 5kg Bag,490,60,430,500,30000,Food,Rice,West,Spring
+2024-07-08 00:00:00.000,102,Milk 1L,221,126,95,50,6300,Beverages,Milk,West,Summer
+2024-07-08 00:00:00.000,103,Bread Loaf,346,164,182,40,6560,Food,Bakery,Central,Autumn
+2024-07-08 00:00:00.000,104,Eggs (12 pack),451,135,316,60,8100,Food,Eggs,West,Spring
+2024-07-08 00:00:00.000,105,Soap Bar,456,326,130,25,8150,Household,Soap,South,Autumn
+2024-07-09 00:00:00.000,101,Rice 5kg Bag,356,135,221,500,67500,Food,Rice,South,Winter
+2024-07-09 00:00:00.000,102,Milk 1L,479,117,362,50,5850,Beverages,Milk,South,Winter
+2024-07-09 00:00:00.000,103,Bread Loaf,373,158,215,40,6320,Food,Bakery,North,Autumn
+2024-07-09 00:00:00.000,104,Eggs (12 pack),135,22,113,60,1320,Food,Eggs,East,Autumn
+2024-07-09 00:00:00.000,105,Soap Bar,476,269,207,25,6725,Household,Soap,South,Summer
+2024-07-10 00:00:00.000,101,Rice 5kg Bag,159,88,71,500,44000,Food,Rice,East,Autumn
+2024-07-10 00:00:00.000,102,Milk 1L,474,113,361,50,5650,Beverages,Milk,West,Autumn
+2024-07-10 00:00:00.000,103,Bread Loaf,254,203,51,40,8120,Food,Bakery,East,Winter
+2024-07-10 00:00:00.000,104,Eggs (12 pack),466,175,291,60,10500,Food,Eggs,North,Autumn
+2024-07-10 00:00:00.000,105,Soap Bar,346,106,240,25,2650,Household,Soap,North,Winter
+2024-07-11 00:00:00.000,101,Rice 5kg Bag,210,144,66,500,72000,Food,Rice,North,Winter
+2024-07-11 00:00:00.000,102,Milk 1L,212,97,115,50,4850,Beverages,Milk,South,Autumn
+2024-07-11 00:00:00.000,103,Bread Loaf,412,65,347,40,2600,Food,Bakery,West,Autumn
+2024-07-11 00:00:00.000,104,Eggs (12 pack),184,4,180,60,240,Food,Eggs,East,Summer
+2024-07-11 00:00:00.000,105,Soap Bar,227,76,151,25,1900,Household,Soap,South,Spring
+2024-07-12 00:00:00.000,101,Rice 5kg Bag,253,47,206,500,23500,Food,Rice,South,Spring
+2024-07-12 00:00:00.000,102,Milk 1L,471,219,252,50,10950,Beverages,Milk,Central,Summer
+2024-07-12 00:00:00.000,103,Bread Loaf,472,138,334,40,5520,Food,Bakery,North,Winter
+2024-07-12 00:00:00.000,104,Eggs (12 pack),134,131,3,60,7860,Food,Eggs,West,Autumn
+2024-07-12 00:00:00.000,105,Soap Bar,135,13,122,25,325,Household,Soap,Central,Spring
+2024-07-13 00:00:00.000,101,Rice 5kg Bag,476,30,446,500,15000,Food,Rice,East,Winter
+2024-07-13 00:00:00.000,102,Milk 1L,213,59,154,50,2950,Beverages,Milk,Central,Autumn
+2024-07-13 00:00:00.000,103,Bread Loaf,384,245,139,40,9800,Food,Bakery,North,Winter
+2024-07-13 00:00:00.000,104,Eggs (12 pack),481,391,90,60,23460,Food,Eggs,West,Winter
+2024-07-13 00:00:00.000,105,Soap Bar,330,19,311,25,475,Household,Soap,North,Winter
+2024-07-14 00:00:00.000,101,Rice 5kg Bag,183,11,172,500,5500,Food,Rice,North,Autumn
+2024-07-14 00:00:00.000,102,Milk 1L,139,124,15,50,6200,Beverages,Milk,East,Spring
+2024-07-14 00:00:00.000,103,Bread Loaf,400,373,27,40,14920,Food,Bakery,East,Summer
+2024-07-14 00:00:00.000,104,Eggs (12 pack),377,155,222,60,9300,Food,Eggs,East,Winter
+2024-07-14 00:00:00.000,105,Soap Bar,250,86,164,25,2150,Household,Soap,North,Winter
+2024-07-15 00:00:00.000,101,Rice 5kg Bag,460,101,359,500,50500,Food,Rice,North,Autumn
+2024-07-15 00:00:00.000,102,Milk 1L,439,51,388,50,2550,Beverages,Milk,South,Autumn
+2024-07-15 00:00:00.000,103,Bread Loaf,121,83,38,40,3320,Food,Bakery,Central,Winter
+2024-07-15 00:00:00.000,104,Eggs (12 pack),147,48,99,60,2880,Food,Eggs,North,Spring
+2024-07-15 00:00:00.000,105,Soap Bar,183,13,170,25,325,Household,Soap,East,Spring
+2024-07-16 00:00:00.000,101,Rice 5kg Bag,126,2,124,500,1000,Food,Rice,West,Summer
+2024-07-16 00:00:00.000,102,Milk 1L,276,67,209,50,3350,Beverages,Milk,South,Summer
+2024-07-16 00:00:00.000,103,Bread Loaf,382,299,83,40,11960,Food,Bakery,North,Summer
+2024-07-16 00:00:00.000,104,Eggs (12 pack),167,3,164,60,180,Food,Eggs,East,Spring
+2024-07-16 00:00:00.000,105,Soap Bar,189,141,48,25,3525,Household,Soap,South,Winter
+2024-07-17 00:00:00.000,101,Rice 5kg Bag,479,222,257,500,111000,Food,Rice,East,Spring
+2024-07-17 00:00:00.000,102,Milk 1L,301,112,189,50,5600,Beverages,Milk,Central,Spring
+2024-07-17 00:00:00.000,103,Bread Loaf,279,192,87,40,7680,Food,Bakery,North,Spring
+2024-07-17 00:00:00.000,104,Eggs (12 pack),480,313,167,60,18780,Food,Eggs,North,Autumn
+2024-07-17 00:00:00.000,105,Soap Bar,255,50,205,25,1250,Household,Soap,East,Summer
+2024-07-18 00:00:00.000,101,Rice 5kg Bag,386,152,234,500,76000,Food,Rice,South,Autumn
+2024-07-18 00:00:00.000,102,Milk 1L,174,145,29,50,7250,Beverages,Milk,West,Winter
+2024-07-18 00:00:00.000,103,Bread Loaf,319,46,273,40,1840,Food,Bakery,East,Autumn
+2024-07-18 00:00:00.000,104,Eggs (12 pack),405,255,150,60,15300,Food,Eggs,East,Winter
+2024-07-18 00:00:00.000,105,Soap Bar,390,98,292,25,2450,Household,Soap,North,Autumn
+2024-07-19 00:00:00.000,101,Rice 5kg Bag,291,99,192,500,49500,Food,Rice,West,Summer
+2024-07-19 00:00:00.000,102,Milk 1L,475,313,162,50,15650,Beverages,Milk,North,Spring
+2024-07-19 00:00:00.000,103,Bread Loaf,462,298,164,40,11920,Food,Bakery,South,Spring
+2024-07-19 00:00:00.000,104,Eggs (12 pack),165,153,12,60,9180,Food,Eggs,South,Spring
+2024-07-19 00:00:00.000,105,Soap Bar,237,62,175,25,1550,Household,Soap,Central,Winter
+2024-07-20 00:00:00.000,101,Rice 5kg Bag,256,227,29,500,113500,Food,Rice,South,Spring
+2024-07-20 00:00:00.000,102,Milk 1L,470,65,405,50,3250,Beverages,Milk,South,Winter
+2024-07-20 00:00:00.000,103,Bread Loaf,468,315,153,40,12600,Food,Bakery,West,Spring
+2024-07-20 00:00:00.000,104,Eggs (12 pack),414,202,212,60,12120,Food,Eggs,Central,Spring
+2024-07-20 00:00:00.000,105,Soap Bar,143,113,30,25,2825,Household,Soap,East,Autumn
+2024-07-21 00:00:00.000,101,Rice 5kg Bag,137,87,50,500,43500,Food,Rice,North,Summer
+2024-07-21 00:00:00.000,102,Milk 1L,227,204,23,50,10200,Beverages,Milk,East,Spring
+2024-07-21 00:00:00.000,103,Bread Loaf,207,54,153,40,2160,Food,Bakery,West,Spring
+2024-07-21 00:00:00.000,104,Eggs (12 pack),474,24,450,60,1440,Food,Eggs,South,Autumn
+2024-07-21 00:00:00.000,105,Soap Bar,249,165,84,25,4125,Household,Soap,South,Spring
+2024-07-22 00:00:00.000,101,Rice 5kg Bag,401,142,259,500,71000,Food,Rice,Central,Winter
+2024-07-22 00:00:00.000,102,Milk 1L,308,11,297,50,550,Beverages,Milk,East,Winter
+2024-07-22 00:00:00.000,103,Bread Loaf,215,206,9,40,8240,Food,Bakery,South,Autumn
+2024-07-22 00:00:00.000,104,Eggs (12 pack),309,180,129,60,10800,Food,Eggs,South,Autumn
+2024-07-22 00:00:00.000,105,Soap Bar,379,79,300,25,1975,Household,Soap,South,Summer
+2024-07-23 00:00:00.000,101,Rice 5kg Bag,494,390,104,500,195000,Food,Rice,North,Spring
+2024-07-23 00:00:00.000,102,Milk 1L,401,121,280,50,6050,Beverages,Milk,North,Summer
+2024-07-23 00:00:00.000,103,Bread Loaf,469,434,35,40,17360,Food,Bakery,East,Summer
+2024-07-23 00:00:00.000,104,Eggs (12 pack),437,194,243,60,11640,Food,Eggs,North,Spring
+2024-07-23 00:00:00.000,105,Soap Bar,395,70,325,25,1750,Household,Soap,South,Summer
+2024-07-24 00:00:00.000,101,Rice 5kg Bag,456,308,148,500,154000,Food,Rice,West,Summer
+2024-07-24 00:00:00.000,102,Milk 1L,173,68,105,50,3400,Beverages,Milk,South,Summer
+2024-07-24 00:00:00.000,103,Bread Loaf,427,270,157,40,10800,Food,Bakery,North,Autumn
+2024-07-24 00:00:00.000,104,Eggs (12 pack),194,181,13,60,10860,Food,Eggs,North,Winter
+2024-07-24 00:00:00.000,105,Soap Bar,194,171,23,25,4275,Household,Soap,East,Spring
+2024-07-25 00:00:00.000,101,Rice 5kg Bag,459,217,242,500,108500,Food,Rice,Central,Autumn
+2024-07-25 00:00:00.000,102,Milk 1L,133,51,82,50,2550,Beverages,Milk,South,Winter
+2024-07-25 00:00:00.000,103,Bread Loaf,403,87,316,40,3480,Food,Bakery,West,Winter
+2024-07-25 00:00:00.000,104,Eggs (12 pack),363,97,266,60,5820,Food,Eggs,North,Autumn
+2024-07-25 00:00:00.000,105,Soap Bar,386,44,342,25,1100,Household,Soap,South,Summer
+2024-07-26 00:00:00.000,101,Rice 5kg Bag,125,6,119,500,3000,Food,Rice,Central,Autumn
+2024-07-26 00:00:00.000,102,Milk 1L,366,47,319,50,2350,Beverages,Milk,East,Spring
+2024-07-26 00:00:00.000,103,Bread Loaf,381,89,292,40,3560,Food,Bakery,East,Winter
+2024-07-26 00:00:00.000,104,Eggs (12 pack),479,17,462,60,1020,Food,Eggs,East,Winter
+2024-07-26 00:00:00.000,105,Soap Bar,499,299,200,25,7475,Household,Soap,East,Spring
+2024-07-27 00:00:00.000,101,Rice 5kg Bag,225,100,125,500,50000,Food,Rice,Central,Autumn
+2024-07-27 00:00:00.000,102,Milk 1L,276,2,274,50,100,Beverages,Milk,South,Winter
+2024-07-27 00:00:00.000,103,Bread Loaf,177,125,52,40,5000,Food,Bakery,West,Summer
+2024-07-27 00:00:00.000,104,Eggs (12 pack),446,429,17,60,25740,Food,Eggs,West,Winter
+2024-07-27 00:00:00.000,105,Soap Bar,491,160,331,25,4000,Household,Soap,East,Autumn
+2024-07-28 00:00:00.000,101,Rice 5kg Bag,294,64,230,500,32000,Food,Rice,South,Autumn
+2024-07-28 00:00:00.000,102,Milk 1L,450,316,134,50,15800,Beverages,Milk,North,Winter
+2024-07-28 00:00:00.000,103,Bread Loaf,345,220,125,40,8800,Food,Bakery,South,Winter
+2024-07-28 00:00:00.000,104,Eggs (12 pack),194,182,12,60,10920,Food,Eggs,Central,Winter
+2024-07-28 00:00:00.000,105,Soap Bar,429,263,166,25,6575,Household,Soap,South,Spring
+2024-07-29 00:00:00.000,101,Rice 5kg Bag,268,17,251,500,8500,Food,Rice,Central,Spring
+2024-07-29 00:00:00.000,102,Milk 1L,239,186,53,50,9300,Beverages,Milk,Central,Winter
+2024-07-29 00:00:00.000,103,Bread Loaf,403,246,157,40,9840,Food,Bakery,West,Winter
+2024-07-29 00:00:00.000,104,Eggs (12 pack),120,97,23,60,5820,Food,Eggs,South,Spring
+2024-07-29 00:00:00.000,105,Soap Bar,124,63,61,25,1575,Household,Soap,South,Winter
+2024-07-30 00:00:00.000,101,Rice 5kg Bag,201,44,157,500,22000,Food,Rice,West,Spring
+2024-07-30 00:00:00.000,102,Milk 1L,331,242,89,50,12100,Beverages,Milk,East,Autumn
+2024-07-30 00:00:00.000,103,Bread Loaf,443,219,224,40,8760,Food,Bakery,West,Winter
+2024-07-30 00:00:00.000,104,Eggs (12 pack),471,223,248,60,13380,Food,Eggs,Central,Spring
+2024-07-30 00:00:00.000,105,Soap Bar,231,226,5,25,5650,Household,Soap,South,Spring
+2024-07-31 00:00:00.000,101,Rice 5kg Bag,338,210,128,500,105000,Food,Rice,South,Winter
+2024-07-31 00:00:00.000,102,Milk 1L,228,69,159,50,3450,Beverages,Milk,Central,Autumn
+2024-07-31 00:00:00.000,103,Bread Loaf,495,338,157,40,13520,Food,Bakery,West,Autumn
+2024-07-31 00:00:00.000,104,Eggs (12 pack),325,97,228,60,5820,Food,Eggs,South,Spring
+2024-07-31 00:00:00.000,105,Soap Bar,372,354,18,25,8850,Household,Soap,South,Winter
+2024-08-01 00:00:00.000,101,Rice 5kg Bag,177,167,10,500,83500,Food,Rice,East,Winter
+2024-08-01 00:00:00.000,102,Milk 1L,334,9,325,50,450,Beverages,Milk,West,Winter
+2024-08-01 00:00:00.000,103,Bread Loaf,117,84,33,40,3360,Food,Bakery,East,Spring
+2024-08-01 00:00:00.000,104,Eggs (12 pack),193,157,36,60,9420,Food,Eggs,Central,Spring
+2024-08-01 00:00:00.000,105,Soap Bar,218,43,175,25,1075,Household,Soap,South,Spring
+2024-08-02 00:00:00.000,101,Rice 5kg Bag,217,11,206,500,5500,Food,Rice,West,Autumn
+2024-08-02 00:00:00.000,102,Milk 1L,120,103,17,50,5150,Beverages,Milk,West,Summer
+2024-08-02 00:00:00.000,103,Bread Loaf,361,290,71,40,11600,Food,Bakery,East,Autumn
+2024-08-02 00:00:00.000,104,Eggs (12 pack),446,68,378,60,4080,Food,Eggs,Central,Spring
+2024-08-02 00:00:00.000,105,Soap Bar,381,328,53,25,8200,Household,Soap,South,Summer
+2024-08-03 00:00:00.000,101,Rice 5kg Bag,108,52,56,500,26000,Food,Rice,West,Winter
+2024-08-03 00:00:00.000,102,Milk 1L,460,42,418,50,2100,Beverages,Milk,Central,Autumn
+2024-08-03 00:00:00.000,103,Bread Loaf,262,30,232,40,1200,Food,Bakery,North,Autumn
+2024-08-03 00:00:00.000,104,Eggs (12 pack),225,193,32,60,11580,Food,Eggs,South,Autumn
+2024-08-03 00:00:00.000,105,Soap Bar,167,130,37,25,3250,Household,Soap,West,Spring
+2024-08-04 00:00:00.000,101,Rice 5kg Bag,215,96,119,500,48000,Food,Rice,South,Winter
+2024-08-04 00:00:00.000,102,Milk 1L,132,122,10,50,6100,Beverages,Milk,Central,Spring
+2024-08-04 00:00:00.000,103,Bread Loaf,365,216,149,40,8640,Food,Bakery,East,Spring
+2024-08-04 00:00:00.000,104,Eggs (12 pack),404,358,46,60,21480,Food,Eggs,East,Spring
+2024-08-04 00:00:00.000,105,Soap Bar,242,174,68,25,4350,Household,Soap,South,Winter
+2024-08-05 00:00:00.000,101,Rice 5kg Bag,302,7,295,500,3500,Food,Rice,West,Autumn
+2024-08-05 00:00:00.000,102,Milk 1L,259,179,80,50,8950,Beverages,Milk,West,Summer
+2024-08-05 00:00:00.000,103,Bread Loaf,232,66,166,40,2640,Food,Bakery,South,Summer
+2024-08-05 00:00:00.000,104,Eggs (12 pack),473,166,307,60,9960,Food,Eggs,East,Winter
+2024-08-05 00:00:00.000,105,Soap Bar,271,249,22,25,6225,Household,Soap,South,Spring
+2024-08-06 00:00:00.000,101,Rice 5kg Bag,379,367,12,500,183500,Food,Rice,East,Spring
+2024-08-06 00:00:00.000,102,Milk 1L,236,192,44,50,9600,Beverages,Milk,East,Summer
+2024-08-06 00:00:00.000,103,Bread Loaf,107,10,97,40,400,Food,Bakery,Central,Autumn
+2024-08-06 00:00:00.000,104,Eggs (12 pack),365,162,203,60,9720,Food,Eggs,South,Autumn
+2024-08-06 00:00:00.000,105,Soap Bar,333,44,289,25,1100,Household,Soap,South,Summer
+2024-08-07 00:00:00.000,101,Rice 5kg Bag,225,59,166,500,29500,Food,Rice,Central,Autumn
+2024-08-07 00:00:00.000,102,Milk 1L,379,59,320,50,2950,Beverages,Milk,South,Autumn
+2024-08-07 00:00:00.000,103,Bread Loaf,372,244,128,40,9760,Food,Bakery,West,Summer
+2024-08-07 00:00:00.000,104,Eggs (12 pack),237,223,14,60,13380,Food,Eggs,West,Summer
+2024-08-07 00:00:00.000,105,Soap Bar,492,207,285,25,5175,Household,Soap,West,Spring
+2024-08-08 00:00:00.000,101,Rice 5kg Bag,223,75,148,500,37500,Food,Rice,West,Spring
+2024-08-08 00:00:00.000,102,Milk 1L,220,141,79,50,7050,Beverages,Milk,South,Spring
+2024-08-08 00:00:00.000,103,Bread Loaf,280,274,6,40,10960,Food,Bakery,South,Autumn
+2024-08-08 00:00:00.000,104,Eggs (12 pack),219,131,88,60,7860,Food,Eggs,Central,Winter
+2024-08-08 00:00:00.000,105,Soap Bar,270,13,257,25,325,Household,Soap,South,Spring
+2024-08-09 00:00:00.000,101,Rice 5kg Bag,347,97,250,500,48500,Food,Rice,Central,Winter
+2024-08-09 00:00:00.000,102,Milk 1L,178,172,6,50,8600,Beverages,Milk,North,Autumn
+2024-08-09 00:00:00.000,103,Bread Loaf,104,44,60,40,1760,Food,Bakery,South,Autumn
+2024-08-09 00:00:00.000,104,Eggs (12 pack),323,130,193,60,7800,Food,Eggs,North,Autumn
+2024-08-09 00:00:00.000,105,Soap Bar,198,35,163,25,875,Household,Soap,North,Spring
+2024-08-10 00:00:00.000,101,Rice 5kg Bag,453,426,27,500,213000,Food,Rice,North,Autumn
+2024-08-10 00:00:00.000,102,Milk 1L,440,155,285,50,7750,Beverages,Milk,East,Summer
+2024-08-10 00:00:00.000,103,Bread Loaf,311,280,31,40,11200,Food,Bakery,Central,Autumn
+2024-08-10 00:00:00.000,104,Eggs (12 pack),247,241,6,60,14460,Food,Eggs,South,Autumn
+2024-08-10 00:00:00.000,105,Soap Bar,458,428,30,25,10700,Household,Soap,West,Spring
+2024-08-11 00:00:00.000,101,Rice 5kg Bag,433,211,222,500,105500,Food,Rice,North,Winter
+2024-08-11 00:00:00.000,102,Milk 1L,287,198,89,50,9900,Beverages,Milk,West,Spring
+2024-08-11 00:00:00.000,103,Bread Loaf,396,331,65,40,13240,Food,Bakery,Central,Winter
+2024-08-11 00:00:00.000,104,Eggs (12 pack),235,108,127,60,6480,Food,Eggs,South,Summer
+2024-08-11 00:00:00.000,105,Soap Bar,457,169,288,25,4225,Household,Soap,South,Summer
+2024-08-12 00:00:00.000,101,Rice 5kg Bag,397,246,151,500,123000,Food,Rice,South,Summer
+2024-08-12 00:00:00.000,102,Milk 1L,258,114,144,50,5700,Beverages,Milk,East,Autumn
+2024-08-12 00:00:00.000,103,Bread Loaf,131,107,24,40,4280,Food,Bakery,South,Autumn
+2024-08-12 00:00:00.000,104,Eggs (12 pack),334,176,158,60,10560,Food,Eggs,South,Spring
+2024-08-12 00:00:00.000,105,Soap Bar,483,159,324,25,3975,Household,Soap,North,Autumn
+2024-08-13 00:00:00.000,101,Rice 5kg Bag,491,445,46,500,222500,Food,Rice,South,Summer
+2024-08-13 00:00:00.000,102,Milk 1L,166,28,138,50,1400,Beverages,Milk,North,Autumn
+2024-08-13 00:00:00.000,103,Bread Loaf,374,232,142,40,9280,Food,Bakery,South,Summer
+2024-08-13 00:00:00.000,104,Eggs (12 pack),451,309,142,60,18540,Food,Eggs,East,Autumn
+2024-08-13 00:00:00.000,105,Soap Bar,289,225,64,25,5625,Household,Soap,North,Spring
+2024-08-14 00:00:00.000,101,Rice 5kg Bag,344,40,304,500,20000,Food,Rice,West,Autumn
+2024-08-14 00:00:00.000,102,Milk 1L,461,138,323,50,6900,Beverages,Milk,West,Autumn
+2024-08-14 00:00:00.000,103,Bread Loaf,215,86,129,40,3440,Food,Bakery,North,Autumn
+2024-08-14 00:00:00.000,104,Eggs (12 pack),392,157,235,60,9420,Food,Eggs,Central,Winter
+2024-08-14 00:00:00.000,105,Soap Bar,289,226,63,25,5650,Household,Soap,South,Spring
+2024-08-15 00:00:00.000,101,Rice 5kg Bag,305,252,53,500,126000,Food,Rice,North,Summer
+2024-08-15 00:00:00.000,102,Milk 1L,322,3,319,50,150,Beverages,Milk,North,Spring
+2024-08-15 00:00:00.000,103,Bread Loaf,231,7,224,40,280,Food,Bakery,East,Spring
+2024-08-15 00:00:00.000,104,Eggs (12 pack),472,154,318,60,9240,Food,Eggs,Central,Spring
+2024-08-15 00:00:00.000,105,Soap Bar,294,27,267,25,675,Household,Soap,South,Spring
+2024-08-16 00:00:00.000,101,Rice 5kg Bag,426,28,398,500,14000,Food,Rice,West,Summer
+2024-08-16 00:00:00.000,102,Milk 1L,348,116,232,50,5800,Beverages,Milk,Central,Summer
+2024-08-16 00:00:00.000,103,Bread Loaf,308,295,13,40,11800,Food,Bakery,East,Spring
+2024-08-16 00:00:00.000,104,Eggs (12 pack),491,415,76,60,24900,Food,Eggs,West,Winter
+2024-08-16 00:00:00.000,105,Soap Bar,220,200,20,25,5000,Household,Soap,East,Summer
+2024-08-17 00:00:00.000,101,Rice 5kg Bag,316,123,193,500,61500,Food,Rice,East,Spring
+2024-08-17 00:00:00.000,102,Milk 1L,409,394,15,50,19700,Beverages,Milk,Central,Spring
+2024-08-17 00:00:00.000,103,Bread Loaf,343,211,132,40,8440,Food,Bakery,North,Spring
+2024-08-17 00:00:00.000,104,Eggs (12 pack),370,215,155,60,12900,Food,Eggs,West,Autumn
+2024-08-17 00:00:00.000,105,Soap Bar,499,162,337,25,4050,Household,Soap,West,Spring
+2024-08-18 00:00:00.000,101,Rice 5kg Bag,494,397,97,500,198500,Food,Rice,Central,Spring
+2024-08-18 00:00:00.000,102,Milk 1L,208,62,146,50,3100,Beverages,Milk,North,Summer
+2024-08-18 00:00:00.000,103,Bread Loaf,124,118,6,40,4720,Food,Bakery,East,Spring
+2024-08-18 00:00:00.000,104,Eggs (12 pack),499,447,52,60,26820,Food,Eggs,East,Autumn
+2024-08-18 00:00:00.000,105,Soap Bar,270,257,13,25,6425,Household,Soap,Central,Autumn
+2024-08-19 00:00:00.000,101,Rice 5kg Bag,464,67,397,500,33500,Food,Rice,West,Autumn
+2024-08-19 00:00:00.000,102,Milk 1L,244,194,50,50,9700,Beverages,Milk,North,Summer
+2024-08-19 00:00:00.000,103,Bread Loaf,239,216,23,40,8640,Food,Bakery,Central,Autumn
+2024-08-19 00:00:00.000,104,Eggs (12 pack),281,59,222,60,3540,Food,Eggs,West,Winter
+2024-08-19 00:00:00.000,105,Soap Bar,432,30,402,25,750,Household,Soap,South,Spring
+2024-08-20 00:00:00.000,101,Rice 5kg Bag,464,339,125,500,169500,Food,Rice,East,Winter
+2024-08-20 00:00:00.000,102,Milk 1L,326,112,214,50,5600,Beverages,Milk,Central,Winter
+2024-08-20 00:00:00.000,103,Bread Loaf,231,129,102,40,5160,Food,Bakery,West,Spring
+2024-08-20 00:00:00.000,104,Eggs (12 pack),194,82,112,60,4920,Food,Eggs,West,Spring
+2024-08-20 00:00:00.000,105,Soap Bar,243,149,94,25,3725,Household,Soap,East,Winter
+2024-08-21 00:00:00.000,101,Rice 5kg Bag,423,105,318,500,52500,Food,Rice,West,Autumn
+2024-08-21 00:00:00.000,102,Milk 1L,282,8,274,50,400,Beverages,Milk,North,Autumn
+2024-08-21 00:00:00.000,103,Bread Loaf,224,223,1,40,8920,Food,Bakery,Central,Winter
+2024-08-21 00:00:00.000,104,Eggs (12 pack),251,38,213,60,2280,Food,Eggs,South,Spring
+2024-08-21 00:00:00.000,105,Soap Bar,127,98,29,25,2450,Household,Soap,West,Spring
+2024-08-22 00:00:00.000,101,Rice 5kg Bag,150,67,83,500,33500,Food,Rice,North,Winter
+2024-08-22 00:00:00.000,102,Milk 1L,402,353,49,50,17650,Beverages,Milk,West,Autumn
+2024-08-22 00:00:00.000,103,Bread Loaf,212,166,46,40,6640,Food,Bakery,West,Autumn
+2024-08-22 00:00:00.000,104,Eggs (12 pack),102,58,44,60,3480,Food,Eggs,West,Spring
+2024-08-22 00:00:00.000,105,Soap Bar,296,187,109,25,4675,Household,Soap,West,Autumn
+2024-08-23 00:00:00.000,101,Rice 5kg Bag,437,205,232,500,102500,Food,Rice,East,Summer
+2024-08-23 00:00:00.000,102,Milk 1L,349,118,231,50,5900,Beverages,Milk,West,Autumn
+2024-08-23 00:00:00.000,103,Bread Loaf,311,155,156,40,6200,Food,Bakery,Central,Spring
+2024-08-23 00:00:00.000,104,Eggs (12 pack),220,4,216,60,240,Food,Eggs,South,Autumn
+2024-08-23 00:00:00.000,105,Soap Bar,237,122,115,25,3050,Household,Soap,Central,Summer
+2024-08-24 00:00:00.000,101,Rice 5kg Bag,490,270,220,500,135000,Food,Rice,East,Autumn
+2024-08-24 00:00:00.000,102,Milk 1L,409,387,22,50,19350,Beverages,Milk,East,Autumn
+2024-08-24 00:00:00.000,103,Bread Loaf,118,94,24,40,3760,Food,Bakery,North,Autumn
+2024-08-24 00:00:00.000,104,Eggs (12 pack),116,11,105,60,660,Food,Eggs,North,Winter
+2024-08-24 00:00:00.000,105,Soap Bar,141,81,60,25,2025,Household,Soap,Central,Winter
+2024-08-25 00:00:00.000,101,Rice 5kg Bag,211,117,94,500,58500,Food,Rice,West,Spring
+2024-08-25 00:00:00.000,102,Milk 1L,181,139,42,50,6950,Beverages,Milk,Central,Winter
+2024-08-25 00:00:00.000,103,Bread Loaf,407,400,7,40,16000,Food,Bakery,West,Spring
+2024-08-25 00:00:00.000,104,Eggs (12 pack),222,64,158,60,3840,Food,Eggs,Central,Autumn
+2024-08-25 00:00:00.000,105,Soap Bar,127,32,95,25,800,Household,Soap,East,Spring
+2024-08-26 00:00:00.000,101,Rice 5kg Bag,379,5,374,500,2500,Food,Rice,East,Summer
+2024-08-26 00:00:00.000,102,Milk 1L,439,154,285,50,7700,Beverages,Milk,Central,Spring
+2024-08-26 00:00:00.000,103,Bread Loaf,309,129,180,40,5160,Food,Bakery,Central,Autumn
+2024-08-26 00:00:00.000,104,Eggs (12 pack),307,12,295,60,720,Food,Eggs,North,Summer
+2024-08-26 00:00:00.000,105,Soap Bar,106,43,63,25,1075,Household,Soap,South,Spring
+2024-08-27 00:00:00.000,101,Rice 5kg Bag,467,40,427,500,20000,Food,Rice,Central,Summer
+2024-08-27 00:00:00.000,102,Milk 1L,304,6,298,50,300,Beverages,Milk,West,Autumn
+2024-08-27 00:00:00.000,103,Bread Loaf,117,93,24,40,3720,Food,Bakery,Central,Winter
+2024-08-27 00:00:00.000,104,Eggs (12 pack),348,41,307,60,2460,Food,Eggs,East,Spring
+2024-08-27 00:00:00.000,105,Soap Bar,113,106,7,25,2650,Household,Soap,North,Autumn
+2024-08-28 00:00:00.000,101,Rice 5kg Bag,117,1,116,500,500,Food,Rice,West,Autumn
+2024-08-28 00:00:00.000,102,Milk 1L,174,120,54,50,6000,Beverages,Milk,South,Autumn
+2024-08-28 00:00:00.000,103,Bread Loaf,205,44,161,40,1760,Food,Bakery,Central,Winter
+2024-08-28 00:00:00.000,104,Eggs (12 pack),159,91,68,60,5460,Food,Eggs,West,Spring
+2024-08-28 00:00:00.000,105,Soap Bar,287,154,133,25,3850,Household,Soap,East,Winter
+2024-08-29 00:00:00.000,101,Rice 5kg Bag,147,1,146,500,500,Food,Rice,Central,Summer
+2024-08-29 00:00:00.000,102,Milk 1L,251,142,109,50,7100,Beverages,Milk,Central,Summer
+2024-08-29 00:00:00.000,103,Bread Loaf,485,160,325,40,6400,Food,Bakery,North,Summer
+2024-08-29 00:00:00.000,104,Eggs (12 pack),206,27,179,60,1620,Food,Eggs,West,Spring
+2024-08-29 00:00:00.000,105,Soap Bar,126,32,94,25,800,Household,Soap,West,Autumn
+2024-08-30 00:00:00.000,101,Rice 5kg Bag,219,204,15,500,102000,Food,Rice,East,Autumn
+2024-08-30 00:00:00.000,102,Milk 1L,488,193,295,50,9650,Beverages,Milk,South,Summer
+2024-08-30 00:00:00.000,103,Bread Loaf,289,13,276,40,520,Food,Bakery,South,Spring
+2024-08-30 00:00:00.000,104,Eggs (12 pack),368,202,166,60,12120,Food,Eggs,West,Summer
+2024-08-30 00:00:00.000,105,Soap Bar,296,275,21,25,6875,Household,Soap,North,Summer
+2024-08-31 00:00:00.000,101,Rice 5kg Bag,480,144,336,500,72000,Food,Rice,North,Winter
+2024-08-31 00:00:00.000,102,Milk 1L,385,186,199,50,9300,Beverages,Milk,North,Winter
+2024-08-31 00:00:00.000,103,Bread Loaf,268,31,237,40,1240,Food,Bakery,Central,Winter
+2024-08-31 00:00:00.000,104,Eggs (12 pack),441,409,32,60,24540,Food,Eggs,South,Summer
+2024-08-31 00:00:00.000,105,Soap Bar,137,36,101,25,900,Household,Soap,Central,Autumn
+2024-09-01 00:00:00.000,101,Rice 5kg Bag,412,246,166,500,123000,Food,Rice,North,Summer
+2024-09-01 00:00:00.000,102,Milk 1L,456,128,328,50,6400,Beverages,Milk,North,Spring
+2024-09-01 00:00:00.000,103,Bread Loaf,231,67,164,40,2680,Food,Bakery,Central,Winter
+2024-09-01 00:00:00.000,104,Eggs (12 pack),484,111,373,60,6660,Food,Eggs,North,Spring
+2024-09-01 00:00:00.000,105,Soap Bar,330,20,310,25,500,Household,Soap,West,Spring
+2024-09-02 00:00:00.000,101,Rice 5kg Bag,443,15,428,500,7500,Food,Rice,Central,Spring
+2024-09-02 00:00:00.000,102,Milk 1L,483,104,379,50,5200,Beverages,Milk,South,Autumn
+2024-09-02 00:00:00.000,103,Bread Loaf,442,231,211,40,9240,Food,Bakery,South,Summer
+2024-09-02 00:00:00.000,104,Eggs (12 pack),467,345,122,60,20700,Food,Eggs,East,Winter
+2024-09-02 00:00:00.000,105,Soap Bar,329,175,154,25,4375,Household,Soap,North,Spring
+2024-11-15 00:00:00.000,105,Soap Bar,213,47,166,25,1175,Household,Soap,Central,Autumn
+2024-11-16 00:00:00.000,101,Rice 5kg Bag,460,359,101,500,179500,Food,Rice,Central,Autumn
+2024-11-16 00:00:00.000,102,Milk 1L,217,18,199,50,900,Beverages,Milk,North,Winter
+2024-11-16 00:00:00.000,103,Bread Loaf,273,230,43,40,9200,Food,Bakery,West,Spring
+2024-11-16 00:00:00.000,104,Eggs (12 pack),499,430,69,60,25800,Food,Eggs,East,Summer
+2024-11-16 00:00:00.000,105,Soap Bar,123,26,97,25,650,Household,Soap,East,Winter
+2024-11-17 00:00:00.000,101,Rice 5kg Bag,301,67,234,500,33500,Food,Rice,Central,Winter
+2024-11-17 00:00:00.000,102,Milk 1L,258,48,210,50,2400,Beverages,Milk,South,Autumn
+2024-11-17 00:00:00.000,103,Bread Loaf,493,467,26,40,18680,Food,Bakery,North,Autumn
+2024-11-17 00:00:00.000,104,Eggs (12 pack),295,184,111,60,11040,Food,Eggs,South,Spring
+2024-11-17 00:00:00.000,105,Soap Bar,167,70,97,25,1750,Household,Soap,South,Winter
+2024-11-18 00:00:00.000,101,Rice 5kg Bag,319,261,58,500,130500,Food,Rice,South,Winter
+2024-11-18 00:00:00.000,102,Milk 1L,284,221,63,50,11050,Beverages,Milk,North,Winter
+2024-11-18 00:00:00.000,103,Bread Loaf,464,272,192,40,10880,Food,Bakery,North,Spring
+2024-11-18 00:00:00.000,104,Eggs (12 pack),118,12,106,60,720,Food,Eggs,South,Autumn
+2024-11-18 00:00:00.000,105,Soap Bar,285,247,38,25,6175,Household,Soap,Central,Summer
+2024-11-19 00:00:00.000,101,Rice 5kg Bag,465,347,118,500,173500,Food,Rice,North,Spring
+2024-11-19 00:00:00.000,102,Milk 1L,118,0,118,50,0,Beverages,Milk,North,Autumn
+2024-11-19 00:00:00.000,103,Bread Loaf,496,322,174,40,12880,Food,Bakery,West,Winter
+2024-11-19 00:00:00.000,104,Eggs (12 pack),379,1,378,60,60,Food,Eggs,East,Summer
+2024-11-19 00:00:00.000,105,Soap Bar,127,31,96,25,775,Household,Soap,West,Winter
+2024-11-20 00:00:00.000,101,Rice 5kg Bag,359,239,120,500,119500,Food,Rice,Central,Winter
+2024-11-20 00:00:00.000,102,Milk 1L,334,160,174,50,8000,Beverages,Milk,East,Autumn
+2024-11-20 00:00:00.000,103,Bread Loaf,101,75,26,40,3000,Food,Bakery,East,Autumn
+2024-11-20 00:00:00.000,104,Eggs (12 pack),313,179,134,60,10740,Food,Eggs,South,Autumn
+2024-11-20 00:00:00.000,105,Soap Bar,351,264,87,25,6600,Household,Soap,West,Autumn
+2024-11-21 00:00:00.000,101,Rice 5kg Bag,174,146,28,500,73000,Food,Rice,Central,Spring
+2024-11-21 00:00:00.000,102,Milk 1L,107,3,104,50,150,Beverages,Milk,South,Spring
+2024-11-21 00:00:00.000,103,Bread Loaf,204,202,2,40,8080,Food,Bakery,North,Spring
+2024-11-21 00:00:00.000,104,Eggs (12 pack),367,279,88,60,16740,Food,Eggs,South,Summer
+2024-11-21 00:00:00.000,105,Soap Bar,344,118,226,25,2950,Household,Soap,East,Winter
+2024-11-22 00:00:00.000,101,Rice 5kg Bag,348,51,297,500,25500,Food,Rice,Central,Summer
+2024-11-22 00:00:00.000,102,Milk 1L,217,215,2,50,10750,Beverages,Milk,South,Summer
+2024-11-22 00:00:00.000,103,Bread Loaf,388,148,240,40,5920,Food,Bakery,South,Winter
+2024-11-22 00:00:00.000,104,Eggs (12 pack),327,239,88,60,14340,Food,Eggs,South,Summer
+2024-11-22 00:00:00.000,105,Soap Bar,390,333,57,25,8325,Household,Soap,South,Summer
+2024-11-23 00:00:00.000,101,Rice 5kg Bag,348,164,184,500,82000,Food,Rice,South,Winter
+2024-11-23 00:00:00.000,102,Milk 1L,392,67,325,50,3350,Beverages,Milk,North,Autumn
+2024-11-23 00:00:00.000,103,Bread Loaf,189,42,147,40,1680,Food,Bakery,East,Spring
+2024-11-23 00:00:00.000,104,Eggs (12 pack),415,315,100,60,18900,Food,Eggs,West,Winter
+2024-11-23 00:00:00.000,105,Soap Bar,325,288,37,25,7200,Household,Soap,East,Autumn
+2024-11-24 00:00:00.000,101,Rice 5kg Bag,262,83,179,500,41500,Food,Rice,South,Spring
+2024-11-24 00:00:00.000,102,Milk 1L,163,113,50,50,5650,Beverages,Milk,East,Summer
+2024-11-24 00:00:00.000,103,Bread Loaf,107,63,44,40,2520,Food,Bakery,North,Spring
+2024-11-24 00:00:00.000,104,Eggs (12 pack),202,190,12,60,11400,Food,Eggs,East,Autumn
+2024-11-24 00:00:00.000,105,Soap Bar,160,49,111,25,1225,Household,Soap,North,Summer
+2024-11-25 00:00:00.000,101,Rice 5kg Bag,401,384,17,500,192000,Food,Rice,East,Summer
+2024-11-25 00:00:00.000,102,Milk 1L,460,381,79,50,19050,Beverages,Milk,Central,Summer
+2024-11-25 00:00:00.000,103,Bread Loaf,336,28,308,40,1120,Food,Bakery,South,Winter
+2024-11-25 00:00:00.000,104,Eggs (12 pack),384,252,132,60,15120,Food,Eggs,North,Winter
+2024-11-25 00:00:00.000,105,Soap Bar,152,25,127,25,625,Household,Soap,South,Autumn
+2024-11-26 00:00:00.000,101,Rice 5kg Bag,105,4,101,500,2000,Food,Rice,West,Summer
+2024-11-26 00:00:00.000,102,Milk 1L,151,96,55,50,4800,Beverages,Milk,South,Spring
+2024-11-26 00:00:00.000,103,Bread Loaf,357,223,134,40,8920,Food,Bakery,East,Spring
+2024-11-26 00:00:00.000,104,Eggs (12 pack),105,79,26,60,4740,Food,Eggs,Central,Autumn
+2024-11-26 00:00:00.000,105,Soap Bar,167,125,42,25,3125,Household,Soap,East,Summer
+2024-11-27 00:00:00.000,101,Rice 5kg Bag,216,59,157,500,29500,Food,Rice,West,Summer
+2024-11-27 00:00:00.000,102,Milk 1L,195,101,94,50,5050,Beverages,Milk,North,Autumn
+2024-11-27 00:00:00.000,103,Bread Loaf,258,232,26,40,9280,Food,Bakery,East,Winter
+2024-11-27 00:00:00.000,104,Eggs (12 pack),258,121,137,60,7260,Food,Eggs,South,Summer
+2024-11-27 00:00:00.000,105,Soap Bar,201,123,78,25,3075,Household,Soap,East,Winter
+2024-11-28 00:00:00.000,101,Rice 5kg Bag,278,122,156,500,61000,Food,Rice,South,Autumn
+2024-11-28 00:00:00.000,102,Milk 1L,455,53,402,50,2650,Beverages,Milk,South,Spring
+2024-11-28 00:00:00.000,103,Bread Loaf,256,197,59,40,7880,Food,Bakery,West,Summer
+2024-11-28 00:00:00.000,104,Eggs (12 pack),426,75,351,60,4500,Food,Eggs,North,Autumn
+2024-11-28 00:00:00.000,105,Soap Bar,355,4,351,25,100,Household,Soap,South,Spring
+2024-11-29 00:00:00.000,101,Rice 5kg Bag,329,38,291,500,19000,Food,Rice,South,Autumn
+2024-11-29 00:00:00.000,102,Milk 1L,241,114,127,50,5700,Beverages,Milk,North,Summer
+2024-11-29 00:00:00.000,103,Bread Loaf,411,236,175,40,9440,Food,Bakery,South,Spring
+2024-11-29 00:00:00.000,104,Eggs (12 pack),336,35,301,60,2100,Food,Eggs,West,Spring
+2024-11-29 00:00:00.000,105,Soap Bar,201,84,117,25,2100,Household,Soap,East,Winter
+2024-11-30 00:00:00.000,101,Rice 5kg Bag,395,291,104,500,145500,Food,Rice,West,Winter
+2024-11-30 00:00:00.000,102,Milk 1L,457,235,222,50,11750,Beverages,Milk,West,Winter
+2024-11-30 00:00:00.000,103,Bread Loaf,455,358,97,40,14320,Food,Bakery,Central,Autumn
+2024-11-30 00:00:00.000,104,Eggs (12 pack),258,122,136,60,7320,Food,Eggs,North,Autumn
+2024-11-30 00:00:00.000,105,Soap Bar,321,71,250,25,1775,Household,Soap,Central,Autumn
+2024-12-01 00:00:00.000,101,Rice 5kg Bag,408,223,185,500,111500,Food,Rice,East,Autumn
+2024-12-01 00:00:00.000,102,Milk 1L,350,336,14,50,16800,Beverages,Milk,North,Winter
+2024-12-01 00:00:00.000,103,Bread Loaf,368,265,103,40,10600,Food,Bakery,North,Summer
+2024-12-01 00:00:00.000,104,Eggs (12 pack),378,210,168,60,12600,Food,Eggs,South,Winter
+2024-12-01 00:00:00.000,105,Soap Bar,131,95,36,25,2375,Household,Soap,South,Summer
+2024-12-02 00:00:00.000,101,Rice 5kg Bag,163,141,22,500,70500,Food,Rice,West,Summer
+2024-12-02 00:00:00.000,102,Milk 1L,473,287,186,50,14350,Beverages,Milk,West,Summer
+2024-12-02 00:00:00.000,103,Bread Loaf,111,79,32,40,3160,Food,Bakery,North,Winter
+2024-12-02 00:00:00.000,104,Eggs (12 pack),167,30,137,60,1800,Food,Eggs,North,Summer
+2024-12-02 00:00:00.000,105,Soap Bar,480,149,331,25,3725,Household,Soap,East,Winter
+2024-12-03 00:00:00.000,101,Rice 5kg Bag,406,95,311,500,47500,Food,Rice,East,Summer
+2024-12-03 00:00:00.000,102,Milk 1L,191,166,25,50,8300,Beverages,Milk,South,Winter
+2024-12-03 00:00:00.000,103,Bread Loaf,373,313,60,40,12520,Food,Bakery,East,Spring
+2024-12-03 00:00:00.000,104,Eggs (12 pack),232,12,220,60,720,Food,Eggs,East,Summer
+2024-12-03 00:00:00.000,105,Soap Bar,348,87,261,25,2175,Household,Soap,West,Winter
+2024-12-04 00:00:00.000,101,Rice 5kg Bag,348,92,256,500,46000,Food,Rice,North,Winter
+2024-12-04 00:00:00.000,102,Milk 1L,197,194,3,50,9700,Beverages,Milk,North,Autumn
+2024-12-04 00:00:00.000,103,Bread Loaf,180,134,46,40,5360,Food,Bakery,South,Spring
+2024-12-04 00:00:00.000,104,Eggs (12 pack),270,264,6,60,15840,Food,Eggs,South,Summer
+2024-12-04 00:00:00.000,105,Soap Bar,285,33,252,25,825,Household,Soap,South,Spring
+2024-12-05 00:00:00.000,101,Rice 5kg Bag,412,136,276,500,68000,Food,Rice,South,Summer
+2024-12-05 00:00:00.000,102,Milk 1L,163,150,13,50,7500,Beverages,Milk,Central,Spring
+2024-12-05 00:00:00.000,103,Bread Loaf,108,94,14,40,3760,Food,Bakery,North,Winter
+2024-12-05 00:00:00.000,104,Eggs (12 pack),475,412,63,60,24720,Food,Eggs,Central,Autumn
+2024-12-05 00:00:00.000,105,Soap Bar,360,201,159,25,5025,Household,Soap,Central,Summer
+2024-12-06 00:00:00.000,101,Rice 5kg Bag,177,157,20,500,78500,Food,Rice,East,Summer
+2024-12-06 00:00:00.000,102,Milk 1L,332,175,157,50,8750,Beverages,Milk,North,Summer
+2024-12-06 00:00:00.000,103,Bread Loaf,102,5,97,40,200,Food,Bakery,South,Summer
+2024-12-06 00:00:00.000,104,Eggs (12 pack),150,29,121,60,1740,Food,Eggs,East,Winter
+2024-12-06 00:00:00.000,105,Soap Bar,424,141,283,25,3525,Household,Soap,West,Winter
+2024-12-07 00:00:00.000,101,Rice 5kg Bag,118,94,24,500,47000,Food,Rice,Central,Spring
+2024-12-07 00:00:00.000,102,Milk 1L,379,376,3,50,18800,Beverages,Milk,Central,Autumn
+2024-12-07 00:00:00.000,103,Bread Loaf,457,3,454,40,120,Food,Bakery,Central,Autumn
+2024-12-07 00:00:00.000,104,Eggs (12 pack),211,147,64,60,8820,Food,Eggs,East,Summer
+2024-12-07 00:00:00.000,105,Soap Bar,196,31,165,25,775,Household,Soap,North,Autumn
+2024-12-08 00:00:00.000,101,Rice 5kg Bag,342,70,272,500,35000,Food,Rice,West,Summer
+2024-12-08 00:00:00.000,102,Milk 1L,112,63,49,50,3150,Beverages,Milk,South,Winter
+2024-12-08 00:00:00.000,103,Bread Loaf,312,0,312,40,0,Food,Bakery,North,Spring
+2024-12-08 00:00:00.000,104,Eggs (12 pack),156,0,156,60,0,Food,Eggs,North,Winter
+2024-12-08 00:00:00.000,105,Soap Bar,175,161,14,25,4025,Household,Soap,North,Summer
+2024-12-09 00:00:00.000,101,Rice 5kg Bag,178,143,35,500,71500,Food,Rice,Central,Autumn
+2024-12-09 00:00:00.000,102,Milk 1L,151,58,93,50,2900,Beverages,Milk,Central,Autumn
+2024-12-09 00:00:00.000,103,Bread Loaf,484,232,252,40,9280,Food,Bakery,Central,Summer
+2024-12-09 00:00:00.000,104,Eggs (12 pack),477,327,150,60,19620,Food,Eggs,South,Spring
+2024-12-09 00:00:00.000,105,Soap Bar,417,109,308,25,2725,Household,Soap,Central,Summer
+2024-12-10 00:00:00.000,101,Rice 5kg Bag,475,402,73,500,201000,Food,Rice,West,Spring
+2024-12-10 00:00:00.000,102,Milk 1L,319,194,125,50,9700,Beverages,Milk,West,Summer
+2024-12-10 00:00:00.000,103,Bread Loaf,325,323,2,40,12920,Food,Bakery,North,Winter
+2024-12-10 00:00:00.000,104,Eggs (12 pack),382,56,326,60,3360,Food,Eggs,Central,Summer
+2024-12-10 00:00:00.000,105,Soap Bar,395,357,38,25,8925,Household,Soap,East,Autumn
+2024-12-11 00:00:00.000,101,Rice 5kg Bag,448,427,21,500,213500,Food,Rice,East,Autumn
+2024-12-11 00:00:00.000,102,Milk 1L,281,190,91,50,9500,Beverages,Milk,East,Autumn
+2024-12-11 00:00:00.000,103,Bread Loaf,222,143,79,40,5720,Food,Bakery,North,Autumn
+2024-12-11 00:00:00.000,104,Eggs (12 pack),116,69,47,60,4140,Food,Eggs,West,Winter
+2024-12-11 00:00:00.000,105,Soap Bar,371,194,177,25,4850,Household,Soap,West,Autumn
+2024-12-12 00:00:00.000,101,Rice 5kg Bag,298,63,235,500,31500,Food,Rice,West,Summer
+2024-12-12 00:00:00.000,102,Milk 1L,382,180,202,50,9000,Beverages,Milk,Central,Winter
+2024-12-12 00:00:00.000,103,Bread Loaf,357,303,54,40,12120,Food,Bakery,Central,Spring
+2024-12-12 00:00:00.000,104,Eggs (12 pack),199,13,186,60,780,Food,Eggs,West,Winter
+2024-12-12 00:00:00.000,105,Soap Bar,139,97,42,25,2425,Household,Soap,South,Spring
+2024-12-13 00:00:00.000,101,Rice 5kg Bag,420,27,393,500,13500,Food,Rice,East,Spring
+2024-12-13 00:00:00.000,102,Milk 1L,323,137,186,50,6850,Beverages,Milk,East,Summer
+2024-12-13 00:00:00.000,103,Bread Loaf,202,151,51,40,6040,Food,Bakery,South,Summer
+2024-12-13 00:00:00.000,104,Eggs (12 pack),441,287,154,60,17220,Food,Eggs,East,Winter
+2024-12-13 00:00:00.000,105,Soap Bar,176,119,57,25,2975,Household,Soap,South,Spring
+2024-12-14 00:00:00.000,101,Rice 5kg Bag,315,77,238,500,38500,Food,Rice,South,Winter
+2024-12-14 00:00:00.000,102,Milk 1L,185,149,36,50,7450,Beverages,Milk,East,Summer
+2024-12-14 00:00:00.000,103,Bread Loaf,123,101,22,40,4040,Food,Bakery,South,Winter
+2024-12-14 00:00:00.000,104,Eggs (12 pack),392,57,335,60,3420,Food,Eggs,Central,Winter
+2024-12-14 00:00:00.000,105,Soap Bar,428,329,99,25,8225,Household,Soap,North,Spring
+2024-12-15 00:00:00.000,101,Rice 5kg Bag,496,118,378,500,59000,Food,Rice,South,Summer
+2024-12-15 00:00:00.000,102,Milk 1L,109,45,64,50,2250,Beverages,Milk,North,Summer
+2024-12-15 00:00:00.000,103,Bread Loaf,202,62,140,40,2480,Food,Bakery,West,Spring
+2024-12-15 00:00:00.000,104,Eggs (12 pack),287,286,1,60,17160,Food,Eggs,South,Autumn
+2024-12-15 00:00:00.000,105,Soap Bar,473,194,279,25,4850,Household,Soap,South,Autumn
+2024-12-16 00:00:00.000,101,Rice 5kg Bag,397,224,173,500,112000,Food,Rice,Central,Winter
+2024-12-16 00:00:00.000,102,Milk 1L,445,371,74,50,18550,Beverages,Milk,South,Autumn
+2024-12-16 00:00:00.000,103,Bread Loaf,198,89,109,40,3560,Food,Bakery,North,Winter
+2024-12-16 00:00:00.000,104,Eggs (12 pack),398,183,215,60,10980,Food,Eggs,South,Autumn
+2024-12-16 00:00:00.000,105,Soap Bar,264,258,6,25,6450,Household,Soap,West,Spring
+2024-12-17 00:00:00.000,101,Rice 5kg Bag,464,293,171,500,146500,Food,Rice,East,Summer
+2024-12-17 00:00:00.000,102,Milk 1L,345,161,184,50,8050,Beverages,Milk,East,Summer
+2024-12-17 00:00:00.000,103,Bread Loaf,463,176,287,40,7040,Food,Bakery,East,Summer
+2024-12-17 00:00:00.000,104,Eggs (12 pack),237,25,212,60,1500,Food,Eggs,West,Autumn
+2024-12-17 00:00:00.000,105,Soap Bar,228,65,163,25,1625,Household,Soap,Central,Autumn
+2024-12-18 00:00:00.000,101,Rice 5kg Bag,470,247,223,500,123500,Food,Rice,East,Autumn
+2024-12-18 00:00:00.000,102,Milk 1L,276,33,243,50,1650,Beverages,Milk,North,Winter
+2024-12-18 00:00:00.000,103,Bread Loaf,236,75,161,40,3000,Food,Bakery,East,Spring
+2024-12-18 00:00:00.000,104,Eggs (12 pack),346,319,27,60,19140,Food,Eggs,South,Spring
+2024-12-18 00:00:00.000,105,Soap Bar,163,3,160,25,75,Household,Soap,West,Summer
+2024-12-19 00:00:00.000,101,Rice 5kg Bag,115,35,80,500,17500,Food,Rice,North,Summer
+2024-12-19 00:00:00.000,102,Milk 1L,382,186,196,50,9300,Beverages,Milk,East,Spring
+2024-12-19 00:00:00.000,103,Bread Loaf,226,17,209,40,680,Food,Bakery,North,Summer
+2024-12-19 00:00:00.000,104,Eggs (12 pack),177,92,85,60,5520,Food,Eggs,West,Winter
+2024-12-19 00:00:00.000,105,Soap Bar,434,340,94,25,8500,Household,Soap,East,Spring
+2024-12-20 00:00:00.000,101,Rice 5kg Bag,484,310,174,500,155000,Food,Rice,East,Spring
+2024-12-20 00:00:00.000,102,Milk 1L,279,17,262,50,850,Beverages,Milk,West,Spring
+2024-12-20 00:00:00.000,103,Bread Loaf,477,185,292,40,7400,Food,Bakery,East,Spring
+2024-12-20 00:00:00.000,104,Eggs (12 pack),111,74,37,60,4440,Food,Eggs,Central,Summer
+2024-12-20 00:00:00.000,105,Soap Bar,177,38,139,25,950,Household,Soap,East,Autumn
+2024-12-21 00:00:00.000,101,Rice 5kg Bag,188,79,109,500,39500,Food,Rice,West,Summer
+2024-12-21 00:00:00.000,102,Milk 1L,402,31,371,50,1550,Beverages,Milk,West,Spring
+2024-12-21 00:00:00.000,103,Bread Loaf,290,40,250,40,1600,Food,Bakery,Central,Autumn
+2024-12-21 00:00:00.000,104,Eggs (12 pack),345,172,173,60,10320,Food,Eggs,East,Winter
+2024-12-21 00:00:00.000,105,Soap Bar,421,165,256,25,4125,Household,Soap,Central,Autumn
+2024-12-22 00:00:00.000,101,Rice 5kg Bag,127,0,127,500,0,Food,Rice,West,Summer
+2024-12-22 00:00:00.000,102,Milk 1L,161,91,70,50,4550,Beverages,Milk,South,Autumn
+2024-12-22 00:00:00.000,103,Bread Loaf,197,44,153,40,1760,Food,Bakery,Central,Autumn
+2024-12-22 00:00:00.000,104,Eggs (12 pack),247,126,121,60,7560,Food,Eggs,South,Spring
+2024-12-22 00:00:00.000,105,Soap Bar,354,333,21,25,8325,Household,Soap,North,Autumn
+2024-12-23 00:00:00.000,101,Rice 5kg Bag,213,27,186,500,13500,Food,Rice,North,Winter
+2024-12-23 00:00:00.000,102,Milk 1L,407,297,110,50,14850,Beverages,Milk,West,Summer
+2024-12-23 00:00:00.000,103,Bread Loaf,133,22,111,40,880,Food,Bakery,South,Spring
+2024-12-23 00:00:00.000,104,Eggs (12 pack),219,137,82,60,8220,Food,Eggs,South,Winter
+2024-12-23 00:00:00.000,105,Soap Bar,356,151,205,25,3775,Household,Soap,South,Autumn
+2024-12-24 00:00:00.000,101,Rice 5kg Bag,367,131,236,500,65500,Food,Rice,East,Autumn
+2024-12-24 00:00:00.000,102,Milk 1L,113,20,93,50,1000,Beverages,Milk,North,Summer
+2024-12-24 00:00:00.000,103,Bread Loaf,236,35,201,40,1400,Food,Bakery,Central,Winter
+2024-12-24 00:00:00.000,104,Eggs (12 pack),163,74,89,60,4440,Food,Eggs,North,Winter
+2024-12-24 00:00:00.000,105,Soap Bar,255,196,59,25,4900,Household,Soap,South,Winter
+2024-12-25 00:00:00.000,101,Rice 5kg Bag,221,206,15,500,103000,Food,Rice,Central,Autumn
+2024-12-25 00:00:00.000,102,Milk 1L,419,88,331,50,4400,Beverages,Milk,North,Autumn
+2024-12-25 00:00:00.000,103,Bread Loaf,241,68,173,40,2720,Food,Bakery,East,Winter
+2024-12-25 00:00:00.000,104,Eggs (12 pack),391,58,333,60,3480,Food,Eggs,South,Spring
+2024-12-25 00:00:00.000,105,Soap Bar,219,214,5,25,5350,Household,Soap,Central,Autumn
+2024-12-26 00:00:00.000,101,Rice 5kg Bag,336,120,216,500,60000,Food,Rice,South,Spring
+2024-12-26 00:00:00.000,102,Milk 1L,272,3,269,50,150,Beverages,Milk,North,Autumn
+2024-12-26 00:00:00.000,103,Bread Loaf,443,149,294,40,5960,Food,Bakery,South,Autumn
+2024-12-26 00:00:00.000,104,Eggs (12 pack),111,8,103,60,480,Food,Eggs,South,Spring
+2024-12-26 00:00:00.000,105,Soap Bar,332,10,322,25,250,Household,Soap,Central,Winter
+2024-12-27 00:00:00.000,101,Rice 5kg Bag,267,136,131,500,68000,Food,Rice,West,Summer
+2024-12-27 00:00:00.000,102,Milk 1L,188,15,173,50,750,Beverages,Milk,North,Autumn
+2024-12-27 00:00:00.000,103,Bread Loaf,258,70,188,40,2800,Food,Bakery,West,Spring
+2024-12-27 00:00:00.000,104,Eggs (12 pack),102,67,35,60,4020,Food,Eggs,East,Winter
+2024-12-27 00:00:00.000,105,Soap Bar,197,118,79,25,2950,Household,Soap,North,Autumn
+2024-12-28 00:00:00.000,101,Rice 5kg Bag,496,450,46,500,225000,Food,Rice,West,Spring
+2024-12-28 00:00:00.000,102,Milk 1L,390,118,272,50,5900,Beverages,Milk,East,Autumn
+2024-12-28 00:00:00.000,103,Bread Loaf,331,184,147,40,7360,Food,Bakery,East,Summer
+2024-12-28 00:00:00.000,104,Eggs (12 pack),188,36,152,60,2160,Food,Eggs,South,Spring
+2024-12-28 00:00:00.000,105,Soap Bar,282,209,73,25,5225,Household,Soap,East,Spring
+2024-12-29 00:00:00.000,101,Rice 5kg Bag,144,91,53,500,45500,Food,Rice,North,Autumn
+2024-12-29 00:00:00.000,102,Milk 1L,473,126,347,50,6300,Beverages,Milk,South,Winter
+2024-12-29 00:00:00.000,103,Bread Loaf,257,180,77,40,7200,Food,Bakery,West,Summer
+2024-12-29 00:00:00.000,104,Eggs (12 pack),340,320,20,60,19200,Food,Eggs,West,Summer
+2024-12-29 00:00:00.000,105,Soap Bar,438,142,296,25,3550,Household,Soap,South,Autumn
+2024-12-30 00:00:00.000,101,Rice 5kg Bag,344,157,187,500,78500,Food,Rice,North,Autumn
+2024-12-30 00:00:00.000,102,Milk 1L,294,253,41,50,12650,Beverages,Milk,South,Summer
+2024-12-30 00:00:00.000,103,Bread Loaf,420,20,400,40,800,Food,Bakery,Central,Spring
+2024-12-30 00:00:00.000,104,Eggs (12 pack),191,150,41,60,9000,Food,Eggs,North,Autumn
+2024-12-30 00:00:00.000,105,Soap Bar,226,11,215,25,275,Household,Soap,East,Spring
+2024-12-31 00:00:00.000,101,Rice 5kg Bag,347,103,244,500,51500,Food,Rice,Central,Autumn
+2024-12-31 00:00:00.000,102,Milk 1L,232,149,83,50,7450,Beverages,Milk,West,Autumn
+2024-12-31 00:00:00.000,103,Bread Loaf,109,56,53,40,2240,Food,Bakery,North,Autumn
+2024-12-31 00:00:00.000,104,Eggs (12 pack),173,8,165,60,480,Food,Eggs,East,Autumn
+2024-12-31 00:00:00.000,105,Soap Bar,392,310,82,25,7750,Household,Soap,North,Spring
